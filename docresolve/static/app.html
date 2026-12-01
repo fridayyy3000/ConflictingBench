@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f5f7f5" />
+  <title>DocResolve — Evidence workspace</title>
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg" />
+  <link rel="stylesheet" href="/static/app.css" />
+</head>
+<body>
+  <header class="app-header">
+    <a class="brand" href="/app" aria-label="DocResolve home">
+      <svg class="brand__mark" viewBox="0 0 32 32" width="40" height="40" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="9" fill="#245c49"/><path d="M7 4h12l7 7v17H7z" fill="#fff"/><path d="M19 4v7h7" fill="#cfe5d6"/><path d="M12 13h3.5a5 5 0 0 1 0 10H12z" fill="none" stroke="#245c49" stroke-width="2.6" stroke-linejoin="round"/></svg>
+      <span><strong>DocResolve</strong><small>Evidence workspace</small></span>
+    </a>
+    <div class="header-actions">
+      <button id="new-collection-btn" class="button button--quiet hidden" type="button">New collection</button>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <section class="intro">
+      <p class="eyebrow">Decisions, grounded in your documents</p>
+      <h1>Ask your documents. Get an answer you can defend.</h1>
+      <p>Upload your own documents, or load a question from a public benchmark. Every answer cites the exact sentence it comes from; when sources disagree, the dissent is flagged instead of hidden.</p>
+    </section>
+
+    <div id="error-banner" class="error-banner hidden" role="alert" aria-live="assertive"></div>
+    <section id="create-collection-card" class="panel setup-panel">
+      <div>
+        <p class="eyebrow">Start a workspace</p>
+        <h2>Create a collection</h2>
+        <p class="muted">A private, temporary place for the documents you want to compare. Deleted automatically after 24 hours.</p>
+      </div>
+      <form id="create-collection-form" class="create-form">
+        <label class="sr-only" for="collection-name-input">Collection name</label>
+        <input id="collection-name-input" class="input" type="text" placeholder="e.g. Supplier policy review" maxlength="200" required />
+        <button class="button button--primary" type="submit">Create collection</button>
+      </form>
+    </section>
+
+    <section id="workspace" class="workspace hidden" aria-label="Collection workspace">
+      <div class="workspace-grid">
+        <div class="workspace-main">
+          <section class="panel collection-panel">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Your collection</p>
+                <h2 id="collection-name-display">Collection</h2>
+                <p id="collection-meta" class="muted"></p>
+              </div>
+              <span id="document-count" class="count-pill">0 documents</span>
+            </div>
+            <div id="dropzone" class="dropzone">
+              <span class="dropzone__icon" aria-hidden="true">↑</span>
+              <p><strong>Drop files or a whole folder here</strong><br /><span class="muted">Folder structure is kept and shown in citations</span></p>
+              <div class="dropzone__actions">
+                <button id="browse-btn" class="button button--secondary" type="button">Choose files</button>
+                <button id="browse-folder-btn" class="button button--secondary" type="button">Upload a folder</button>
+              </div>
+              <input id="file-input" type="file" multiple accept=".pdf,.docx,.txt,.md" class="hidden" />
+              <input id="folder-input" type="file" multiple webkitdirectory directory class="hidden" />
+              <small>PDF, Word, text or Markdown · up to 500 files · 500 MB total</small>
+            </div>
+            <form id="folder-source-form" class="source-form">
+              <div class="source-form__head">
+                <p class="eyebrow">Or connect a folder on the server</p>
+                <p class="muted">Point at a folder the server can read: a mounted share, an export, a knowledge-base dump. Files are indexed in place and the folder structure becomes the document path.</p>
+              </div>
+              <div class="source-form__row">
+                <label class="sr-only" for="folder-path-input">Folder path on the server</label>
+                <input id="folder-path-input" class="input" type="text" placeholder="/path/to/policies" maxlength="4096" autocomplete="off" spellcheck="false" />
+                <button id="folder-source-btn" class="button button--secondary" type="submit">Index folder</button>
+              </div>
+              <small id="folder-source-hint" class="muted"></small>
+            </form>
+            <section class="bench" aria-label="Benchmark questions">
+              <div class="source-form__head">
+                <p class="eyebrow">Or load a benchmark question</p>
+                <p class="muted">Pick a question from RAMDocs, CONFLICTS or the governed policy pack. Its documents are added to this collection and the question is filled in. The benchmark's answer key stays hidden until after the system has answered.</p>
+              </div>
+              <div class="bench__row">
+                <label class="sr-only" for="bench-select">Benchmark</label>
+                <select id="bench-select" class="input bench__select"></select>
+                <label class="sr-only" for="bench-type">Conflict type</label>
+                <select id="bench-type" class="input bench__select hidden"></select>
+                <label class="sr-only" for="bench-search">Search questions</label>
+                <input id="bench-search" class="input bench__search" type="search" placeholder="Search questions" maxlength="200" autocomplete="off" />
+                <button id="bench-random" class="button button--secondary" type="button">Shuffle</button>
+              </div>
+              <p id="bench-meta" class="muted bench__meta"></p>
+              <ul id="bench-list" class="bench-list"></ul>
+            </section>
+            <div id="upload-status" class="upload-status hidden" role="status" aria-live="polite"></div>
+            <div id="documents-empty" class="empty-note">No documents yet. Upload files, a folder, or load a benchmark question.</div>
+            <div id="document-tree-wrap" class="hidden">
+              <div class="tree-heading">
+                <p class="eyebrow">Documents and governance</p>
+                <p class="muted">Status and type are inferred from each document's text. Change them when you know better; the answer is re-evaluated with your setting.</p>
+              </div>
+              <div id="document-tree" class="document-tree" aria-label="Uploaded documents"></div>
+            </div>
+          </section>
+
+          <section class="panel question-panel">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Ask your collection</p>
+                <h2>Describe the decision or question</h2>
+                <p class="muted">Case context is optional. Add what you know; leave unknown details blank.</p>
+              </div>
+            </div>
+            <label for="question-input">Question</label>
+            <textarea id="question-input" class="input question-input" placeholder="e.g. Which defect-rate limit applies to this supplier?" maxlength="2000" rows="3"></textarea>
+            <details class="context-details">
+              <summary>Add case context <span>Optional</span></summary>
+              <div class="context-grid">
+                <div><label for="context-date">Relevant date</label><input id="context-date" class="input" type="date" /></div>
+                <div><label for="context-location">Location / region</label><input id="context-location" class="input" type="text" placeholder="e.g. Ontario" maxlength="160" /></div>
+                <div><label for="context-category">Employee category</label><input id="context-category" class="input" type="text" placeholder="e.g. hourly, contractor" maxlength="160" /></div>
+                <div class="context-grid__wide"><label for="context-circumstances">Additional circumstances</label><textarea id="context-circumstances" class="input" rows="2" maxlength="1200" placeholder="Relevant facts, exceptions, or details about this case"></textarea></div>
+              </div>
+            </details>
+            <div class="question-actions">
+              <p id="resolve-hint" class="muted">Upload at least one document to enable a question.</p>
+              <button id="resolve-btn" class="button button--primary" type="button" disabled>Review evidence <span aria-hidden="true">→</span></button>
+            </div>
+            <p id="submitted-context" class="submitted-context hidden" aria-live="polite"></p>
+          </section>
+
+          <section id="results" class="results hidden" aria-live="polite">
+            <div class="result-header">
+              <div><p class="eyebrow">Evidence review</p><h2>Your result</h2></div>
+              <div class="result-header__actions">
+                <span id="decision-badge" class="decision-badge"></span>
+                <button id="export-btn" class="button button--quiet" type="button">Download record</button>
+              </div>
+            </div>
+            <article class="panel answer-panel">
+              <div class="answer-panel__heading">
+                <div><p class="eyebrow">Answer</p><p id="result-answer" class="answer-text"></p></div>
+                <p id="result-confidence" class="confidence-label"></p>
+              </div>
+              <div id="short-answers" class="short-answers"></div>
+              <p id="result-explanation" class="result-explanation"></p>
+              <div id="missing-information" class="missing-panel hidden">
+                <h3>What is still needed</h3>
+                <ul id="missing-list"></ul>
+                <p id="clarification-question"></p>
+              </div>
+              <div id="resolution-panel" class="resolution-panel hidden">
+                <div class="resolution-panel__head">
+                  <p class="eyebrow">How this was resolved</p>
+                  <span id="resolution-rule" class="rule-pill"></span>
+                </div>
+                <p id="resolution-summary" class="resolution-summary"></p>
+                <div id="corroboration-strip" class="corroboration-strip"></div>
+              </div>
+              <div id="citation-list" class="citation-list"></div>
+              <details id="answer-key" class="answer-key hidden">
+                <summary>Benchmark answer key <span>Hidden from the system</span></summary>
+                <div id="answer-key-body" class="answer-key__body"></div>
+              </details>
+            </article>
+
+            <div class="comparison-grid">
+              <section class="panel">
+                <div class="section-heading section-heading--compact">
+                  <div><p class="eyebrow">Supports the answer</p><h3>Governing and supporting</h3></div>
+                </div>
+                <div id="governing-evidence" class="evidence-stack"></div>
+                <p id="no-governing-evidence" class="empty-note hidden">No evidence was cited as governing. Review the competing material before deciding.</p>
+              </section>
+              <section class="panel">
+                <div class="section-heading section-heading--compact">
+                  <div><p class="eyebrow">Says otherwise</p><h3>Dissent and related evidence</h3></div>
+                </div>
+                <div id="competing-evidence" class="evidence-stack"></div>
+                <p id="no-competing-evidence" class="empty-note hidden">No competing passages were identified in the returned evidence.</p>
+              </section>
+            </div>
+            <details class="panel technical-details">
+              <summary>Technical details <span>Scores and inferred metadata</span></summary>
+              <p class="muted technical-warning">Scores are retrieval signals, not proof of applicability. Status and document type are inferred, not independently verified, unless you set them.</p>
+              <div id="technical-evidence" class="technical-list"></div>
+            </details>
+          </section>
+        </div>
+
+        <aside id="reader" class="reader hidden" aria-label="Document reader">
+          <div class="reader__bar">
+            <p class="eyebrow">Where the answer comes from</p>
+            <div class="reader__bar-actions">
+              <button id="compare-btn" class="button button--quiet button--small hidden" type="button">Compare side by side</button>
+              <button id="reader-close" class="button button--quiet button--small" type="button" aria-label="Close reader">Close</button>
+            </div>
+          </div>
+          <div id="reader-slots" class="reader__slots"></div>
+          <p class="reader__legend"><span class="legend-swatch legend-swatch--support"></span>Supports the answer <span class="legend-swatch legend-swatch--dissent"></span>Says otherwise <span class="legend-swatch legend-swatch--context"></span>Retrieved, not cited</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <div id="loading-overlay" class="loading-overlay hidden" role="status" aria-live="assertive" aria-busy="true">
+    <div class="spinner" aria-hidden="true"></div><p id="loading-message">Working…</p>
+  </div>
+  <template id="reader-slot-template">
+    <section class="reader-slot">
+      <header class="reader-slot__head">
+        <div class="reader-slot__title">
+          <p class="reader-slot__name"></p>
+          <p class="reader-slot__meta muted"></p>
+        </div>
+        <div class="reader-slot__tabs" role="tablist">
+          <button type="button" class="tab is-active" data-view="text" role="tab">Text</button>
+          <button type="button" class="tab" data-view="original" role="tab">Original</button>
+        </div>
+      </header>
+      <div class="reader-slot__body">
+        <div class="reader-view reader-view--text" data-view="text"></div>
+        <div class="reader-view reader-view--original hidden" data-view="original">
+          <div class="pdf-toolbar hidden">
+            <button type="button" class="button button--quiet button--small pdf-prev">‹ Page</button>
+            <span class="pdf-page-label"></span>
+            <button type="button" class="button button--quiet button--small pdf-next">Page ›</button>
+            <a class="pdf-download text-button" target="_blank" rel="noopener">Open file</a>
+          </div>
+          <div class="original-content"></div>
+        </div>
+      </div>
+    </section>
+  </template>
+  <script src="/static/app.js"></script>
+</body>
+</html>

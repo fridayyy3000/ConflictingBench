@@ -1,0 +1,54 @@
+{
+  "total": 500,
+  "decisions": {
+    "answered": 442,
+    "unresolved_conflict": 44,
+    "insufficient_evidence": 14
+  },
+  "decision_match_rate": 88.4,
+  "validation_errors": 1,
+  "repairs_used": 66,
+  "items_with_dropped_citations": 21,
+  "mean_latency_s": 14.92,
+  "set_em": 39.8,
+  "set_em_ci95": [
+    35.8,
+    44.0
+  ],
+  "strict_set_em": 38.4,
+  "set_em_by_num_gold": {
+    "1": 55.0,
+    "2": 43.5,
+    "3": 28.5
+  },
+  "set_em_single_gold": 55.0,
+  "set_em_single_gold_n": 100,
+  "any_gold_in_answer": 89.8,
+  "misinfo_in_answer_rate": 26.0,
+  "gold_doc_in_context": 99.4,
+  "cited_doc_precision": 81.01,
+  "items_citing_misinfo": 154,
+  "selected_label": {
+    "correct": 395,
+    "none": 65,
+    "misinfo": 28,
+    "noise": 12
+  },
+  "dataset": "ramdocs",
+  "mode": "govrag",
+  "provider": "local",
+  "run_label": "qwen38-27b",
+  "base_url": "http://localhost:8001/v1",
+  "thinking": false,
+  "generation_model": "Qwen/Qwen3.8-27B",
+  "judge_model": null,
+  "embed_model": "BAAI/bge-small-en-v1.5",
+  "sample": null,
+  "seed": 0,
+  "limit": null,
+  "task_hint": "If the question is ambiguous because several distinct entities share the same name, give the correct answer for each entity and list each one in short_answers.",
+  "govrag_retrieval": "hybrid",
+  "govrag_policy": "answer_and_flag_a",
+  "details_csv": "/mnt/data1/gnajpand/conflictbench_h200/results_external/ramdocs_qwen38-27b_govrag_hybrid_answerandflaga_details_20261126_105602.csv",
+  "run_log": "/mnt/data1/gnajpand/conflictbench_h200/results_external/ramdocs_qwen38-27b_govrag_hybrid_answerandflaga_run_20261126_105602.log"
+}

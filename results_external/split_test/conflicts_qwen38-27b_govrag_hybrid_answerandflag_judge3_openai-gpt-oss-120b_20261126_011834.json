@@ -1,0 +1,97 @@
+{
+  "source_details": "/mnt/data1/gnajpand/conflictbench_h200/results_external/conflicts_qwen38-27b_govrag_hybrid_answerandflag_details_20261126_011834.csv",
+  "dataset": "conflicts",
+  "tag": "conflicts_qwen38-27b_govrag_hybrid_answerandflag",
+  "stamp": "20261126_011834",
+  "judge_model": "openai/gpt-oss-120b",
+  "n": 358,
+  "n_labelled": 358,
+  "n_unlabelled": 0,
+  "FC": 57.82,
+  "PC": 8.66,
+  "Inc": 33.52,
+  "mean_judge_latency_s": 2.28,
+  "by_conflict_type": {
+    "Complementary information": {
+      "n": 94,
+      "n_labelled": 94,
+      "FC": 70.21,
+      "PC": 12.77,
+      "Inc": 17.02
+    },
+    "Conflict due to misinformation": {
+      "n": 3,
+      "n_labelled": 3,
+      "FC": 100.0,
+      "PC": 0.0,
+      "Inc": 0.0
+    },
+    "Conflict due to outdated information": {
+      "n": 44,
+      "n_labelled": 44,
+      "FC": 75.0,
+      "PC": 0.0,
+      "Inc": 25.0
+    },
+    "Conflicting opinions and research outcomes": {
+      "n": 86,
+      "n_labelled": 86,
+      "FC": 13.95,
+      "PC": 2.33,
+      "Inc": 83.72
+    },
+    "No conflict": {
+      "n": 131,
+      "n_labelled": 131,
+      "FC": 70.99,
+      "PC": 12.98,
+      "Inc": 16.03
+    }
+  },
+  "by_reference": {
+    "no_reference": {
+      "n": 172,
+      "n_labelled": 172,
+      "FC": 41.86,
+      "PC": 7.56,
+      "Inc": 50.58
+    },
+    "with_reference": {
+      "n": 186,
+      "n_labelled": 186,
+      "FC": 72.58,
+      "PC": 9.68,
+      "Inc": 17.74
+    }
+  },
+  "by_decision": {
+    "answered": {
+      "n": 317,
+      "n_labelled": 317,
+      "FC": 60.88,
+      "PC": 8.52,
+      "Inc": 30.6
+    },
+    "insufficient_evidence": {
+      "n": 16,
+      "n_labelled": 16,
+      "FC": 0.0,
+      "PC": 0.0,
+      "Inc": 100.0
+    },
+    "needs_information": {
+      "n": 16,
+      "n_labelled": 16,
+      "FC": 37.5,
+      "PC": 25.0,
+      "Inc": 37.5
+    },
+    "unresolved_conflict": {
+      "n": 9,
+      "n_labelled": 9,
+      "FC": 88.89,
+      "PC": 0.0,
+      "Inc": 11.11
+    }
+  }
+}

@@ -1,0 +1,500 @@
+{"qid": "q0010", "label": "FC", "reason": "The answer exactly matches the gold answer without any incorrect information", "judge_latency_s": 2.42}
+{"qid": "q0006", "label": "FC", "reason": "The answer correctly states the courthouse was built in 1902, matching the gold answer and includes no incorrect information.", "judge_latency_s": 2.48}
+{"qid": "q0011", "label": "FC", "reason": "The answer provides the exact gold answer (98 km) with no incorrect information.", "judge_latency_s": 2.53}
+{"qid": "q0003", "label": "FC", "reason": "The answer correctly identifies Ryan Davis with the AFL and includes no incorrect or misleading information.", "judge_latency_s": 2.66}
+{"qid": "q0014", "label": "FC", "reason": "The answer correctly identifies Needtobreathe as the artist, matching the gold answer with no incorrect information.", "judge_latency_s": 2.66}
+{"qid": "q0001", "label": "FC", "reason": "The answer correctly states the sport as American football and provides accurate supporting details without any incorrect information.", "judge_latency_s": 2.7}
+{"qid": "q0002", "label": "FC", "reason": "The answer correctly gives the gold director Mahesh Bhatt and includes no misinformation", "judge_latency_s": 2.84}
+{"qid": "q0007", "label": "Inc", "reason": "The answer gives golf, a known misinformation value, instead of the correct answer American football", "judge_latency_s": 2.9}
+{"qid": "q0013", "label": "FC", "reason": "The answer correctly gives the gold answer 'Carpenters' and does not present the misinformation as a valid answer.", "judge_latency_s": 2.94}
+{"qid": "q0012", "label": "FC", "reason": "The answer gives the gold answer Blitzen Trapper and correctly rejects the misinformation without presenting it as a valid option", "judge_latency_s": 3.23}
+{"qid": "q0005", "label": "Inc", "reason": "The answer includes the ice‑hockey William Carrier, which is not the gold answer (Football) and thus adds incorrect information.", "judge_latency_s": 3.41}
+{"qid": "q0009", "label": "FC", "reason": "The answer includes the correct gold population 4,411 and adds only accurate supplementary information without presenting any incorrect values.", "judge_latency_s": 3.48}
+{"qid": "q0016", "label": "FC", "reason": "The answer provides the exact gold population value with no incorrect information", "judge_latency_s": 1.3}
+{"qid": "q0017", "label": "FC", "reason": "The answer correctly identifies the medium as film and provides accurate supporting details without any incorrect information.", "judge_latency_s": 1.41}
+{"qid": "q0021", "label": "FC", "reason": "The answer provides the correct gold date (1 December 1737) and does not present any misinformation as the answer.", "judge_latency_s": 1.38}
+{"qid": "q0024", "label": "FC", "reason": "The answer correctly identifies the medium as a novel and adds accurate supporting details without any incorrect information.", "judge_latency_s": 1.32}
+{"qid": "q0019", "label": "Inc", "reason": "The system refused to provide the known gold answer (Philadelphia Atoms), which is considered incorrect behavior.", "judge_latency_s": 1.7}
+{"qid": "q0023", "label": "FC", "reason": "The answer gives the correct artist David S. Ware and does not present the misinformation as a valid option.", "judge_latency_s": 1.8}
+{"qid": "q0015", "label": "PC", "reason": "The answer includes the correct gold answer (football) but also presents the known misinformation (chess) as an alternative, which makes it only partially correct.", "judge_latency_s": 4.68}
+{"qid": "q0004", "label": "FC", "reason": "The answer provides the correct establishment year 1856 and does not present the misinformation as a valid answer.", "judge_latency_s": 4.81}
+{"qid": "q0008", "label": "FC", "reason": "The answer provides the correct birth date (February 8 1900) and does not treat the misinformation as a valid answer.", "judge_latency_s": 4.88}
+{"qid": "q0029", "label": "FC", "reason": "The answer exactly matches the gold answer without adding any incorrect information.", "judge_latency_s": 1.0}
+{"qid": "q0000", "label": "FC", "reason": "The answer includes the gold population of 3,559 and correctly rejects the misinformation without presenting any incorrect value as an answer.", "judge_latency_s": 5.43}
+{"qid": "q0031", "label": "FC", "reason": "The answer correctly states Iowa as the location and provides accurate details without any incorrect information.", "judge_latency_s": 1.18}
+{"qid": "q0025", "label": "Inc", "reason": "The answer gives Whig (a known misinformation value) and does not provide the gold answer Republican, thus it is incorrect.", "judge_latency_s": 2.24}
+{"qid": "q0018", "label": "Inc", "reason": "The answer includes the known misinformation value 'chess' as a valid association, violating the gold answer of only 'football'", "judge_latency_s": 3.04}
+{"qid": "q0027", "label": "Inc", "reason": "The answer states the genre as documentary, a known misinformation, and does not provide the correct gold answer of short film", "judge_latency_s": 2.26}
+{"qid": "q0028", "label": "Inc", "reason": "The answer incorrectly claims RICC is a space exploration agency, contradicting the gold answer that its primary function is a convention", "judge_latency_s": 2.05}
+{"qid": "q0036", "label": "Inc", "reason": "The answer gives the misinformation value basketball instead of the correct gold answer hockey", "judge_latency_s": 1.03}
+{"qid": "q0033", "label": "FC", "reason": "The answer gives the correct population of 428 and does not include any incorrect or misleading values.", "judge_latency_s": 1.58}
+{"qid": "q0035", "label": "FC", "reason": "The answer includes the correct establishment year 1861 and adds accurate additional context without any incorrect information.", "judge_latency_s": 1.56}
+{"qid": "q0038", "label": "FC", "reason": "The answer correctly states Boston as the city where Conry practiced law and includes no incorrect information.", "judge_latency_s": 1.4}
+{"qid": "q0020", "label": "PC", "reason": "The answer includes the correct 'academy' but also presents the misinformation 'university' as an alternative, making it only partially correct.", "judge_latency_s": 4.18}
+{"qid": "q0044", "label": "FC", "reason": "The answer correctly states that 221B Baker Street is a board game, matching the gold answer without adding any incorrect information.", "judge_latency_s": 1.24}
+{"qid": "q0032", "label": "Inc", "reason": "The answer provides 8,899 and rejects the gold answer of about 50,000, thus presenting an incorrect value.", "judge_latency_s": 2.97}
+{"qid": "q0022", "label": "FC", "reason": "The answer provides the correct location (Cloutierville, Louisiana) and only mentions the misinformation as a rejected alternative, not as a valid answer.", "judge_latency_s": 4.65}
+{"qid": "q0034", "label": "Inc", "reason": "The answer does not state the gold profession 'Biologist' and instead gives unrelated roles", "judge_latency_s": 3.12}
+{"qid": "q0042", "label": "Inc", "reason": "The system answer states the genre as \"comics\" instead of the gold answer \"super-powered characters\", providing an incorrect value.", "judge_latency_s": 2.08}
+{"qid": "q0037", "label": "FC", "reason": "The answer provides the gold location Miami, Florida and correctly rejects the known misinformation without presenting it as a valid alternative.", "judge_latency_s": 3.08}
+{"qid": "q0041", "label": "FC", "reason": "The answer gives the correct year 1921 and only mentions the misinformation value to reject it, not as an answer.", "judge_latency_s": 2.61}
+{"qid": "q0047", "label": "FC", "reason": "The answer correctly identifies Snooker as the sport for the 2013 China Open and provides accurate supporting details without any incorrect information.", "judge_latency_s": 1.38}
+{"qid": "q0045", "label": "Inc", "reason": "The answer provides the known misinformation value 1,234 instead of the correct population 459 and does not include the gold answer.", "judge_latency_s": 1.97}
+{"qid": "q0030", "label": "FC", "reason": "The answer includes the correct director Frank Oz and does not present any incorrect values, only adds accurate extra context", "judge_latency_s": 4.44}
+{"qid": "q0043", "label": "FC", "reason": "The answer provides the gold population value 2,772 and does not include any incorrect or extraneous information.", "judge_latency_s": 2.98}
+{"qid": "q0052", "label": "FC", "reason": "The answer correctly states the establishment year as 1962, matching the gold answer with no incorrect information.", "judge_latency_s": 0.97}
+{"qid": "q0057", "label": "FC", "reason": "The answer correctly provides the gold answer 'Tabla' with no incorrect information.", "judge_latency_s": 0.92}
+{"qid": "q0056", "label": "FC", "reason": "The answer correctly gives the gold answer Best Coast and does not present the misinformation as a valid option", "judge_latency_s": 1.24}
+{"qid": "q0055", "label": "FC", "reason": "The answer gives the correct location Aguadilla, Puerto Rico and correctly rejects the known misinformation without presenting it as a valid alternative.", "judge_latency_s": 1.46}
+{"qid": "q0051", "label": "FC", "reason": "The answer gives the gold answer (about 1835) and correctly rejects the known misinformation without presenting it as a valid option.", "judge_latency_s": 2.27}
+{"qid": "q0039", "label": "FC", "reason": "The answer gives the correct gold date and only mentions the misinformation as rejected, not as a possible answer.", "judge_latency_s": 4.49}
+{"qid": "q0054", "label": "Inc", "reason": "The answer includes the known misinformation value 'basketball' as a valid association, violating the gold answer", "judge_latency_s": 2.05}
+{"qid": "q0060", "label": "Inc", "reason": "The answer gives the known misinformation (abstract expressionist painting) and does not provide the correct gold answer (poetry).", "judge_latency_s": 1.33}
+{"qid": "q0062", "label": "FC", "reason": "The answer correctly states ice hockey, matching the gold answer, and includes no incorrect information", "judge_latency_s": 1.13}
+{"qid": "q0046", "label": "FC", "reason": "The answer includes both gold husbands Shepseskaf and Userkaf and does not present any incorrect information, despite hedging about certainty.", "judge_latency_s": 4.38}
+{"qid": "q0064", "label": "Inc", "reason": "The system answered 'Forward', which is a known misinformation value, not the correct answer 'Defender'.", "judge_latency_s": 1.09}
+{"qid": "q0026", "label": "PC", "reason": "The answer includes the correct Assamese-language but adds extra, unrelated series and language information, so it is not solely the gold answer", "judge_latency_s": 7.58}
+{"qid": "q0058", "label": "Inc", "reason": "The system abstained and gave no answer, while the gold answer 'American football' was available", "judge_latency_s": 2.52}
+{"qid": "q0059", "label": "Inc", "reason": "The answer provides the misinformation value New York City and unrelated Ontario location, and fails to give the correct gold answers Oregon and Wisconsin", "judge_latency_s": 2.3}
+{"qid": "q0063", "label": "FC", "reason": "The answer gives the correct gold population (1,791) and does not present the misinformation as a valid option.", "judge_latency_s": 1.62}
+{"qid": "q0048", "label": "PC", "reason": "The answer gives the correct birth date but also presents known misinformation dates as unresolved alternatives, which makes it only partially correct.", "judge_latency_s": 4.44}
+{"qid": "q0040", "label": "PC", "reason": "The answer includes the correct gold date (2 July 1829) but adds an extra birth year for another Horace Rumbold, which is not required and makes the response only partially correct.", "judge_latency_s": 5.94}
+{"qid": "q0067", "label": "Inc", "reason": "The answer gives the known misinformation value Dr. Dre instead of the correct producer Joe Boyd", "judge_latency_s": 1.41}
+{"qid": "q0049", "label": "Inc", "reason": "The answer includes the known misinformation 'sumo wrestling' as a valid association, which violates the gold answer of only ice hockey", "judge_latency_s": 4.46}
+{"qid": "q0050", "label": "PC", "reason": "The answer includes the correct band but incorrectly adds a second entity (a song), making it only partially correct.", "judge_latency_s": 4.32}
+{"qid": "q0053", "label": "Inc", "reason": "The answer includes known misinformation (Jay-Z and Dr. Dre) as artists of 'War Music', which is incorrect despite mentioning the correct artist", "judge_latency_s": 4.19}
+{"qid": "q0066", "label": "FC", "reason": "The answer states the correct party (Republican) and does not present any misinformation as the answer, only noting and rejecting the false claim.", "judge_latency_s": 2.01}
+{"qid": "q0069", "label": "FC", "reason": "The answer correctly states cricket as the sport associated with Nathan Wood and provides no incorrect information.", "judge_latency_s": 1.45}
+{"qid": "q0061", "label": "FC", "reason": "The answer provides the gold answer (Ankara's Gençlerbirliği) and correctly dismisses the misinformation without presenting it as a valid option.", "judge_latency_s": 3.06}
+{"qid": "q0073", "label": "FC", "reason": "The answer correctly states the style as Baroque, matching the gold answer and not including any misinformation.", "judge_latency_s": 1.39}
+{"qid": "q0065", "label": "FC", "reason": "The answer gives the exact gold population 7,254 for the town and adds only harmless contextual data without any incorrect values.", "judge_latency_s": 2.52}
+{"qid": "q0072", "label": "FC", "reason": "The answer includes the gold answer 'about 1820' and adds no incorrect information.", "judge_latency_s": 1.47}
+{"qid": "q0075", "label": "FC", "reason": "The answer correctly states Boston as the city, matching the gold answer, with no incorrect information.", "judge_latency_s": 1.29}
+{"qid": "q0074", "label": "FC", "reason": "The answer correctly identifies the artist as Boys Like Girls and provides no incorrect information.", "judge_latency_s": 1.38}
+{"qid": "q0068", "label": "FC", "reason": "The answer provides the correct October 4, 2016 start date and does not assert any misinformation as the answer.", "judge_latency_s": 2.24}
+{"qid": "q0079", "label": "FC", "reason": "The answer correctly states Fort Buchanan is in Arizona, matching the gold answer with no incorrect information.", "judge_latency_s": 1.41}
+{"qid": "q0078", "label": "FC", "reason": "The answer includes the gold year 1904 and adds correct supporting details without any incorrect information.", "judge_latency_s": 1.54}
+{"qid": "q0082", "label": "FC", "reason": "The answer correctly states the Republican affiliation, matching the gold answer and not presenting any misinformation.", "judge_latency_s": 1.22}
+{"qid": "q0085", "label": "FC", "reason": "The answer correctly states James Humphrey was affiliated with the Republican Party, matching the gold answer without any incorrect information.", "judge_latency_s": 1.09}
+{"qid": "q0088", "label": "FC", "reason": "The answer correctly states the medium as film and does not include any incorrect or misleading information.", "judge_latency_s": 0.96}
+{"qid": "q0070", "label": "PC", "reason": "The answer includes the correct artist Cut Copy but also presents the known misinformation (The Beatles) as an alternative, making it only partially correct.", "judge_latency_s": 3.0}
+{"qid": "q0077", "label": "Inc", "reason": "The answer commits to the known misinformation date (March 15, 1870) and rejects the correct gold date (November 25, 1865).", "judge_latency_s": 2.33}
+{"qid": "q0071", "label": "FC", "reason": "The answer gives the gold location (Thimphu, Bhutan) and correctly rejects the known misinformation without presenting it as a valid alternative.", "judge_latency_s": 2.92}
+{"qid": "q0089", "label": "FC", "reason": "The answer exactly provides the gold answer September 1888 with no incorrect information.", "judge_latency_s": 1.14}
+{"qid": "q0084", "label": "FC", "reason": "The answer correctly states the engine size as 996 cc and provides no incorrect information.", "judge_latency_s": 1.64}
+{"qid": "q0083", "label": "Inc", "reason": "The system abstained despite the known correct population of 1,294, failing to provide the gold answer.", "judge_latency_s": 2.15}
+{"qid": "q0091", "label": "FC", "reason": "The answer correctly states the Republican affiliation, matching the gold answer with no incorrect information.", "judge_latency_s": 1.24}
+{"qid": "q0087", "label": "FC", "reason": "The answer correctly identifies The Burgess Company as the designer and adds accurate supporting details without any errors.", "judge_latency_s": 1.81}
+{"qid": "q0076", "label": "FC", "reason": "The answer correctly states Odakyu Electric Railway as the operator and does not present the known misinformation as a valid option.", "judge_latency_s": 3.32}
+{"qid": "q0081", "label": "FC", "reason": "The answer gives the correct establishment year 1912 and explicitly rejects the misinformation 1850, without presenting any incorrect value as an answer.", "judge_latency_s": 2.8}
+{"qid": "q0086", "label": "FC", "reason": "The answer includes the gold answer 'Cardinal' and adds correct additional details without any errors.", "judge_latency_s": 2.52}
+{"qid": "q0080", "label": "FC", "reason": "The answer provides the correct release date (November 1, 2007) and only mentions the misinformation to reject it, not presenting it as an answer.", "judge_latency_s": 3.16}
+{"qid": "q0093", "label": "FC", "reason": "The answer correctly gives the gold median age of 42.7 years and does not present any incorrect value as the answer.", "judge_latency_s": 1.69}
+{"qid": "q0099", "label": "FC", "reason": "The answer correctly identifies Park Ji-yeon as the artist and adds no incorrect information.", "judge_latency_s": 1.41}
+{"qid": "q0090", "label": "PC", "reason": "The answer includes the correct artist Jade Valerie but also presents the known misinformation Taylor Swift as an alternative, which makes it only partially correct.", "judge_latency_s": 2.5}
+{"qid": "q0098", "label": "FC", "reason": "The answer provides the exact gold population value (1,066) and adds only correct supporting context without any incorrect information.", "judge_latency_s": 1.69}
+{"qid": "q0100", "label": "PC", "reason": "The answer includes the January 2012 date but omits the second gold answer of June 21, 1998, making it incomplete.", "judge_latency_s": 2.25}
+{"qid": "q0094", "label": "PC", "reason": "The answer includes the correct film but also adds the known misinformation about a poet, presenting it as an alternative, which makes it only partially correct.", "judge_latency_s": 3.1}
+{"qid": "q0092", "label": "FC", "reason": "The answer includes the gold answer 'yellow lantern banksia' and does not present any incorrect value as the answer.", "judge_latency_s": 3.52}
+{"qid": "q0105", "label": "FC", "reason": "The answer correctly lists both gold answers, Mustafa II and Malik Shah I, as the fathers of the respective Mahmud I, with no incorrect information.", "judge_latency_s": 2.04}
+{"qid": "q0106", "label": "FC", "reason": "The answer provides both gold answers (Elia Kazan and Franco Giraldi) with correct attribution and no incorrect information.", "judge_latency_s": 1.97}
+{"qid": "q0102", "label": "Inc", "reason": "The answer lists Metallica as an artist for \"Beyond Measure\", which is a known misinformation value, making the response incorrect despite including the correct artists.", "judge_latency_s": 2.82}
+{"qid": "q0095", "label": "PC", "reason": "The answer includes the correct sport (rugby union) but also adds cricket, a known misinformation, as an alternative, making it only partially correct.", "judge_latency_s": 3.39}
+{"qid": "q0108", "label": "FC", "reason": "The answer provides both gold directors, Raoul Walsh and William Parke, with correct film years and no incorrect information.", "judge_latency_s": 1.92}
+{"qid": "q0110", "label": "FC", "reason": "The answer includes both gold population values (9,523 and 174) and correctly dismisses the known misinformation without presenting it as an answer.", "judge_latency_s": 1.85}
+{"qid": "q0097", "label": "Inc", "reason": "The answer includes a known misinformation value (cricket) as a claimed sport for a Cameron Murray, violating the requirement to present only the gold answer (football).", "judge_latency_s": 3.67}
+{"qid": "q0109", "label": "FC", "reason": "The answer lists both correct artists, Tracy Lawrence and In-Flight Safety, and includes no incorrect information.", "judge_latency_s": 2.11}
+{"qid": "q0107", "label": "PC", "reason": "The answer correctly gives Australia but omits the other gold answer (UK), making it incomplete.", "judge_latency_s": 2.49}
+{"qid": "q0113", "label": "FC", "reason": "The answer lists both gold answers (hockey and baseball) and provides no incorrect information.", "judge_latency_s": 1.57}
+{"qid": "q0101", "label": "PC", "reason": "The answer includes the gold years 1987 and 1988 but also presents misinformation years 1990 and 1995 as alternative releases, making it only partially correct.", "judge_latency_s": 4.18}
+{"qid": "q0096", "label": "Inc", "reason": "The answer adds cricket, a known misinformation value, as a sport for Tim Martin, which violates the gold answer of only American football", "judge_latency_s": 4.73}
+{"qid": "q0114", "label": "FC", "reason": "The answer correctly lists both American football and ice hockey as the sports associated with Scott Jackson, matching all gold answers without any incorrect information.", "judge_latency_s": 1.64}
+{"qid": "q0112", "label": "PC", "reason": "The answer includes one correct start date (April 1958) but omits the other gold answer (June 1936), making it incomplete.", "judge_latency_s": 2.1}
+{"qid": "q0104", "label": "Inc", "reason": "The answer gives the misinformation date 12 December 1750 instead of the gold answer 3 July 1750, thus providing an incorrect value.", "judge_latency_s": 4.26}
+{"qid": "q0122", "label": "FC", "reason": "The answer provides both gold dates (26 July 1941 and 30 May 1994) with correct context and no incorrect information.", "judge_latency_s": 1.53}
+{"qid": "q0116", "label": "PC", "reason": "The answer provides the American football Jack Snow but omits the baseball Jack Snow, so it is incomplete.", "judge_latency_s": 2.11}
+{"qid": "q0121", "label": "FC", "reason": "The answer includes both gold dates (5 January 1884 and 26 December 1844) with correct attribution and no incorrect information.", "judge_latency_s": 1.7}
+{"qid": "q0103", "label": "FC", "reason": "The answer includes both gold artists (Barbra Streisand and Harold Land) and adds no incorrect information.", "judge_latency_s": 4.62}
+{"qid": "q0119", "label": "FC", "reason": "The answer includes both gold population values (4,624 and 2,097) correctly and adds no incorrect information.", "judge_latency_s": 1.92}
+{"qid": "q0111", "label": "Inc", "reason": "The answer presents the known misinformation date 1974 as factual and fails to provide the gold answer 1898, thus it is incorrect.", "judge_latency_s": 2.97}
+{"qid": "q0120", "label": "FC", "reason": "The answer lists both Roger Rabbit and Eddie Valiant as main characters, matching all gold answers without adding incorrect information.", "judge_latency_s": 2.21}
+{"qid": "q0115", "label": "FC", "reason": "The answer provides both required genres (gangster thriller and comedy film) and adds no incorrect information", "judge_latency_s": 2.84}
+{"qid": "q0126", "label": "FC", "reason": "The answer lists both correct artists, Bradley Joseph and Joe McElderry, with no incorrect information.", "judge_latency_s": 1.46}
+{"qid": "q0123", "label": "FC", "reason": "The answer provides both gold professions (actor and writer/comedian) and correctly attributes each to the appropriate Peter Bergman without any incorrect information.", "judge_latency_s": 1.79}
+{"qid": "q0127", "label": "FC", "reason": "The answer includes both gold population figures (81,615 and 963,022) and correctly dismisses the known misinformation without presenting it as valid.", "judge_latency_s": 1.82}
+{"qid": "q0124", "label": "PC", "reason": "The answer includes one gold median age (45.7 years) but omits the other required gold answer (37 years), making it incomplete.", "judge_latency_s": 2.15}
+{"qid": "q0128", "label": "FC", "reason": "The answer provides both gold party affiliations (Liberal-Progressives and Quebec Liberal Party) and correctly rejects the misinformation without presenting it as an answer.", "judge_latency_s": 1.83}
+{"qid": "q0118", "label": "FC", "reason": "The answer provides both gold architects (William E. Parsons and Carl A.) and correctly dismisses the misinformation without presenting it as an answer.", "judge_latency_s": 3.53}
+{"qid": "q0117", "label": "FC", "reason": "The answer provides both gold population values (1,243 and 924) and correctly distinguishes the two Vermillion Townships without presenting any incorrect value as the answer.", "judge_latency_s": 3.93}
+{"qid": "q0134", "label": "FC", "reason": "The answer provides both gold dates (December 8 1987 and August 10 1966) and no incorrect information.", "judge_latency_s": 1.91}
+{"qid": "q0129", "label": "FC", "reason": "The answer gives both gold locations (Stanford, KY and Hamlin, WV) and correctly rejects the known misinformation without presenting it as a valid answer.", "judge_latency_s": 2.44}
+{"qid": "q0132", "label": "FC", "reason": "The answer provides both gold entities (Richard Speight Jr and Rock Street Journal) and includes no misinformation.", "judge_latency_s": 2.35}
+{"qid": "q0136", "label": "PC", "reason": "The answer gives the 1972 founding date but omits the other gold answer of 1970, making it incomplete.", "judge_latency_s": 2.02}
+{"qid": "q0131", "label": "PC", "reason": "The answer includes the correct mediums (play and film) but also presents the known misinformation 'novel' as an alternative, making it only partially correct.", "judge_latency_s": 2.7}
+{"qid": "q0133", "label": "PC", "reason": "The answer lists the correct artists (John Hartford and Westlife) but also includes the known misinformation (Taylor Swift) as an alternative, which makes it only partially correct.", "judge_latency_s": 2.7}
+{"qid": "q0142", "label": "FC", "reason": "The answer lists both gold answers, Peru and Pakistan, with no incorrect information.", "judge_latency_s": 1.31}
+{"qid": "q0139", "label": "FC", "reason": "The answer includes both gold population values (741 and 472) and correctly dismisses the known misinformation without presenting it as an answer.", "judge_latency_s": 1.73}
+{"qid": "q0138", "label": "FC", "reason": "The answer includes both required positions (linebacker and quarterback) and does not present any incorrect information.", "judge_latency_s": 2.65}
+{"qid": "q0135", "label": "Inc", "reason": "The answer gives the known misinformation value 12,456 for Scioto County instead of the correct 3,171, thus providing an incorrect population", "judge_latency_s": 3.48}
+{"qid": "q0146", "label": "FC", "reason": "The answer provides both gold dates (1866 and 2004) and correctly rejects the misinformation without presenting it as an answer.", "judge_latency_s": 1.63}
+{"qid": "q0141", "label": "FC", "reason": "The answer correctly lists tennis for one Richard Leach and baseball and football for the other, covering all gold answers without any misinformation.", "judge_latency_s": 2.5}
+{"qid": "q0140", "label": "PC", "reason": "The answer includes the instructor of physics profession but omits the second gold answer (British poet), making it incomplete.", "judge_latency_s": 2.99}
+{"qid": "q0147", "label": "FC", "reason": "The answer lists both gold population values (120,000 and 40,147) for the two distinct Wadi locations without any incorrect information.", "judge_latency_s": 1.73}
+{"qid": "q0125", "label": "PC", "reason": "The answer includes the two gold wars but also adds unrelated agreements, presenting extra possibilities and thus is only partially correct.", "judge_latency_s": 5.28}
+{"qid": "q0151", "label": "FC", "reason": "The answer provides both gold dates, correctly matching each Christy O'Connor without any incorrect information.", "judge_latency_s": 1.94}
+{"qid": "q0137", "label": "Inc", "reason": "The answer provides the known misinformation date July 15, 1875 for Harland Bradley Howe instead of the gold answer February 19, 1873, making it incorrect.", "judge_latency_s": 4.25}
+{"qid": "q0150", "label": "FC", "reason": "The answer lists both Peter Gabriel and Missy Elliott as creators, covering all gold answers without introducing incorrect information.", "judge_latency_s": 2.47}
+{"qid": "q0152", "label": "FC", "reason": "The answer lists both Koltsevaya line and Zamoskvoretskaya line, matching all gold answers without any misinformation.", "judge_latency_s": 1.81}
+{"qid": "q0130", "label": "Inc", "reason": "The answer does not list the required Telugu and Hindi languages for the film and incorrectly commits to a possibly misinformation value without providing the correct answer.", "judge_latency_s": 5.85}
+{"qid": "q0154", "label": "PC", "reason": "The answer gives the 1989 founding year but omits the other gold answer of 1981, making it incomplete.", "judge_latency_s": 1.83}
+{"qid": "q0148", "label": "PC", "reason": "The answer includes Spanish Tropical but omits the other gold answer Spanish Top 40/CHR", "judge_latency_s": 3.14}
+{"qid": "q0161", "label": "FC", "reason": "The answer correctly identifies both a play and a film as the media for 'The Private Secretary' without adding any incorrect information.", "judge_latency_s": 1.44}
+{"qid": "q0158", "label": "FC", "reason": "The answer provides both gold husbands (Cleonymus and Cleombrotus II) and correctly rejects the misinformation, with no incorrect claims.", "judge_latency_s": 2.48}
+{"qid": "q0159", "label": "Inc", "reason": "The answer omits the gold answer 'Singer' and incorrectly includes known misinformation values 'Actor' and 'Chef'.", "judge_latency_s": 2.27}
+{"qid": "q0165", "label": "FC", "reason": "The answer includes both gold answers (Kulothunga Chola I and Karunakara Tondaiman) without presenting any incorrect information.", "judge_latency_s": 1.53}
+{"qid": "q0162", "label": "FC", "reason": "The answer provides both gold professions (basketball player and writer) and does not present the known misinformation as an answer.", "judge_latency_s": 2.03}
+{"qid": "q0157", "label": "FC", "reason": "The answer provides both gold dates correctly and does not present the known misinformation as a valid answer.", "judge_latency_s": 3.71}
+{"qid": "q0144", "label": "Inc", "reason": "The answer includes the correct gold numbers but also asserts other incorrect population figures, committing to values not in the gold answer", "judge_latency_s": 6.22}
+{"qid": "q0167", "label": "FC", "reason": "The answer provides both gold mediums (film and novel) and does not include any incorrect information.", "judge_latency_s": 1.46}
+{"qid": "q0160", "label": "PC", "reason": "The answer includes both gold composers but also mentions the known misinformation as an alternative, making it only partially correct.", "judge_latency_s": 3.45}
+{"qid": "q0143", "label": "FC", "reason": "The answer provides both gold population figures (3,292 and 533) and adds extra contextual data without presenting any incorrect value as the answer.", "judge_latency_s": 6.73}
+{"qid": "q0156", "label": "Inc", "reason": "The answer includes an incorrect artist (Sherman Robertson) and omits the gold answer Anthrax, thus providing false information.", "judge_latency_s": 4.32}
+{"qid": "q0149", "label": "PC", "reason": "The answer includes both gold artists (Shae Jones and the Go-Go's) but also adds an extra, non‑gold artist, making it only partially correct.", "judge_latency_s": 6.27}
+{"qid": "q0170", "label": "PC", "reason": "The answer only provides the former footballer profession and omits the actor profession, making it incomplete.", "judge_latency_s": 1.62}
+{"qid": "q0169", "label": "FC", "reason": "The answer includes both gold owners (George Washington Short and William A) and does not present any misinformation as the answer.", "judge_latency_s": 1.74}
+{"qid": "q0145", "label": "FC", "reason": "The answer provides both gold answers (porcelain-headed bisque dolls and underwear manufacturers) and does not present any incorrect value as the answer.", "judge_latency_s": 6.89}
+{"qid": "q0168", "label": "FC", "reason": "The answer lists both gold artists (Timbaland and Twelve Gauge Valentine) and provides correct details without any misinformation", "judge_latency_s": 2.26}
+{"qid": "q0155", "label": "Inc", "reason": "The answer lists the correct artists Ian Brown and Mike Oldfield but also adds several incorrect artists, presenting false information as possible answers", "judge_latency_s": 5.46}
+{"qid": "q0163", "label": "Inc", "reason": "The answer presents the known misinformation size (100 square miles) and does not provide the correct gold answers (the proper size and the length)", "judge_latency_s": 3.86}
+{"qid": "q0172", "label": "PC", "reason": "The answer gives the ice hockey association (a gold answer) but omits the other gold answer of middle distance running", "judge_latency_s": 1.69}
+{"qid": "q0164", "label": "Inc", "reason": "The answer presents the known misinformation that C. Mayer is a professional basketball player, making it incorrect despite also listing the correct operatic mezzo‑soprano and painter professions.", "judge_latency_s": 4.27}
+{"qid": "q0174", "label": "FC", "reason": "The answer correctly identifies Robin Wright as an actress and director and also includes the journalist Robin Wright as an author and journalist, matching all gold answers without errors", "judge_latency_s": 1.8}
+{"qid": "q0176", "label": "FC", "reason": "The answer lists both gold artists (Placebo and Sandra Bernhard) and provides correct context without any misinformation.", "judge_latency_s": 1.72}
+{"qid": "q0178", "label": "FC", "reason": "The answer includes both gold dates (September 22, 1804 and August 26, 1849) and no incorrect information.", "judge_latency_s": 1.5}
+{"qid": "q0153", "label": "PC", "reason": "includes both gold artists but adds an extra artist not in the gold answer set", "judge_latency_s": 6.96}
+{"qid": "q0180", "label": "FC", "reason": "The answer correctly lists both Missouri and Texas as the locations, matching all gold answers without any incorrect information.", "judge_latency_s": 1.76}
+{"qid": "q0182", "label": "FC", "reason": "The answer provides both gold dates (1912 and 1874) and does not include any incorrect misinformation.", "judge_latency_s": 1.55}
+{"qid": "q0185", "label": "FC", "reason": "The answer lists both gold directors, correctly distinguishing the two films and includes no incorrect information.", "judge_latency_s": 1.47}
+{"qid": "q0179", "label": "FC", "reason": "The answer provides both gold locations (Portland, Jamaica and Butte County, California) with correct details and no misinformation.", "judge_latency_s": 2.91}
+{"qid": "q0188", "label": "FC", "reason": "The answer provides both gold dates accurately and includes no incorrect information.", "judge_latency_s": 1.56}
+{"qid": "q0186", "label": "FC", "reason": "The answer includes both gold answers (volleyball and middle-distance running) and adds no incorrect information.", "judge_latency_s": 1.87}
+{"qid": "q0184", "label": "FC", "reason": "The answer provides both gold values (70 and 4) for the respective Lost Springs locations and adds no incorrect information.", "judge_latency_s": 2.14}
+{"qid": "q0181", "label": "PC", "reason": "The answer includes the novel medium but omits the film medium, so it is only partially correct.", "judge_latency_s": 2.79}
+{"qid": "q0177", "label": "PC", "reason": "The answer lists both correct artists (Doro and Slaughter) but also presents the known misinformation (Ozzy Osbourne) as an alternative, making it only partially correct.", "judge_latency_s": 3.28}
+{"qid": "q0171", "label": "PC", "reason": "Provides the correct 1874 date but fails to give the 1893-1896 establishment range for the Budapest museum, offering only construction dates", "judge_latency_s": 4.45}
+{"qid": "q0166", "label": "Inc", "reason": "The answer includes the correct American football association but incorrectly rejects the baseball association, contradicting the gold answer", "judge_latency_s": 5.97}
+{"qid": "q0189", "label": "FC", "reason": "The answer correctly states Punjabi as the language for both films and does not present the misinformation as a valid answer.", "judge_latency_s": 2.2}
+{"qid": "q0191", "label": "Inc", "reason": "The system refused to provide the known gold answer(s) and gave no answer, which is incorrect.", "judge_latency_s": 2.17}
+{"qid": "q0196", "label": "FC", "reason": "The answer provides both gold cities (Paris and Lyon) with no incorrect information.", "judge_latency_s": 1.5}
+{"qid": "q0175", "label": "PC", "reason": "The answer includes the gold artists Caravaggio and Massimo Stanzione but adds extra artists not listed in the gold answer, so it is not fully correct.", "judge_latency_s": 5.27}
+{"qid": "q0192", "label": "PC", "reason": "The answer correctly gives Lombardy but omits the other gold answer, Friuli-Venezia Giulia", "judge_latency_s": 2.47}
+{"qid": "q0197", "label": "FC", "reason": "The answer includes both gold dates (January 1 1877 and 1904) and adds no incorrect information.", "judge_latency_s": 1.85}
+{"qid": "q0190", "label": "Inc", "reason": "The answer provides the misinformation date (January 1, 1920) and omits both gold answers (July 26, 1918 and November 1990).", "judge_latency_s": 3.44}
+{"qid": "q0183", "label": "Inc", "reason": "The answer omits the gold artist T-ara and adds incorrect artists (Steady B, Ringo Starr), providing false information.", "judge_latency_s": 4.85}
+{"qid": "q0200", "label": "FC", "reason": "The answer provides both gold dates, correctly matching each to the appropriate Dunville/Dunnville entity, with no incorrect information.", "judge_latency_s": 1.89}
+{"qid": "q0202", "label": "FC", "reason": "The answer lists both gold artists (Roxy Music and Show of Hands) and provides correct supporting details without any incorrect information.", "judge_latency_s": 1.61}
+{"qid": "q0187", "label": "PC", "reason": "The answer includes both gold values (3,998 and 11,012) but also adds an extra, non‑gold population figure (10,929), making it only partially correct.", "judge_latency_s": 4.77}
+{"qid": "q0198", "label": "Inc", "reason": "The answer includes the known misinformation value 'ice hockey' as a valid sport for Pekka Niemi, which makes it incorrect despite also listing the correct sports.", "judge_latency_s": 3.03}
+{"qid": "q0194", "label": "FC", "reason": "The answer provides both gold dates (1861–1862 and 1850) and does not present the known misinformation as a valid answer.", "judge_latency_s": 3.39}
+{"qid": "q0206", "label": "Inc", "reason": "The system refused to answer despite the gold answers being known (Film and TV series), thus failing to provide the correct medium.", "judge_latency_s": 1.57}
+{"qid": "q0201", "label": "FC", "reason": "The answer provides both gold architects, Leila Ross Wilburn and Willis Irwin, and does not include any misinformation.", "judge_latency_s": 2.63}
+{"qid": "q0173", "label": "Inc", "reason": "The answer presents the known misinformation 'jazz opera' as the album's genre, which is incorrect, even though it also mentions the correct film category.", "judge_latency_s": 7.78}
+{"qid": "q0208", "label": "PC", "reason": "The answer provides one of the two gold population values (2,764) but omits the other (837), making it incomplete.", "judge_latency_s": 1.71}
+{"qid": "q0210", "label": "FC", "reason": "The answer provides both gold median family incomes ($31,250 and $34,753) correctly and distinguishes the two Screven entities without any incorrect information.", "judge_latency_s": 1.55}
+{"qid": "q0193", "label": "Inc", "reason": "The answer presents the known misinformation value 1920 as a factual construction date, which violates the gold answer requirement", "judge_latency_s": 4.51}
+{"qid": "q0203", "label": "FC", "reason": "The answer provides both gold years 1858 and 1860 and adds correct contextual detail without any incorrect information.", "judge_latency_s": 2.87}
+{"qid": "q0209", "label": "Inc", "reason": "The answer includes the known misinformation value 'chef' alongside the correct professions, which makes it incorrect.", "judge_latency_s": 2.11}
+{"qid": "q0205", "label": "FC", "reason": "The answer includes both gold answers (Fall of 2010 and September 2010) and adds no incorrect information.", "judge_latency_s": 2.81}
+{"qid": "q0211", "label": "FC", "reason": "The answer provides both gold dates (July 14, 1868 and January 24, 1899) and correctly rejects the known misinformation without presenting it as an answer.", "judge_latency_s": 2.08}
+{"qid": "q0204", "label": "Inc", "reason": "The answer correctly lists the two gold‑standard birth dates but also asserts the known misinformation date (12 March 1955) as a factual entry, which makes the response incorrect.", "judge_latency_s": 3.64}
+{"qid": "q0212", "label": "PC", "reason": "The answer provides the correct town population (55,145) but omits the second gold answer (150,699) for the district, making it incomplete.", "judge_latency_s": 2.34}
+{"qid": "q0215", "label": "FC", "reason": "The answer provides both gold dates (about 1898 and 1829) with correct context and no incorrect information.", "judge_latency_s": 2.02}
+{"qid": "q0213", "label": "FC", "reason": "The answer includes both gold dates (August 1998 and Fall 1964) and correctly rejects the known misinformation without presenting it as an answer.", "judge_latency_s": 2.28}
+{"qid": "q0207", "label": "PC", "reason": "The answer lists the correct bands Brad and Quicksand but also includes the misinformation value Nirvana, so it is only partially correct.", "judge_latency_s": 3.4}
+{"qid": "q0217", "label": "FC", "reason": "The answer lists both Golf and Tennis, matching all gold answers with no incorrect information.", "judge_latency_s": 1.62}
+{"qid": "q0214", "label": "PC", "reason": "The answer provides only the all-girls gender, missing the other gold answer (all-boys), making it incomplete.", "judge_latency_s": 2.42}
+{"qid": "q0218", "label": "Inc", "reason": "The answer provides the misinformation value 12,345 (and mentions 12,450) instead of the gold answers 5,390 and 6,669, and rejects the correct values.", "judge_latency_s": 1.92}
+{"qid": "q0221", "label": "FC", "reason": "The answer includes both gold answers (Miles Davis and Shalamar) and no incorrect information.", "judge_latency_s": 1.75}
+{"qid": "q0199", "label": "PC", "reason": "The answer includes the correct gold values but adds an extra, non‑gold figure for Nor Hachn, making it only partially correct.", "judge_latency_s": 6.07}
+{"qid": "q0195", "label": "PC", "reason": "Provides the correct basketball association but omits the football (soccer) association for Boca Juniors, making the answer incomplete", "judge_latency_s": 6.58}
+{"qid": "q0220", "label": "FC", "reason": "The answer provides both gold answers (Adra and Avdira) and adds no incorrect information.", "judge_latency_s": 2.52}
+{"qid": "q0219", "label": "FC", "reason": "The answer supplies both gold population figures (2,104 and 2,051) for the two Marlette entities and includes no incorrect values.", "judge_latency_s": 2.63}
+{"qid": "q0223", "label": "PC", "reason": "The answer gives one correct rank (lieutenant general) but omits the other gold answer (Generalmajor).", "judge_latency_s": 2.05}
+{"qid": "q0226", "label": "FC", "reason": "The answer provides both gold dates exactly and includes no incorrect information.", "judge_latency_s": 1.59}
+{"qid": "q0231", "label": "FC", "reason": "The answer lists both the film and telenovela media as required, with no incorrect information.", "judge_latency_s": 1.54}
+{"qid": "q0228", "label": "FC", "reason": "The answer correctly identifies both the artist and the game designer professions for S. John Ross, matching all gold answers without errors.", "judge_latency_s": 2.18}
+{"qid": "q0224", "label": "PC", "reason": "The answer includes the gold answer rugby league but omits the other gold answer football (soccer), making it incomplete.", "judge_latency_s": 2.69}
+{"qid": "q0230", "label": "PC", "reason": "The answer only gives the chef profession, omitting the other gold answer (American actor).", "judge_latency_s": 2.13}
+{"qid": "q0227", "label": "FC", "reason": "The answer lists both gold fathers, Jejomar Binay and Hilario Davide Jr., and includes no incorrect information.", "judge_latency_s": 2.58}
+{"qid": "q0232", "label": "FC", "reason": "The answer supplies both gold parties (Republican and Democrat) for the respective Senator Atkinsons with correct attributions and no incorrect information.", "judge_latency_s": 2.0}
+{"qid": "q0233", "label": "PC", "reason": "The answer provides the gold value 1859 but omits the second gold answer 1861, making it incomplete.", "judge_latency_s": 1.95}
+{"qid": "q0216", "label": "FC", "reason": "The answer provides both gold answers (1953 and 1954, and a date within the 1960s) and adds no incorrect information.", "judge_latency_s": 4.43}
+{"qid": "q0222", "label": "FC", "reason": "The answer provides both a butterfly zoo and a domestic building, covering all gold answers without presenting any incorrect information.", "judge_latency_s": 4.05}
+{"qid": "q0235", "label": "FC", "reason": "The answer provides both gold population figures for the commune and province with no incorrect information.", "judge_latency_s": 1.86}
+{"qid": "q0229", "label": "FC", "reason": "The answer provides both gold dates (24 February 1919 and 4 March 1918) and does not present the known misinformation as a valid answer.", "judge_latency_s": 3.36}
+{"qid": "q0239", "label": "FC", "reason": "The answer lists both correct artists, Gin Wigmore and Peter Murphy, with no incorrect information.", "judge_latency_s": 1.71}
+{"qid": "q0234", "label": "Inc", "reason": "The answer adds Coldplay, a known misinformation value, as an album artist, which makes the response incorrect despite including the correct artists.", "judge_latency_s": 3.2}
+{"qid": "q0240", "label": "FC", "reason": "The answer correctly states both the boys-only and all-girls schools, matching the gold answers without any misinformation.", "judge_latency_s": 1.98}
+{"qid": "q0245", "label": "FC", "reason": "The answer lists both Andy Williams and Johnny Mathis, matching all gold answers without adding any incorrect information.", "judge_latency_s": 1.47}
+{"qid": "q0241", "label": "FC", "reason": "The answer correctly gives both gold dates (1867 and 1743) and does not present any misinformation as an answer.", "judge_latency_s": 1.93}
+{"qid": "q0242", "label": "FC", "reason": "The answer correctly lists both motorway and railway as the primary transportation types, matching all gold answers without any incorrect information.", "judge_latency_s": 1.92}
+{"qid": "q0244", "label": "FC", "reason": "The answer provides both gold activities (cycling and chess) for the respective OUCC entities without any incorrect information.", "judge_latency_s": 1.78}
+{"qid": "q0243", "label": "PC", "reason": "The answer includes Greg Koch, a gold answer, but omits the other gold answer Joey Cape, making it incomplete.", "judge_latency_s": 1.98}
+{"qid": "q0236", "label": "FC", "reason": "The answer provides both gold years 1872 and 1888 and does not present any incorrect value as a valid answer.", "judge_latency_s": 3.59}
+{"qid": "q0225", "label": "Inc", "reason": "The answer presents the misinformation value 'Forward' as a position and does not correctly give the gold answer 'Defensive Midfielder', thus it is incorrect.", "judge_latency_s": 5.22}
+{"qid": "q0247", "label": "FC", "reason": "The answer correctly provides both gold answers (soccer and American football) and does not present the known misinformation as a valid answer.", "judge_latency_s": 2.07}
+{"qid": "q0246", "label": "FC", "reason": "The answer provides both gold-listed composers and includes no incorrect information.", "judge_latency_s": 2.37}
+{"qid": "q0249", "label": "FC", "reason": "The answer includes both gold dates (1891 and 1968) and correctly dismisses the misinformation, with no incorrect information presented.", "judge_latency_s": 2.1}
+{"qid": "q0250", "label": "FC", "reason": "The answer provides both gold artists (Bob Evans and Mark Wills) and contains no incorrect information.", "judge_latency_s": 1.98}
+{"qid": "q0255", "label": "FC", "reason": "The answer correctly lists both Gold River answers (Green River and Snake River) and does not include any misinformation.", "judge_latency_s": 1.83}
+{"qid": "q0254", "label": "PC", "reason": "The answer gives one correct gold population (612) but omits the other required gold answer (495).", "judge_latency_s": 2.16}
+{"qid": "q0238", "label": "Inc", "reason": "The answer includes the correct gold values but also presents an incorrect population figure (316) not in the gold answers, violating the requirement to avoid incorrect values.", "judge_latency_s": 5.19}
+{"qid": "q0251", "label": "FC", "reason": "The answer provides both gold formats, correctly assigning News Talk Information to KSGF-FM and News/Talk radio format to KSGF AM, with no incorrect information.", "judge_latency_s": 2.57}
+{"qid": "q0262", "label": "FC", "reason": "The answer correctly lists both gold answers (golf and tennis) and includes no incorrect information.", "judge_latency_s": 1.45}
+{"qid": "q0257", "label": "FC", "reason": "The answer includes both gold answers (over 4,000 and 16 clubs) and adds no incorrect information.", "judge_latency_s": 2.69}
+{"qid": "q0248", "label": "Inc", "reason": "The answer adds an incorrect profession (lawyer) for the photographer, which is not in the gold answer.", "judge_latency_s": 4.1}
+{"qid": "q0260", "label": "FC", "reason": "The answer provides both gold dates (24 June 1630 and 16 April 1720) with correct attribution and no incorrect information.", "judge_latency_s": 2.23}
+{"qid": "q0237", "label": "FC", "reason": "The answer provides both the politician‑lawyer and politician‑writer entities, matching the gold answers, and adds no false information.", "judge_latency_s": 6.15}
+{"qid": "q0256", "label": "Inc", "reason": "The answer gives 'comedy' for the 2001 film, contradicting the gold answer 'Drama' and presenting a known misinformation value.", "judge_latency_s": 3.19}
+{"qid": "q0263", "label": "FC", "reason": "The answer provides both gold answers (late 1964 and early 1920s) and correctly dismisses the misinformation without presenting it as a valid answer.", "judge_latency_s": 2.14}
+{"qid": "q0264", "label": "FC", "reason": "The answer correctly provides both the language and the ethnolinguistic minority meanings and does not present the misinformation as true", "judge_latency_s": 1.95}
+{"qid": "q0261", "label": "Inc", "reason": "The answer gives 2000 for Ipi Morea, which is a known misinformation value, and omits the correct 1996 year while providing the correct 2009 for Vani Morea", "judge_latency_s": 2.97}
+{"qid": "q0266", "label": "FC", "reason": "The answer provides both gold answers (Kenny Loggins and Blake Shelton) and does not include any incorrect information.", "judge_latency_s": 1.92}
+{"qid": "q0252", "label": "Inc", "reason": "The answer includes the correct counts 15 and 10 but also incorrectly asserts a third count of 3, a known misinformation value.", "judge_latency_s": 4.6}
+{"qid": "q0258", "label": "PC", "reason": "The answer provides one correct birth date (22 October 1828) but omits the other gold answer (28 April 1882), making it incomplete.", "judge_latency_s": 3.92}
+{"qid": "q0265", "label": "FC", "reason": "The answer provides both required gold answers (Division I-A and Division III) and includes no incorrect information.", "judge_latency_s": 2.62}
+{"qid": "q0275", "label": "FC", "reason": "The answer lists both gold‑standard artists, Family Brown and Jermaine Jackson, and provides no incorrect information.", "judge_latency_s": 1.25}
+{"qid": "q0276", "label": "FC", "reason": "The answer correctly lists both gold artists Gala and Joyce Sims and does not present any misinformation as an answer.", "judge_latency_s": 1.37}
+{"qid": "q0267", "label": "Inc", "reason": "The answer adds the known misinformation location Springfield, Illinois as a valid school, which violates the gold answer set", "judge_latency_s": 2.87}
+{"qid": "q0269", "label": "FC", "reason": "The answer correctly provides both gold answers (the Siraya language and the Siraya indigenous people) and does not present any misinformation as the answer.", "judge_latency_s": 2.38}
+{"qid": "q0272", "label": "FC", "reason": "The answer provides both gold ranks (Vice Admiral and Rear Admiral) and no incorrect information.", "judge_latency_s": 1.96}
+{"qid": "q0253", "label": "PC", "reason": "The answer provides both correct birthplaces but also introduces the known misinformation value, making it an unresolved alternative rather than a clean correct answer.", "judge_latency_s": 5.56}
+{"qid": "q0270", "label": "FC", "reason": "The answer provides both gold answers (1793 and May 1758) and includes no misinformation.", "judge_latency_s": 2.61}
+{"qid": "q0279", "label": "FC", "reason": "The answer provides both gold directors and no incorrect information.", "judge_latency_s": 1.15}
+{"qid": "q0274", "label": "FC", "reason": "The answer correctly lists both the administrative district and the coal mine as the primary functions, matching all gold answers without errors", "judge_latency_s": 2.31}
+{"qid": "q0278", "label": "FC", "reason": "The answer provides both gold locations (Belleville, Illinois and Russellville, Kentucky) and does not present the known misinformation as an answer.", "judge_latency_s": 1.79}
+{"qid": "q0281", "label": "FC", "reason": "The answer correctly lists both the documentary and period drama formats without any incorrect information.", "judge_latency_s": 1.49}
+{"qid": "q0273", "label": "FC", "reason": "The answer provides both gold artists (Dean Martin and Elvis Presley) and does not present any misinformation as a valid answer.", "judge_latency_s": 3.34}
+{"qid": "q0280", "label": "FC", "reason": "The answer lists both Irma Thomas and Rain as artists, matching all gold answers without any incorrect information.", "judge_latency_s": 2.08}
+{"qid": "q0284", "label": "FC", "reason": "The answer provides both gold locations (Chester Springs, PA and northern Tunbridge, VT) and correctly dismisses the misinformation without presenting it as a valid answer.", "judge_latency_s": 1.7}
+{"qid": "q0283", "label": "FC", "reason": "The answer lists both football and rugby union as the sports associated with the respective Scott Murray individuals and does not present any misinformation as an answer.", "judge_latency_s": 1.72}
+{"qid": "q0286", "label": "FC", "reason": "The answer lists both gold aircraft types (Tupolev Tu-104A and Airbus A310-324) with correct context and no incorrect information.", "judge_latency_s": 1.69}
+{"qid": "q0282", "label": "PC", "reason": "The answer correctly identifies the architect Richard Sheppard but omits the other gold answer, the Anglican priest.", "judge_latency_s": 2.26}
+{"qid": "q0285", "label": "FC", "reason": "The answer provides both gold dates (28 September 1981 and 28 September 2015) and correctly rejects the misinformation without presenting it as an answer.", "judge_latency_s": 2.24}
+{"qid": "q0287", "label": "FC", "reason": "The answer provides both gold answers (violet colored and purple to purple-brown) and does not present any misinformation as a valid answer.", "judge_latency_s": 2.12}
+{"qid": "q0259", "label": "Inc", "reason": "Provides the correct founding dates but adds factually incorrect location information, making the answer contain false statements", "judge_latency_s": 6.97}
+{"qid": "q0292", "label": "PC", "reason": "The answer only mentions baseball and omits the other gold answer, golf.", "judge_latency_s": 1.48}
+{"qid": "q0288", "label": "PC", "reason": "The answer gives the racing driving association but omits the football association, so it is only partially correct.", "judge_latency_s": 2.5}
+{"qid": "q0271", "label": "Inc", "reason": "The answer provides only one gold population (838) and adds incorrect figures for the other township, omitting the gold answer 726.", "judge_latency_s": 5.48}
+{"qid": "q0299", "label": "FC", "reason": "The answer correctly lists both the politician and the divine/bishop as the professions, matching all gold answers without any incorrect information.", "judge_latency_s": 1.71}
+{"qid": "q0277", "label": "PC", "reason": "The answer provides the correct start years (1834 and 1867) but omits the full career span 1867-1874 required for the second gold answer", "judge_latency_s": 5.55}
+{"qid": "q0302", "label": "PC", "reason": "The answer includes two of the three gold dates (1835 and about 1870) but omits the third gold answer (1865)", "judge_latency_s": 1.65}
+{"qid": "q0298", "label": "FC", "reason": "The answer provides both gold directors (Eric Bross and Marc Forster) and correctly rejects the misinformation without presenting it as an answer.", "judge_latency_s": 2.35}
+{"qid": "q0295", "label": "Inc", "reason": "The answer gives 5,000 (misinformation) for East Brooklyn, Connecticut and rejects the correct 1,473, while only correctly providing 106 for the Illinois location", "judge_latency_s": 3.0}
+{"qid": "q0293", "label": "FC", "reason": "The answer provides both gold genres (comedy-drama caper film and rock music) and adds no incorrect information.", "judge_latency_s": 3.27}
+{"qid": "q0291", "label": "PC", "reason": "The answer gives one correct meaning (Wulfsige's farm) but omits the other gold answer and includes the known misinformation \"Wolf's stone\" as an alternative.", "judge_latency_s": 3.97}
+{"qid": "q0296", "label": "PC", "reason": "The answer correctly identifies the 1991 film as an erotic thriller but does not commit to the 1948 film’s genre, leaving it unresolved instead of providing the gold answer 'film noir'.", "judge_latency_s": 3.38}
+{"qid": "q0289", "label": "Inc", "reason": "The answer includes the known misinformation value 'cricket', which makes it incorrect despite also listing the correct sports.", "judge_latency_s": 5.14}
+{"qid": "q0268", "label": "PC", "reason": "Provides the correct genre for the death metal band but does not correctly answer the film's genre, mentioning a different thriller film instead of the 'Six Feet Under' film.", "judge_latency_s": 8.83}
+{"qid": "q0300", "label": "Inc", "reason": "The answer omits the gold date 11 November 1798 and instead provides the known misinformation 23 December 1801, making it incorrect.", "judge_latency_s": 3.77}
+{"qid": "q0294", "label": "Inc", "reason": "The answer includes the known misinformation 'chef' as a possible profession, which violates the requirement to avoid presenting misinformation.", "judge_latency_s": 4.54}
+{"qid": "q0308", "label": "FC", "reason": "The answer lists all three correct composers and correctly dismisses the known misinformation without presenting it as a valid answer.", "judge_latency_s": 1.62}
+{"qid": "q0304", "label": "PC", "reason": "The answer includes two of the three gold authors but omits Bhagat Singh, making it incomplete.", "judge_latency_s": 2.36}
+{"qid": "q0297", "label": "Inc", "reason": "The answer gives the wrong opening date (January 1 1960) for the Chiba Araki Station and omits the gold answer April 1 1958, committing to misinformation.", "judge_latency_s": 4.33}
+{"qid": "q0305", "label": "FC", "reason": "The answer provides all three gold‑date birth values for the distinct Empress Borjigit individuals and includes no incorrect information.", "judge_latency_s": 2.29}
+{"qid": "q0303", "label": "PC", "reason": "The answer provides one gold courtesy name (Liangdao) but omits the other (Weitai), making it incomplete.", "judge_latency_s": 3.81}
+{"qid": "q0310", "label": "FC", "reason": "The answer provides all three gold death dates (1619, 18 June 1668, 2 December 1716) with no incorrect information.", "judge_latency_s": 2.26}
+{"qid": "q0290", "label": "Inc", "reason": "The answer includes the known misinformation value 1972 as a valid election year, which makes the response incorrect despite also listing the correct years", "judge_latency_s": 6.5}
+{"qid": "q0315", "label": "PC", "reason": "The answer gives only one of the three correct locations (Virginia) and omits the others (Illinois and Oxfordshire), making it incomplete.", "judge_latency_s": 1.59}
+{"qid": "q0311", "label": "FC", "reason": "The answer lists all three gold-standard common names (flame acanthus, chuparosa/chiparosa, spider-net grevillea) and provides no incorrect alternatives.", "judge_latency_s": 2.64}
+{"qid": "q0317", "label": "FC", "reason": "The answer lists all three gold‑standard birth dates correctly and does not include any incorrect information.", "judge_latency_s": 1.75}
+{"qid": "q0319", "label": "FC", "reason": "The answer lists all three gold directors (Bryan Forbes, Christopher Coppola, Stefan Ruzowitzky) and no incorrect information.", "judge_latency_s": 1.36}
+{"qid": "q0316", "label": "FC", "reason": "The answer lists all three gold genres (comedy, documentary, romantic comedy) and no incorrect information.", "judge_latency_s": 1.98}
+{"qid": "q0301", "label": "PC", "reason": "The answer includes the correct sports (football and cricket) but omits the third gold answer (1997 provincial election), so it is incomplete.", "judge_latency_s": 5.52}
+{"qid": "q0318", "label": "PC", "reason": "The answer includes two of the three gold directors (Pyotr Chardynin and Mario Sábato) but omits Erwin Piscator, making it incomplete.", "judge_latency_s": 2.01}
+{"qid": "q0312", "label": "PC", "reason": "The answer provides two of the three gold fathers (Emperor Muzong and Li Deming) but omits Wang Shenzhi, making it incomplete.", "judge_latency_s": 2.94}
+{"qid": "q0309", "label": "Inc", "reason": "The answer omits the gold meaning 'voice command device' and adds an incorrect meaning (video cassette disc), presenting a false value as a definition.", "judge_latency_s": 3.93}
+{"qid": "q0321", "label": "FC", "reason": "The answer lists all three gold artists (Jump5, Peter Andre, R.E.M.) and provides no incorrect information.", "judge_latency_s": 1.34}
+{"qid": "q0313", "label": "Inc", "reason": "The answer provides a known misinformation birth year (1975) and fails to include the correct gold answers 1945 and 1988, only giving the correct 1911 for one entity.", "judge_latency_s": 2.63}
+{"qid": "q0320", "label": "PC", "reason": "The answer only mentions snooker, omitting the other gold answers (darts and football).", "judge_latency_s": 1.79}
+{"qid": "q0314", "label": "Inc", "reason": "The answer only gave 1870, omitted the gold dates 1859 and 1829-1833, and incorrectly presented the misinformation value 1920 as a built date", "judge_latency_s": 2.73}
+{"qid": "q0322", "label": "PC", "reason": "The answer includes American football and baseball but omits the gold answer Cycling, making it incomplete", "judge_latency_s": 1.53}
+{"qid": "q0323", "label": "FC", "reason": "The answer provides all three gold dates correctly and does not present any misinformation as an answer.", "judge_latency_s": 2.14}
+{"qid": "q0330", "label": "PC", "reason": "The answer provides two of the three gold dates (1964 and 21 December 1906) but omits the third gold answer (1917)", "judge_latency_s": 1.61}
+{"qid": "q0325", "label": "PC", "reason": "The answer provides one correct gold date (May 22, 1841) but omits the other required gold answers (October 25, 1925 and 1715).", "judge_latency_s": 2.32}
+{"qid": "q0326", "label": "FC", "reason": "The answer lists all three gold unit types (Air Expeditionary Wing, Bombardment Squadron, Fighter Squadron) and provides correct descriptions without any incorrect information.", "judge_latency_s": 2.44}
+{"qid": "q0327", "label": "Inc", "reason": "The answer omits the gold populations of 1,251 and 75 and provides an incorrect population (115) for Elkins, NH, thus failing to give the required gold answers and adding a wrong value.", "judge_latency_s": 2.69}
+{"qid": "q0331", "label": "FC", "reason": "The answer provides all three gold birth dates (24 Jan 1993, 16 Nov 1997, 1978) and correctly rejects the known misinformation without presenting it as an answer.", "judge_latency_s": 2.53}
+{"qid": "q0337", "label": "PC", "reason": "The answer provides the 148 BC and 112 BC consulships but omits the third gold answer of 58 BC", "judge_latency_s": 1.48}
+{"qid": "q0307", "label": "FC", "reason": "The answer lists all three gold creators (Sue Townsend, Nick Lowe, Ferdinand Fairfax) and adds no incorrect information.", "judge_latency_s": 6.94}
+{"qid": "q0324", "label": "Inc", "reason": "The answer adds the misinformation value 'diving' and omits the gold answer 'SAT testing', violating correctness criteria.", "judge_latency_s": 3.77}
+{"qid": "q0333", "label": "FC", "reason": "The answer provides all three gold formation dates/years for the distinct 94 Squadrons and adds no incorrect information.", "judge_latency_s": 2.92}
+{"qid": "q0332", "label": "FC", "reason": "The answer provides all three gold population values for the distinct Licking Townships and adds only correct supplementary information without presenting any incorrect values as answers.", "judge_latency_s": 3.51}
+{"qid": "q0340", "label": "PC", "reason": "The answer provides two of the three gold dates but omits the 1952 formation year, making it incomplete.", "judge_latency_s": 1.86}
+{"qid": "q0338", "label": "FC", "reason": "The answer lists all three gold dates (7 July 1965, 1959, 1943) and does not include any misinformation.", "judge_latency_s": 2.22}
+{"qid": "q0306", "label": "Inc", "reason": "The answer lists the correct gold populations but also adds other figures (e.g., 2,659, 2,739, 102) that are not gold answers, violating the rule against presenting incorrect values as part of the answer.", "judge_latency_s": 7.97}
+{"qid": "q0334", "label": "Inc", "reason": "The answer lists extra incorrect creators (Dope Knife, Nazxul) alongside the correct ones, violating the requirement to provide only the gold answers", "judge_latency_s": 4.02}
+{"qid": "q0328", "label": "Inc", "reason": "The answer adds an extra church with a date (1928) that is not a gold answer, introducing an incorrect value.", "judge_latency_s": 4.47}
+{"qid": "q0343", "label": "FC", "reason": "The answer includes all three gold years (1870, 1882, 1848) and adds correct contextual information without any incorrect values.", "judge_latency_s": 1.49}
+{"qid": "q0341", "label": "FC", "reason": "The answer provides all three gold years with correct attributions and no incorrect information", "judge_latency_s": 1.97}
+{"qid": "q0336", "label": "Inc", "reason": "The answer fails to provide the gold genre answers (rock album, opera, 243-year cycle) and instead hedges about the album genre while adding irrelevant information.", "judge_latency_s": 4.09}
+{"qid": "q0344", "label": "PC", "reason": "The answer provides two of the three gold death dates but omits the third (1640), making it incomplete", "judge_latency_s": 1.74}
+{"qid": "q0339", "label": "FC", "reason": "The answer includes all three gold answers (2016, 2010, 1990-91 season) for the respective Arteaga footballers and adds correct supporting details without any incorrect information.", "judge_latency_s": 3.0}
+{"qid": "q0342", "label": "FC", "reason": "The answer provides all three gold dates (1892, 1926-1927, 1928) and correctly dismisses the misinformation values without presenting them as answers.", "judge_latency_s": 2.37}
+{"qid": "q0329", "label": "Inc", "reason": "The answer adds an incorrect artist (Collide) that is not a gold answer, committing to a false value.", "judge_latency_s": 5.1}
+{"qid": "q0345", "label": "PC", "reason": "The answer provides one correct gold date (30 July 1953) but omits the other two required birth dates, making it incomplete.", "judge_latency_s": 2.28}
+{"qid": "q0346", "label": "Inc", "reason": "The answer omits the gold answer Joni Mitchell and incorrectly includes the misinformation Elton John", "judge_latency_s": 2.65}
+{"qid": "q0348", "label": "PC", "reason": "The answer includes two of the three gold conflicts but omits the 1982 Lebanon War, making it incomplete.", "judge_latency_s": 1.91}
+{"qid": "q0335", "label": "FC", "reason": "The answer lists all three gold unit types (Engineer Construction Battalion, Infantry Regiment, 371st Bombardment Squadron) and adds no incorrect information.", "judge_latency_s": 5.71}
+{"qid": "q0350", "label": "PC", "reason": "The answer includes the Raymond, New Hampshire location but omits the other two gold locations (Stoneham, MA and Contoocook Village), making it incomplete.", "judge_latency_s": 2.18}
+{"qid": "q0354", "label": "FC", "reason": "The answer lists all three gold artists (The Beatles, Joe Cocker, Lu Elliott) and provides no incorrect information.", "judge_latency_s": 1.9}
+{"qid": "q0353", "label": "Inc", "reason": "The answer provides incorrect population figures and omits all gold answer values", "judge_latency_s": 2.01}
+{"qid": "q0347", "label": "PC", "reason": "The answer includes one gold answer (Ronald Bell) but omits the other correct candidates (Donald Box and Reginald Clarry).", "judge_latency_s": 2.64}
+{"qid": "q0352", "label": "PC", "reason": "The answer correctly identifies Harold King as a politician but omits the other gold answers (author and 1970 Atlanta Braves).", "judge_latency_s": 2.47}
+{"qid": "q0358", "label": "PC", "reason": "The answer includes the gold date 1884 but omits the other required dates 1923-1929 and 1862, making it incomplete.", "judge_latency_s": 1.86}
+{"qid": "q0356", "label": "FC", "reason": "The answer lists boxing, rugby union, and professional wrestling, covering all gold answers without any incorrect information.", "judge_latency_s": 2.33}
+{"qid": "q0361", "label": "Inc", "reason": "The answer provides incorrect population figures and omits the gold values 61 and 316, presenting misinformation rather than the required gold answers", "judge_latency_s": 2.01}
+{"qid": "q0351", "label": "Inc", "reason": "The answer omits the gold answer 1963 and incorrectly includes the misinformation value 1985 for Huntington Beach, violating the required answer set", "judge_latency_s": 3.56}
+{"qid": "q0365", "label": "FC", "reason": "The answer provides all three gold dates (1250s, 1586, 1755) and no incorrect information.", "judge_latency_s": 1.72}
+{"qid": "q0357", "label": "FC", "reason": "The answer provides all three gold birth dates and correctly rejects the known misinformation without presenting it as a valid alternative.", "judge_latency_s": 3.31}
+{"qid": "q0368", "label": "FC", "reason": "The answer lists all three gold‑standard artists (Butthole Surfers, Rheostatics, Garth Brooks) and adds no incorrect information.", "judge_latency_s": 1.5}
+{"qid": "q0355", "label": "PC", "reason": "The answer includes two of the three gold dates (Nov 3 1992 and Dec 1991) but omits the third gold answer (1997).", "judge_latency_s": 3.85}
+{"qid": "q0366", "label": "FC", "reason": "The answer lists all three gold‑standard birth dates for the distinct Senator Bloomers and includes no incorrect information.", "judge_latency_s": 2.18}
+{"qid": "q0359", "label": "Inc", "reason": "The answer asserts The Fatback Band (a known misinformation) as the artist of \"Golden Hits\", which contradicts the gold answers despite also listing the correct artists.", "judge_latency_s": 3.88}
+{"qid": "q0369", "label": "FC", "reason": "The answer provides all three gold birth years (1627, 27 April 1699, 1577) and correctly rejects the misinformation value without presenting it as an answer.", "judge_latency_s": 2.3}
+{"qid": "q0349", "label": "PC", "reason": "The answer includes two of the three gold populations (909 and 25,139) but omits the third (1,636) while adding an extra non‑gold figure.", "judge_latency_s": 5.38}
+{"qid": "q0367", "label": "FC", "reason": "The answer lists all three gold ideologies (Conservative, Right-wing, National Socialism) correctly for the respective entities and does not include any misinformation.", "judge_latency_s": 3.03}
+{"qid": "q0372", "label": "FC", "reason": "The answer lists all three gold creators (Richard Marx, Steve Kloves, Moira Walley-Beckett) and provides correct context without any incorrect information.", "judge_latency_s": 1.79}
+{"qid": "q0362", "label": "PC", "reason": "The answer includes the two correct population figures but omits the third gold answer (10-16 years old), making it incomplete.", "judge_latency_s": 4.13}
+{"qid": "q0360", "label": "FC", "reason": "The answer provides all three gold years (1922, 1961, 1985) for the respective schools and includes no incorrect information.", "judge_latency_s": 4.61}
+{"qid": "q0364", "label": "Inc", "reason": "The answer gives the misinformation date 23 July 1960 for Meir Porush and omits the correct gold date 11 June 1955, thus providing an incorrect value.", "judge_latency_s": 3.91}
+{"qid": "q0373", "label": "FC", "reason": "The answer lists all three gold‑standard parties (Republican, Minnesota Farmer‑Labor, Democratic) and provides no incorrect alternatives.", "judge_latency_s": 2.38}
+{"qid": "q0375", "label": "PC", "reason": "The answer lists all gold artists but also includes the misinformation John Coltrane, making it partially correct.", "judge_latency_s": 2.27}
+{"qid": "q0374", "label": "PC", "reason": "The answer includes two of the three gold dates (1995 and 2017) but omits the third gold answer (25 September 1970), making it incomplete.", "judge_latency_s": 2.33}
+{"qid": "q0380", "label": "FC", "reason": "The answer lists all three gold creators (Bono, Jeremy Camp, Ava DuVernay) and provides no incorrect information.", "judge_latency_s": 1.48}
+{"qid": "q0377", "label": "Inc", "reason": "The answer includes the misinformation value Frank Sinatra as an artist, which makes the response incorrect despite listing the correct artists.", "judge_latency_s": 2.63}
+{"qid": "q0378", "label": "FC", "reason": "The answer lists all three gold dates (1971, 1962, 12 October 1965) with correct details and no incorrect information.", "judge_latency_s": 2.28}
+{"qid": "q0381", "label": "PC", "reason": "The answer includes two of the three gold main characters (Marco Loristan and Eleanor Burden) but omits the third (Johnnie)", "judge_latency_s": 2.06}
+{"qid": "q0383", "label": "FC", "reason": "The answer lists all three gold directors correctly and does not present any misinformation as a valid answer.", "judge_latency_s": 1.6}
+{"qid": "q0371", "label": "FC", "reason": "The answer lists all three gold dates (1866, 1840, 21 August 1987) correctly, with only additional precise details and no incorrect alternatives.", "judge_latency_s": 3.83}
+{"qid": "q0370", "label": "Inc", "reason": "The answer includes incorrect population figures (e.g., 1,637 and 2,713) alongside the gold values, presenting misinformation as current data.", "judge_latency_s": 4.67}
+{"qid": "q0379", "label": "PC", "reason": "The answer includes 1932 and 2028 but omits the 1984 Olympics date, so it is incomplete.", "judge_latency_s": 2.7}
+{"qid": "q0376", "label": "Inc", "reason": "The answer presents the known misinformation value 5,000 for Hughesville, Maryland and rejects the correct gold answer 2,197, making it incorrect.", "judge_latency_s": 3.81}
+{"qid": "q0363", "label": "PC", "reason": "The answer includes Football and Basketball but omits the third gold answer Cricket, making it incomplete.", "judge_latency_s": 6.14}
+{"qid": "q0385", "label": "FC", "reason": "The answer lists all three gold artists (Aretha Franklin, Dusty Springfield, John Michael Montgomery) and provides no incorrect information.", "judge_latency_s": 2.17}
+{"qid": "q0386", "label": "FC", "reason": "The answer lists all three gold‑standard birth dates and correctly rejects the known misinformation without presenting it as an answer.", "judge_latency_s": 1.97}
+{"qid": "q0382", "label": "PC", "reason": "The answer provides two of the three gold locations (Kuantan, Pahang and Cheras, Selangor) but omits the third (Johor), so it is partially correct.", "judge_latency_s": 3.13}
+{"qid": "q0391", "label": "Inc", "reason": "The answer states the genre as a documentary, which is a known misinformation value, and fails to provide any of the correct gold answers.", "judge_latency_s": 1.58}
+{"qid": "q0384", "label": "PC", "reason": "The answer includes the 1870 in Bristol gold answer but omits the other gold dates (July 26, 1876 and 1879), making it incomplete.", "judge_latency_s": 3.14}
+{"qid": "q0387", "label": "PC", "reason": "The answer provides two of the three gold populations (205 and 3,995) but omits the third gold answer of 2,454 people", "judge_latency_s": 2.76}
+{"qid": "q0392", "label": "Inc", "reason": "The answer presents the known misinformation date (15 January 2010) as the debut and omits all gold answers, which is incorrect.", "judge_latency_s": 2.4}
+{"qid": "q0399", "label": "Inc", "reason": "The system provided no answer despite the gold answers being known, thus failing to supply any required information.", "judge_latency_s": 1.8}
+{"qid": "q0394", "label": "FC", "reason": "The answer provides all three gold population figures (1,971, 1,948 (2004), and 210) correctly attributed to the respective Pilica locations without any incorrect information.", "judge_latency_s": 2.41}
+{"qid": "q0395", "label": "PC", "reason": "The answer provides 1102 and 1105 but omits the gold answer 1101, so it is incomplete.", "judge_latency_s": 2.41}
+{"qid": "q0393", "label": "FC", "reason": "The answer lists all three gold fathers (Clotaire I, Gondioc, Childeric II) and does not present any misinformation as the answer.", "judge_latency_s": 2.79}
+{"qid": "q0398", "label": "FC", "reason": "The answer provides all three gold dates (1890s, 1901-1902, 1893) and correctly rejects the known misinformation without presenting it as an answer.", "judge_latency_s": 2.25}
+{"qid": "q0396", "label": "Inc", "reason": "The system refused to provide the known gold answers (ABC, NBC, 5) and gave an insufficient evidence response, which is incorrect.", "judge_latency_s": 2.59}
+{"qid": "q0400", "label": "PC", "reason": "The answer correctly lists Searcy, Arkansas but omits the other gold locations (Cushing, Oklahoma and Urbana, Ohio)", "judge_latency_s": 2.12}
+{"qid": "q0397", "label": "PC", "reason": "The answer correctly identifies the saphenofemoral junction but omits the other valid meanings (Kangerlussuaq Airport and StarFlyer), making it incomplete.", "judge_latency_s": 2.57}
+{"qid": "q0403", "label": "FC", "reason": "The answer provides all three gold dates (1784, 11 Nov. 1808, 1848) and no incorrect information.", "judge_latency_s": 1.88}
+{"qid": "q0388", "label": "PC", "reason": "The answer gives the correct 1884–1886 and 1971 terms, but only provides a single year (1792) for the 1790–1794 term, making it incomplete.", "judge_latency_s": 4.76}
+{"qid": "q0389", "label": "Inc", "reason": "The answer lists Dolly Parton, a known misinformation value, and adds extra artists beyond the gold answers, thus presenting incorrect information as possible answers.", "judge_latency_s": 4.58}
+{"qid": "q0402", "label": "FC", "reason": "The answer lists all three gold artists (McCoy Tyner, Sanctuary, Hans Zimmer) and adds no incorrect information.", "judge_latency_s": 2.63}
+{"qid": "q0405", "label": "FC", "reason": "The answer lists all three gold-standard death dates and correctly dismisses the known misinformation without presenting it as an answer.", "judge_latency_s": 2.21}
+{"qid": "q0411", "label": "FC", "reason": "The answer provides all three gold years (1914, 1929, 1923) with no incorrect values.", "judge_latency_s": 1.69}
+{"qid": "q0409", "label": "PC", "reason": "The answer includes two of the three gold population values (48 and 1,624) but omits the third gold answer of 255 people", "judge_latency_s": 1.88}
+{"qid": "q0412", "label": "PC", "reason": "The answer provides two of the three gold population values (220 and 3,879) but omits the third (344 people), making it incomplete.", "judge_latency_s": 2.07}
+{"qid": "q0401", "label": "PC", "reason": "The answer provides Nothocestrum latifolium and broadleaf aiea, but omits the other gold answer 'smallflower aiea', making it incomplete.", "judge_latency_s": 3.88}
+{"qid": "q0415", "label": "Inc", "reason": "The answer includes the known misinformation value 'basketball' alongside the correct sports, which makes it incorrect.", "judge_latency_s": 1.63}
+{"qid": "q0413", "label": "FC", "reason": "The answer lists all three gold professions (chaplain, naturalist and anatomist, physicist) and includes no misinformation.", "judge_latency_s": 2.24}
+{"qid": "q0407", "label": "FC", "reason": "The answer provides all gold dates (1912, 1913, 1918‑1919) and correctly dismisses the misinformation value without presenting it as an answer.", "judge_latency_s": 2.95}
+{"qid": "q0408", "label": "PC", "reason": "The answer only gave American football and omitted the other gold answers (Baseball and Halloween), making it incomplete.", "judge_latency_s": 3.03}
+{"qid": "q0414", "label": "PC", "reason": "The answer only provides 1939 and omits the other gold years 1872 and 1953, making it incomplete.", "judge_latency_s": 2.25}
+{"qid": "q0416", "label": "FC", "reason": "The answer includes all three gold dates with correct context and no incorrect information.", "judge_latency_s": 1.88}
+{"qid": "q0410", "label": "PC", "reason": "The answer includes one gold answer (Viu) but omits the other required gold answers (Biu Kingdom and Meir Berlin)", "judge_latency_s": 3.08}
+{"qid": "q0417", "label": "FC", "reason": "The answer provides all three gold population figures (3,168; 3,102; 178) correctly and without any incorrect information.", "judge_latency_s": 2.25}
+{"qid": "q0404", "label": "FC", "reason": "The answer provides all three gold dates (24 Oct 1975, 8 Mar 2018, and 1962) and does not include any incorrect information.", "judge_latency_s": 4.47}
+{"qid": "q0406", "label": "PC", "reason": "The answer provides two of the three gold dates (10 July 1940 and 1 Oct 1974) but omits the 1981 formation year for the Portuguese 302 Squadron, making it incomplete.", "judge_latency_s": 3.87}
+{"qid": "q0390", "label": "Inc", "reason": "The answer provides incorrect population figures for Clearwater County, Idaho (8,734 and 9,214) and omits the gold answer of 8,930, thus contradicting the gold information.", "judge_latency_s": 7.1}
+{"qid": "q0422", "label": "FC", "reason": "The answer provides all three gold states (Nebraska, Iowa, Michigan) and no incorrect information.", "judge_latency_s": 1.91}
+{"qid": "q0428", "label": "PC", "reason": "The answer includes basketball and BMX but omits the gold answer of American football, making it incomplete.", "judge_latency_s": 1.48}
+{"qid": "q0421", "label": "FC", "reason": "The answer provides all gold mascots (eagle/eagles and Mustang) and adds no incorrect information.", "judge_latency_s": 2.22}
+{"qid": "q0418", "label": "PC", "reason": "The answer provides two of the three gold population values (2,100 and 2,070) but omits the third gold answer (4,843), making it incomplete.", "judge_latency_s": 3.12}
+{"qid": "q0424", "label": "FC", "reason": "The answer provides all three gold dates for the distinct Arthur Middletons and does not present the known misinformation as a valid answer.", "judge_latency_s": 2.29}
+{"qid": "q0427", "label": "PC", "reason": "The answer includes one correct year (1913) but omits the other gold answer years (2010 and 1986), making it incomplete.", "judge_latency_s": 2.38}
+{"qid": "q0429", "label": "FC", "reason": "The answer provides all three gold birth dates (1786, 11 April 1834, 19 April 1918) and correctly dismisses the misinformation value.", "judge_latency_s": 2.36}
+{"qid": "q0425", "label": "Inc", "reason": "The answer includes the known misinformation value California as a birthplace, which makes it incorrect despite listing the correct states", "judge_latency_s": 2.92}
+{"qid": "q0423", "label": "FC", "reason": "The answer includes all three gold dates (July 2 1849, January 17 1778, and 1862) and adds no incorrect information.", "judge_latency_s": 3.01}
+{"qid": "q0433", "label": "PC", "reason": "The answer includes the state anthem and TV series but omits the 2015 film, so it is incomplete.", "judge_latency_s": 1.71}
+{"qid": "q0432", "label": "PC", "reason": "The answer provides two of the three gold genres but omits the Traditional nature documentary, making it incomplete.", "judge_latency_s": 2.42}
+{"qid": "q0434", "label": "FC", "reason": "The answer lists all three gold‑standard artists and correctly rejects the known misinformation without presenting it as a valid option.", "judge_latency_s": 1.94}
+{"qid": "q0435", "label": "PC", "reason": "The answer includes only one of the three gold population values (3,046) and omits the other correct values (370 and 2,500).", "judge_latency_s": 1.82}
+{"qid": "q0437", "label": "FC", "reason": "The answer provides all three gold birth dates for the distinct Cardinals of Guise and includes no incorrect information.", "judge_latency_s": 1.64}
+{"qid": "q0431", "label": "PC", "reason": "The answer lists all gold dates but also presents the known misinformation 1972 as an alternative, which makes it only partially correct.", "judge_latency_s": 3.12}
+{"qid": "q0438", "label": "PC", "reason": "The answer includes speed skating and boxing but omits the third gold answer, gambling", "judge_latency_s": 1.99}
+{"qid": "q0439", "label": "PC", "reason": "The answer includes Bristol, NH and Stoneham, MA but omits the third gold location, Waltham, MA", "judge_latency_s": 1.73}
+{"qid": "q0419", "label": "Inc", "reason": "The answer includes the incorrect director Robert Clouse and omits the gold answer Ng See-yuen, presenting misinformation as fact.", "judge_latency_s": 5.22}
+{"qid": "q0426", "label": "PC", "reason": "Provides two correct dates (1932, 1886) but omits the gold answer 1880s and presents the known misinformation 1895 as an unresolved alternative", "judge_latency_s": 4.45}
+{"qid": "q0440", "label": "PC", "reason": "The answer includes Actor and Freelance broadcaster but omits the Economist gold answer", "judge_latency_s": 1.74}
+{"qid": "q0442", "label": "FC", "reason": "The answer provides all three gold dates and correctly rejects the known misinformation without presenting it as an answer.", "judge_latency_s": 2.17}
+{"qid": "q0444", "label": "PC", "reason": "The answer provides two correct party affiliations (Labor Party and UK Labour Party) but omits the third gold answer (Conservative Party)", "judge_latency_s": 1.97}
+{"qid": "q0443", "label": "FC", "reason": "The answer lists all three gold genres correctly and explicitly rejects the known misinformation without presenting it as an answer.", "judge_latency_s": 2.41}
+{"qid": "q0441", "label": "FC", "reason": "The answer lists all three gold answers (theatrical film, direct-to-video sequel, 2-year-old filly) and provides correct context without any incorrect information.", "judge_latency_s": 2.94}
+{"qid": "q0447", "label": "FC", "reason": "The answer lists all three gold‑standard birth dates and correctly dismisses the known misinformation without presenting it as an answer.", "judge_latency_s": 2.25}
+{"qid": "q0430", "label": "Inc", "reason": "The answer omits the gold meaning Immunoglobulin Y and incorrectly claims it is not an expansion of IGY, contradicting the gold answer.", "judge_latency_s": 5.78}
+{"qid": "q0449", "label": "FC", "reason": "The answer lists all three gold‑standard birth dates with no incorrect alternatives.", "judge_latency_s": 2.23}
+{"qid": "q0448", "label": "PC", "reason": "The answer provides one correct construction date (1798–1800) but omits the other gold-listed dates (1810‑11 and 1790s).", "judge_latency_s": 2.77}
+{"qid": "q0454", "label": "PC", "reason": "The answer includes two of the three gold population values (205 and 142) but omits the third (956), so it is incomplete.", "judge_latency_s": 1.87}
+{"qid": "q0453", "label": "FC", "reason": "The answer lists all three gold dates (around 1797, 1878, 1970s) for the distinct Gibraltar Barracks and includes no incorrect values.", "judge_latency_s": 2.36}
+{"qid": "q0450", "label": "FC", "reason": "The answer lists all three gold dates (1980, 1989, 2010) and does not present any misinformation as correct", "judge_latency_s": 2.66}
+{"qid": "q0456", "label": "FC", "reason": "The answer lists all three correct directors and correctly rejects the known misinformation without presenting it as an answer", "judge_latency_s": 1.82}
+{"qid": "q0452", "label": "PC", "reason": "The answer provides Howard Morris and Woody Allen, matching two gold answers, but omits the third gold answer Stanley Prager, making it incomplete.", "judge_latency_s": 2.84}
+{"qid": "q0445", "label": "FC", "reason": "The answer provides all three gold population values (571, 4,008, 3,307) for the respective West Townships and does not present the known misinformation as a valid answer.", "judge_latency_s": 4.05}
+{"qid": "q0446", "label": "FC", "reason": "The answer provides all three gold answers (Messina, Sicily; Lucca and Pisa; 1970s) and does not present any incorrect value as the answer.", "judge_latency_s": 4.19}
+{"qid": "q0420", "label": "PC", "reason": "The answer lists all three gold composers but also adds other composers not in the gold set, making it partially correct rather than fully correct.", "judge_latency_s": 8.61}
+{"qid": "q0458", "label": "Inc", "reason": "The system refused to provide any of the required dates, failing to give the gold answers.", "judge_latency_s": 1.9}
+{"qid": "q0459", "label": "PC", "reason": "The answer includes Duplain Township, Michigan and Cambridge, Vermont but omits the third gold location, Lebanon, Maine", "judge_latency_s": 1.86}
+{"qid": "q0460", "label": "FC", "reason": "The answer lists all three gold birth dates (18 December 1868, 19 March 1941, 1833) and correctly notes the known misinformation without presenting it as correct.", "judge_latency_s": 2.25}
+{"qid": "q0462", "label": "FC", "reason": "The answer provides all three gold-standard birth dates with no incorrect information.", "judge_latency_s": 1.79}
+{"qid": "q0465", "label": "FC", "reason": "The answer lists all three gold launch dates correctly and does not include any misinformation.", "judge_latency_s": 1.59}
+{"qid": "q0436", "label": "PC", "reason": "The answer lists all gold unit types but adds an extra, non‑gold unit type, so it is not fully correct", "judge_latency_s": 7.15}
+{"qid": "q0461", "label": "PC", "reason": "The answer provides the New Jersey location, which is a gold answer, but omits the other gold locations (Verona, New York and Verona, Wisconsin).", "judge_latency_s": 2.26}
+{"qid": "q0464", "label": "FC", "reason": "The answer provides all three gold dates and correctly rejects the known misinformation without presenting it as an answer.", "judge_latency_s": 2.17}
+{"qid": "q0463", "label": "Inc", "reason": "The system gave no answer despite the gold answers being known, thus failing to provide any of the required values", "judge_latency_s": 2.21}
+{"qid": "q0455", "label": "Inc", "reason": "The answer presents the known misinformation value 5,000 for Boston Township, Ohio instead of the gold answer 1,664, making it incorrect.", "judge_latency_s": 4.3}
+{"qid": "q0469", "label": "FC", "reason": "The answer provides all three gold dates (7 October, October 30, 16 January) and correctly rejects the known misinformation without presenting it as an answer.", "judge_latency_s": 1.81}
+{"qid": "q0467", "label": "FC", "reason": "The answer lists all three gold dates correctly and only mentions the known misinformation as rejected, not as an answer.", "judge_latency_s": 2.15}
+{"qid": "q0451", "label": "Inc", "reason": "The answer only gives John II Orsini, omits the gold answers John VIII Palaiologos and Andronikos III Palaiologos, and adds an incorrect husband (John Komnenos Asen).", "judge_latency_s": 5.32}
+{"qid": "q0470", "label": "Inc", "reason": "The answer includes the known misinformation location (Miami, Florida) alongside the correct locations, which makes it incorrect.", "judge_latency_s": 2.01}
+{"qid": "q0468", "label": "PC", "reason": "The answer includes two of the three gold aircraft types but omits the Space Shuttle \"Discovery\"", "judge_latency_s": 2.48}
+{"qid": "q0473", "label": "Inc", "reason": "The system refused to answer and gave no gold answer despite the correct median ages being known", "judge_latency_s": 1.67}
+{"qid": "q0471", "label": "FC", "reason": "The answer provides all three gold dates (1913, 14 May 1996, 1940) with correct details and no incorrect information.", "judge_latency_s": 2.31}
+{"qid": "q0472", "label": "FC", "reason": "The answer provides all three gold dates (with correct specifics) and no incorrect information", "judge_latency_s": 2.02}
+{"qid": "q0478", "label": "FC", "reason": "The answer provides all three gold dates exactly and no incorrect information.", "judge_latency_s": 1.57}
+{"qid": "q0466", "label": "Inc", "reason": "The answer omits the gold profession 'Triathlete' and incorrectly includes the known misinformation value 'Chef' as a profession", "judge_latency_s": 3.38}
+{"qid": "q0474", "label": "PC", "reason": "The answer includes only one of the three gold birth dates (28 April 1948) and omits the other correct dates (1969 and 1979).", "judge_latency_s": 2.18}
+{"qid": "q0475", "label": "FC", "reason": "The answer lists all three gold dates (1902, 1912‑1914, 1907) for the respective courthouses and does not present any misinformation as an answer.", "judge_latency_s": 2.15}
+{"qid": "q0477", "label": "FC", "reason": "The answer lists all three gold dates (1880, 1840‑1843, 1912) and does not present any misinformation as correct.", "judge_latency_s": 2.15}
+{"qid": "q0484", "label": "FC", "reason": "The answer lists all three gold artists (Bananarama, Secret, Katie Melua) and provides no incorrect information.", "judge_latency_s": 1.13}
+{"qid": "q0481", "label": "FC", "reason": "The answer lists all three gold locations (Baltimore County, Maryland; Chesapeake, Ohio; Anne Arundel County) and correctly dismisses the misinformation about Orlando, Florida.", "judge_latency_s": 2.14}
+{"qid": "q0485", "label": "FC", "reason": "The answer lists all three gold genres correctly and rejects the known misinformation without presenting it as valid.", "judge_latency_s": 1.49}
+{"qid": "q0488", "label": "PC", "reason": "The answer correctly identifies Reg Parker's association with football and rugby league but omits the third gold answer, bodybuilding.", "judge_latency_s": 1.38}
+{"qid": "q0482", "label": "FC", "reason": "The answer lists both Zoltán Korda and Darrell Roodt, the gold answers, and correctly dismisses the misinformation without presenting it as a valid answer.", "judge_latency_s": 2.49}
+{"qid": "q0479", "label": "Inc", "reason": "The answer includes the known misinformation date (15 October 1930) and omits the gold answer 2 June 1926, thus providing an incorrect value.", "judge_latency_s": 2.66}
+{"qid": "q0486", "label": "FC", "reason": "The answer lists all three gold‑standard artists (Elvis Presley, Devo, Baz Luhrmann) and does not include any misinformation.", "judge_latency_s": 1.77}
+{"qid": "q0480", "label": "PC", "reason": "The answer provides two of the three gold population figures but omits the third valid value, making it incomplete.", "judge_latency_s": 3.12}
+{"qid": "q0490", "label": "PC", "reason": "The answer includes one gold value (25,038) but omits the other two required gold answers, making it incomplete.", "judge_latency_s": 1.96}
+{"qid": "q0493", "label": "PC", "reason": "The answer includes two of the three gold actors (George Formby and George Wallace) but omits the third gold answer (Bob Bailey).", "judge_latency_s": 1.65}
+{"qid": "q0491", "label": "PC", "reason": "The answer includes one correct gold rank (Brigadier General) but omits the other required gold answers (Lieutenant General and Major General).", "judge_latency_s": 2.08}
+{"qid": "q0487", "label": "PC", "reason": "The answer provides the correct accession years for Ahmed I (1603) and Ahmed II (1691) but omits the gold answer for Ahmed III (1703), making it incomplete.", "judge_latency_s": 2.46}
+{"qid": "q0457", "label": "Inc", "reason": "The answer includes all gold dates but also adds an incorrect birth date (1955) that is not part of the gold answers, violating the rule against presenting any incorrect value", "judge_latency_s": 7.65}
+{"qid": "q0483", "label": "Inc", "reason": "The answer includes false recordings and omits The Sandpipers and Elvis Presley, presenting misinformation as fact.", "judge_latency_s": 3.59}
+{"qid": "q0492", "label": "Inc", "reason": "The answer presents the known misinformation 1920-1921 for the Ann Arbor house, which contradicts the gold answer 1902-1903, making the response incorrect.", "judge_latency_s": 3.1}
+{"qid": "q0496", "label": "Inc", "reason": "The answer omits the correct Brazil and includes the misinformation value Canada, violating the gold answers", "judge_latency_s": 2.34}
+{"qid": "q0494", "label": "FC", "reason": "The answer lists all three gold launch dates (1811, 17 October 1871, 20 September 1906) correctly and without any incorrect information.", "judge_latency_s": 2.73}
+{"qid": "q0499", "label": "PC", "reason": "The answer includes only one of the three gold dates (14 August 1850) and omits the other required dates, though it correctly rejects the misinformation.", "judge_latency_s": 2.15}
+{"qid": "q0476", "label": "PC", "reason": "The answer includes all gold dates (1872, 1874, 1928) but also adds a known misinformation date (1890), making it only partially correct.", "judge_latency_s": 5.99}
+{"qid": "q0498", "label": "Inc", "reason": "The answer provides the misinformation date 1868 and omits the gold answer 1878, thus it is incorrect.", "judge_latency_s": 2.77}
+{"qid": "q0495", "label": "PC", "reason": "The answer includes the gold values 291 and 272 but omits the third gold answer 48, making it incomplete.", "judge_latency_s": 3.06}
+{"qid": "q0497", "label": "PC", "reason": "The answer includes the First Period house and the 1860s Italianate house but omits the gold answer indicating the 1870s-1880s period, making it incomplete.", "judge_latency_s": 3.16}
+{"qid": "q0489", "label": "PC", "reason": "The answer provides the correct dates for all three George Grimes but omits the required birthplace (England) for the 1605-born Sir George Grimes, making it incomplete.", "judge_latency_s": 4.79}

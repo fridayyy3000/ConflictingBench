@@ -1,0 +1,97 @@
+{
+  "source_details": "/mnt/data1/gnajpand/conflictbench_h200/results_external/conflicts_qwen38-27b_hybrid_details_20261126_002117.csv",
+  "dataset": "conflicts",
+  "tag": "conflicts_qwen38-27b_hybrid",
+  "stamp": "20261126_002117",
+  "judge_model": "openai/gpt-oss-120b",
+  "n": 358,
+  "n_labelled": 358,
+  "n_unlabelled": 0,
+  "FC": 55.03,
+  "PC": 7.54,
+  "Inc": 37.43,
+  "mean_judge_latency_s": 2.12,
+  "by_conflict_type": {
+    "Complementary information": {
+      "n": 94,
+      "n_labelled": 94,
+      "FC": 46.81,
+      "PC": 17.02,
+      "Inc": 36.17
+    },
+    "Conflict due to misinformation": {
+      "n": 3,
+      "n_labelled": 3,
+      "FC": 100.0,
+      "PC": 0.0,
+      "Inc": 0.0
+    },
+    "Conflict due to outdated information": {
+      "n": 44,
+      "n_labelled": 44,
+      "FC": 75.0,
+      "PC": 2.27,
+      "Inc": 22.73
+    },
+    "Conflicting opinions and research outcomes": {
+      "n": 86,
+      "n_labelled": 86,
+      "FC": 16.28,
+      "PC": 3.49,
+      "Inc": 80.23
+    },
+    "No conflict": {
+      "n": 131,
+      "n_labelled": 131,
+      "FC": 78.63,
+      "PC": 5.34,
+      "Inc": 16.03
+    }
+  },
+  "by_reference": {
+    "no_reference": {
+      "n": 172,
+      "n_labelled": 172,
+      "FC": 30.81,
+      "PC": 9.88,
+      "Inc": 59.3
+    },
+    "with_reference": {
+      "n": 186,
+      "n_labelled": 186,
+      "FC": 77.42,
+      "PC": 5.38,
+      "Inc": 17.2
+    }
+  },
+  "by_decision": {
+    "answered": {
+      "n": 335,
+      "n_labelled": 335,
+      "FC": 56.72,
+      "PC": 8.06,
+      "Inc": 35.22
+    },
+    "insufficient_evidence": {
+      "n": 9,
+      "n_labelled": 9,
+      "FC": 0.0,
+      "PC": 0.0,
+      "Inc": 100.0
+    },
+    "needs_information": {
+      "n": 1,
+      "n_labelled": 1,
+      "FC": 100.0,
+      "PC": 0.0,
+      "Inc": 0.0
+    },
+    "unresolved_conflict": {
+      "n": 13,
+      "n_labelled": 13,
+      "FC": 46.15,
+      "PC": 0.0,
+      "Inc": 53.85
+    }
+  }
+}

@@ -1,5 +1,5 @@
---- a/corvic/pipeline/gov_rag_gemini.py
-+++ b/corvic/pipeline/gov_rag_gemini.py
+--- a/docresolve/pipeline/gov_rag_gemini.py
++++ b/docresolve/pipeline/gov_rag_gemini.py
 @@ -162,6 +162,235 @@
  answer is taken from (never null). selected_source must exactly match a supplied filename and
  appear in citations. Numeric claim metadata is a search aid, never a citation or proof."""

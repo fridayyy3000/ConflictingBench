@@ -1,11 +1,11 @@
 # Brief for the H200 session: close the CONFLICTS gap without breaking RAMDocs
 
 You are working in `/mnt/data1/gnajpand/conflictbench_h200`. The pipeline under test is
-`corvic/pipeline/gov_rag_gemini.py` (class `GovRAGGemini`, method `query`, line ~1782). The
-runner is `corvic/evaluate_external.py` with `--govrag-retrieval hybrid --govrag-policy
-answer_and_flag` for the paper system. Judging is `corvic/judge_three_way.py` with judge
+`docresolve/pipeline/gov_rag_gemini.py` (class `GovRAGGemini`, method `query`, line ~1782). The
+runner is `docresolve/evaluate_external.py` with `--govrag-retrieval hybrid --govrag-policy
+answer_and_flag` for the paper system. Judging is `docresolve/judge_three_way.py` with judge
 `openai/gpt-oss-120b`, via `h200/judge_all.sh`. Do not touch anything under `data/external/`,
-do not print or copy the contents of `corvic/.env`, keep temperature 0 everywhere, do not
+do not print or copy the contents of `docresolve/.env`, keep temperature 0 everywhere, do not
 change the judge prompt or the baselines.
 
 ## The problem
@@ -95,10 +95,10 @@ RAMDocs FC / Inc, gpt-oss judge: Nemotron 53.4 / 16.4 (best, hybrid RAG 50.0), Q
   break them. The 9 insufficient-evidence cases are indirect answers the model declined to infer
   (e.g. "Who won the 5th Soccer Bowl?" with a passage naming the 1973 NASL final winner).
 - Rankify leads every Gemma slice on both datasets. Its configuration
-  (`corvic/baselines/rankify_baseline.py`) is a monoT5 cross-encoder reranker over all passages
+  (`docresolve/baselines/rankify_baseline.py`) is a monoT5 cross-encoder reranker over all passages
   plus a plain prompt. We have no reranker: the relevance term is the BM25+dense fusion score.
 
-## Step 2: four changes in `corvic/pipeline/gov_rag_gemini.py`
+## Step 2: four changes in `docresolve/pipeline/gov_rag_gemini.py`
 
 Keep the four decision labels (`DECISIONS`, line ~329) exactly as they are so the runner, the
 judge and the UI keep working. Do not touch the strict policy, the baselines, or any threshold
@@ -122,7 +122,7 @@ tie rule and keep everything about factual conflicts unchanged: RAMDocs conflict
 (misinformation and ambiguity) and the system must keep committing there.
 
 Also check what the details CSV carries as `predicted_answer` for `unresolved_conflict` rows
-(`score_item` in `corvic/evaluate_external.py`, line ~319, uses `result.get("answer")`). In the
+(`score_item` in `docresolve/evaluate_external.py`, line ~319, uses `result.get("answer")`). In the
 strict run it is non-empty and the judge reads it, so it should already work; confirm.
 
 ### B. Stop refusing on questions with no competing value

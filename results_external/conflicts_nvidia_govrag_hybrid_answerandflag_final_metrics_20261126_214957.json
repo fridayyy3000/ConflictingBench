@@ -1,0 +1,106 @@
+{
+  "total": 458,
+  "decisions": {
+    "answered": 366,
+    "insufficient_evidence": 18,
+    "unresolved_conflict": 61,
+    "needs_information": 13
+  },
+  "decision_match_rate": 75.76,
+  "validation_errors": 5,
+  "repairs_used": 166,
+  "items_with_dropped_citations": 25,
+  "mean_latency_s": 58.72,
+  "decision_match_ci95": [
+    71.8,
+    79.7
+  ],
+  "answer_correct": 74.26,
+  "answer_correct_n": 237,
+  "judge_adherent": null,
+  "judge_adherent_ci95": null,
+  "judge_n": 0,
+  "by_conflict_type": {
+    "Complementary information": {
+      "n": 115,
+      "decision_match": 82.61,
+      "decisions": {
+        "answered": 95,
+        "needs_information": 8,
+        "insufficient_evidence": 5,
+        "unresolved_conflict": 7
+      },
+      "answer_correct": 71.43,
+      "answer_correct_n": 7,
+      "judge_adherent": null,
+      "judge_n": 0
+    },
+    "Conflict due to misinformation": {
+      "n": 5,
+      "decision_match": 100.0,
+      "decisions": {
+        "answered": 5
+      },
+      "answer_correct": 60.0,
+      "answer_correct_n": 5,
+      "judge_adherent": null,
+      "judge_n": 0
+    },
+    "Conflict due to outdated information": {
+      "n": 62,
+      "decision_match": 88.71,
+      "decisions": {
+        "needs_information": 5,
+        "answered": 55,
+        "insufficient_evidence": 2
+      },
+      "answer_correct": 61.29,
+      "answer_correct_n": 62,
+      "judge_adherent": null,
+      "judge_n": 0
+    },
+    "Conflicting opinions and research outcomes": {
+      "n": 115,
+      "decision_match": 41.74,
+      "decisions": {
+        "answered": 67,
+        "unresolved_conflict": 48
+      },
+      "answer_correct": 100.0,
+      "answer_correct_n": 2,
+      "judge_adherent": null,
+      "judge_n": 0
+    },
+    "No conflict": {
+      "n": 161,
+      "decision_match": 89.44,
+      "decisions": {
+        "insufficient_evidence": 11,
+        "answered": 144,
+        "unresolved_conflict": 6
+      },
+      "answer_correct": 79.5,
+      "answer_correct_n": 161,
+      "judge_adherent": null,
+      "judge_n": 0
+    }
+  },
+  "dataset": "conflicts",
+  "mode": "govrag",
+  "provider": "nvidia",
+  "run_label": null,
+  "base_url": null,
+  "thinking": true,
+  "generation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "judge_model": null,
+  "embed_model": "BAAI/bge-small-en-v1.5",
+  "sample": null,
+  "seed": 0,
+  "limit": null,
+  "qids_file": null,
+  "task_hint": "",
+  "govrag_retrieval": "hybrid",
+  "govrag_policy": "answer_and_flag_final",
+  "details_csv": "/mnt/data1/gnajpand/conflictbench_h200/results_external/conflicts_nvidia_govrag_hybrid_answerandflag_final_details_20261126_214957.csv",
+  "run_log": "/mnt/data1/gnajpand/conflictbench_h200/results_external/conflicts_nvidia_govrag_hybrid_answerandflag_final_run_20261126_214957.log"
+}

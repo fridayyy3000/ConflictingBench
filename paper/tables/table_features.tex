@@ -1,0 +1,22 @@
+% Feature comparison against RAG interfaces and toolkits. Ticks follow each
+% system's official documentation or README (checked 1 Dec 2026); "partial"
+% means the documentation describes a related but narrower capability.
+% Columns: Conf = detects that retrieved sources disagree; Vals = shows the
+% competing values with the number of documents behind each; Diss = commits to
+% one answer and attributes the dissenting source; Quote = verifies every
+% citation as a verbatim quote (repair or drop); Orig = highlights the cited
+% sentence in the original PDF/Word file; Ovr = reviewer override of document
+% status re-runs the answer; Rec = exports an audit record; Gov = uses
+% governance metadata (active, superseded, draft) in ranking or answering.
+\begin{tabular}{@{}l cccccccc@{}}
+\toprule
+ & Conf & Vals & Diss & Quote & Orig & Ovr & Rec & Gov \\
+\midrule
+Open WebUI            & -- & -- & -- & -- & \cmark & -- & -- & -- \\
+Kotaemon              & -- & -- & -- & -- & \cmark & -- & -- & -- \\
+Onyx                  & -- & -- & -- & -- & -- & -- & \pmark & -- \\
+KMatrix-2             & \pmark & -- & -- & -- & -- & -- & -- & -- \\
+SentryLine            & -- & -- & -- & \pmark & -- & -- & -- & \pmark \\
+\textbf{\sysname{}}   & \cmark & \cmark & \cmark & \cmark & \cmark & \cmark & \cmark & \cmark \\
+\bottomrule
+\end{tabular}

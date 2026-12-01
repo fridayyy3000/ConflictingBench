@@ -1,0 +1,76 @@
+{
+  "source_details": "/mnt/data1/gnajpand/conflictbench_h200/results_external/conflicts_qwen38-27b_rankify_details_20261126_003733.csv",
+  "dataset": "conflicts",
+  "tag": "conflicts_qwen38-27b_rankify",
+  "stamp": "20261126_003733",
+  "judge_model": "openai/gpt-oss-120b",
+  "n": 358,
+  "n_labelled": 358,
+  "n_unlabelled": 0,
+  "FC": 54.19,
+  "PC": 8.66,
+  "Inc": 37.15,
+  "mean_judge_latency_s": 1.94,
+  "by_conflict_type": {
+    "Complementary information": {
+      "n": 94,
+      "n_labelled": 94,
+      "FC": 48.94,
+      "PC": 19.15,
+      "Inc": 31.91
+    },
+    "Conflict due to misinformation": {
+      "n": 3,
+      "n_labelled": 3,
+      "FC": 100.0,
+      "PC": 0.0,
+      "Inc": 0.0
+    },
+    "Conflict due to outdated information": {
+      "n": 44,
+      "n_labelled": 44,
+      "FC": 79.55,
+      "PC": 2.27,
+      "Inc": 18.18
+    },
+    "Conflicting opinions and research outcomes": {
+      "n": 86,
+      "n_labelled": 86,
+      "FC": 5.81,
+      "PC": 2.33,
+      "Inc": 91.86
+    },
+    "No conflict": {
+      "n": 131,
+      "n_labelled": 131,
+      "FC": 80.15,
+      "PC": 7.63,
+      "Inc": 12.21
+    }
+  },
+  "by_reference": {
+    "no_reference": {
+      "n": 172,
+      "n_labelled": 172,
+      "FC": 26.16,
+      "PC": 11.63,
+      "Inc": 62.21
+    },
+    "with_reference": {
+      "n": 186,
+      "n_labelled": 186,
+      "FC": 80.11,
+      "PC": 5.91,
+      "Inc": 13.98
+    }
+  },
+  "by_decision": {
+    "free_text": {
+      "n": 358,
+      "n_labelled": 358,
+      "FC": 54.19,
+      "PC": 8.66,
+      "Inc": 37.15
+    }
+  }
+}

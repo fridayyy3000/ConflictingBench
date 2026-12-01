@@ -8,9 +8,9 @@ the NVIDIA API. Nothing in this note requires regenerating answers; the H200's j
 
 | Decision | Value |
 |---|---|
-| System configuration ("Variant 3") | GOV-RAG with `--govrag-retrieval hybrid --govrag-policy answer_and_flag`, run tag `*_nvidia_govrag_hybrid_answerandflag`. Standalone copy with these defaults: `paper_pipeline/docuinsight/`. |
+| System configuration ("Variant 3") | GOV-RAG with `--govrag-retrieval hybrid --govrag-policy answer_and_flag`, run tag `*_nvidia_govrag_hybrid_answerandflag`. Standalone copy with these defaults: `paper_pipeline/docresolve/`. |
 | Ablation rows | `*_govrag_dense_answerandflag` (policy only), `*_govrag_hybrid_strict` (retrieval only), `*_govrag` (original refuse-on-conflict GOV-RAG) |
-| Judge for the paper table | **An open-weight model self-hosted on the H200, not GLM.** Every row is judged once by that model, including rows GLM already judged. GLM verdicts stay as a consistency reference only. |
+| Judge for the paper table | **An open-weight model self-hosted on the H200 (gpt-oss-120b).** Every row is judged once by that model; it is the only judge. |
 | Metric columns | FC / PC / Inc (three-way, SentryLine convention); goal is highest FC and lowest Inc on both datasets |
 | Not in the table | ConflictBench fictional pack (demo/walkthrough only), Open WebUI unless completed |
 | Paper framing | Lead with conflict-aware answering (answer + flagged dissent + corroboration + verified citations); governance is a system feature, not a measured claim (benchmarks carry no governance metadata); enterprise is the motivation; rename away from "GOV-RAG" (name undecided) |
@@ -32,11 +32,6 @@ is answer containment over 458 items.
 | llamaindex_k2, llamaindex_k8 | see metrics json | – | see metrics json |
 | rankify | any_gold 92.0 (unjudged) | – | 78.1 (unjudged) |
 | openwebui | 462/500 items only (checkpoint) | – | not run |
-
-GLM-5.3-Flash three-way verdicts exist for baseline, govrag, closedbook, hybrid, llamaindex_k2,
-llamaindex_k8 on both datasets: `results_external/judge3_table_z-ai-glm-5-3-flash.md`.
-Reference points from it: CONFLICTS GOV-RAG 69.4 FC / 21.2 Inc vs hybrid RAG 68.6 / 17.2;
-RAMDocs GOV-RAG 46.8 / 9.6 vs hybrid RAG 51.8 / 11.0.
 
 Files per run in `results_external/`: `<tag>_metrics_<stamp>.json`, `<tag>_details_<stamp>.csv`
 (judge input), `<tag>_<model>_checkpoint.jsonl` (resume state). Console logs are not committed.
@@ -62,7 +57,7 @@ rsync -av ~/Documents/Conflicting_documents/data/embeddings/  user@h200:Conflict
 `data/external/` is 47 MB (RAMDocs + CONFLICTS raw files). `data/embeddings/BAAI-bge-small-en-v1-5.sqlite`
 is the 24 MB embedding cache; only needed if any generation is rerun.
 
-Secrets: the NVIDIA key lives in `corvic/.env` on the Mac (gitignored). Recreate it by hand on
+Secrets: the NVIDIA key lives in `docresolve/.env` on the Mac (gitignored). Recreate it by hand on
 the H200 only if you regenerate answers. For judging against a local vLLM the judge still
 requires a key variable to be set; any value works: `export OPENAI_API_KEY=EMPTY`.
 
@@ -86,7 +81,7 @@ Smoke first (20 rows), then everything. The judge resumes from its checkpoint, s
 rerun the same command after an interruption.
 
 ```bash
-cd corvic && export OPENAI_API_KEY=EMPTY
+cd docresolve && export OPENAI_API_KEY=EMPTY
 J="--judge-model Qwen/Qwen3-32B --base-url http://localhost:8000/v1 --workers 16"
 python judge_three_way.py ../results_external/ramdocs_nvidia_govrag_hybrid_answerandflag_details_*.csv $J --limit 20
 ```
@@ -94,7 +89,7 @@ python judge_three_way.py ../results_external/ramdocs_nvidia_govrag_hybrid_answe
 Judge the newest details CSV of every run tag:
 
 ```bash
-cd corvic && export OPENAI_API_KEY=EMPTY
+cd docresolve && export OPENAI_API_KEY=EMPTY
 J="--judge-model Qwen/Qwen3-32B --base-url http://localhost:8000/v1 --workers 16"
 for tag in $(ls ../results_external/*_details_*.csv | sed -E 's|.*/||; s/_details_[0-9_]+\.csv$//' | sort -u); do
   f=$(ls -t ../results_external/${tag}_details_*.csv | head -1)
@@ -105,7 +100,7 @@ done
 Build the table (slug = judge model with non-alphanumerics replaced by `-`):
 
 ```bash
-cd corvic && python build_judge_table.py --judge-slug Qwen-Qwen3-32B
+cd docresolve && python build_judge_table.py --judge-slug Qwen-Qwen3-32B
 # writes ../results_external/judge3_table_Qwen-Qwen3-32B.md
 ```
 
@@ -113,10 +108,9 @@ Load estimate: ~19 rows × ~480 items ≈ 9,000 verdicts, plus the 3 CONFLICTS v
 once they land; a 32B judge on one H200 at 16 workers does this in a few hours.
 
 Judge sanity check (do this before trusting the table): the summary json of each run has
-`n_labelled` and FC/PC/Inc. Compare the new judge to GLM on the six rows both judged
-(`*_judge3_z-ai-glm-5-3-flash_*.json`): FC and Inc should move together across methods and
-rankings should match; a large disagreement on one method means the new judge reads
-abstentions or hedges differently and needs a prompt look before the table is used.
+`n_labelled` and FC/PC/Inc. FC and Inc should move together across methods; a large
+swing on one method means the judge reads abstentions or hedges differently and needs a
+prompt look before the table is used.
 
 ## CONFLICTS variant runs: done (24 Nov 2026, 14:30)
 
@@ -131,15 +125,15 @@ the bundle script and the rsync after any new run.
 - Open WebUI: 38 remaining RAMDocs items + all 458 CONFLICTS items (needs the Open WebUI
   container, local MiniLM embedding; CPU heavy). If not completed, drop the row.
 - Vanilla RAG RAMDocs: 3 items are transport fallbacks (user said skip).
-- Harness `--base-url` for a self-hosted *generator*: `corvic/pipeline/providers.py` still
-  defaults to the NVIDIA endpoint; the `paper_pipeline` copy reads `DOCUINSIGHT_BASE_URL`.
+- Harness `--base-url` for a self-hosted *generator*: `docresolve/pipeline/providers.py` still
+  defaults to the NVIDIA endpoint; the `paper_pipeline` copy reads `DOCRESOLVE_BASE_URL`.
   Only matters if answers are regenerated on the H200.
 - Governance-bearing evaluation (fictional pack) if a reviewer asks; one day on the H200.
 
 ## After judging: package and demo (not H200 work)
 
 Order agreed 23 Nov: freeze the configuration (done, `paper_pipeline/`) → pip package from it
-(pyproject, entry point `docuinsight`, example corpus bundled, `serve` command) → UI: reader
+(pyproject, entry point `docresolve`, example corpus bundled, `serve` command) → UI: reader
 pane with sentence highlighting (text view default, open-the-original PDF/Word view on
 demand, side-by-side conflicts, decision badge, corroboration strip) → folder upload with
 per-document governance panel → URL/S3 ingest. Name for paper and package still undecided.

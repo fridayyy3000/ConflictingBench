@@ -1,7 +1,7 @@
 #!/bin/zsh
 # Finishes the Rankify (monoT5 + basic-rag) CONFLICTS run from its checkpoint at two
 # workers, then a retry pass for anything the rate limiter defeated. No judging.
-cd "$(dirname "$0")/../corvic" || exit 1
+cd "$(dirname "$0")/../docresolve" || exit 1
 PY=/opt/anaconda3/bin/python3
 M=nvidia/nemotron-3.5-super-vl-120b-a12b
 R=../results_external

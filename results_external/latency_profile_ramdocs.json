@@ -1,0 +1,193 @@
+{
+ "dataset": "ramdocs",
+ "n": 20,
+ "generation_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "mean_total_s": 29.03,
+ "mean_retrieval_s": 0.0,
+ "mean_ranking_s": 0.0,
+ "mean_generation_s": 29.02,
+ "median_generation_s": 23.01,
+ "items_with_repair": 1,
+ "rows": [
+  {
+   "qid": "q0000",
+   "total_s": 39.44,
+   "retrieval_s": 0.003,
+   "ranking_s": 0.001,
+   "generation_s": 39.43,
+   "repair_attempts": 0,
+   "decision": "answered"
+  },
+  {
+   "qid": "q0002",
+   "total_s": 18.38,
+   "retrieval_s": 0.001,
+   "ranking_s": 0.001,
+   "generation_s": 18.37,
+   "repair_attempts": 0,
+   "decision": "answered"
+  },
+  {
+   "qid": "q0003",
+   "total_s": 23.34,
+   "retrieval_s": 0.001,
+   "ranking_s": 0.001,
+   "generation_s": 23.33,
+   "repair_attempts": 0,
+   "decision": "answered"
+  },
+  {
+   "qid": "q0004",
+   "total_s": 57.44,
+   "retrieval_s": 0.001,
+   "ranking_s": 0.001,
+   "generation_s": 57.44,
+   "repair_attempts": 0,
+   "decision": "answered"
+  },
+  {
+   "qid": "q0006",
+   "total_s": 56.14,
+   "retrieval_s": 0.001,
+   "ranking_s": 0.001,
+   "generation_s": 56.13,
+   "repair_attempts": 0,
+   "decision": "answered"
+  },
+  {
+   "qid": "q0007",
+   "total_s": 10.66,
+   "retrieval_s": 0.001,
+   "ranking_s": 0.0,
+   "generation_s": 10.66,
+   "repair_attempts": 0,
+   "decision": "answered"
+  },
+  {
+   "qid": "q0008",
+   "total_s": 22.69,
+   "retrieval_s": 0.001,
+   "ranking_s": 0.001,
+   "generation_s": 22.69,
+   "repair_attempts": 0,
+   "decision": "answered"
+  },
+  {
+   "qid": "q0009",
+   "total_s": 12.72,
+   "retrieval_s": 0.001,
+   "ranking_s": 0.001,
+   "generation_s": 12.72,
+   "repair_attempts": 0,
+   "decision": "answered"
+  },
+  {
+   "qid": "q0010",
+   "total_s": 8.36,
+   "retrieval_s": 0.001,
+   "ranking_s": 0.0,
+   "generation_s": 8.35,
+   "repair_attempts": 0,
+   "decision": "answered"
+  },
+  {
+   "qid": "q0011",
+   "total_s": 6.86,
+   "retrieval_s": 0.001,
+   "ranking_s": 0.0,
+   "generation_s": 6.85,
+   "repair_attempts": 0,
+   "decision": "answered"
+  },
+  {
+   "qid": "q0013",
+   "total_s": 38.84,
+   "retrieval_s": 0.002,
+   "ranking_s": 0.001,
+   "generation_s": 38.83,
+   "repair_attempts": 1,
+   "decision": "answered"
+  },
+  {
+   "qid": "q0014",
+   "total_s": 13.24,
+   "retrieval_s": 0.002,
+   "ranking_s": 0.001,
+   "generation_s": 13.24,
+   "repair_attempts": 0,
+   "decision": "answered"
+  },
+  {
+   "qid": "q0015",
+   "total_s": 44.26,
+   "retrieval_s": 0.001,
+   "ranking_s": 0.001,
+   "generation_s": 44.25,
+   "repair_attempts": 0,
+   "decision": "answered"
+  },
+  {
+   "qid": "q0016",
+   "total_s": 4.28,
+   "retrieval_s": 0.001,
+   "ranking_s": 0.0,
+   "generation_s": 4.28,
+   "repair_attempts": 0,
+   "decision": "answered"
+  },
+  {
+   "qid": "q0017",
+   "total_s": 4.96,
+   "retrieval_s": 0.001,
+   "ranking_s": 0.0,
+   "generation_s": 4.95,
+   "repair_attempts": 0,
+   "decision": "answered"
+  },
+  {
+   "qid": "q0018",
+   "total_s": 28.91,
+   "retrieval_s": 0.001,
+   "ranking_s": 0.001,
+   "generation_s": 28.9,
+   "repair_attempts": 0,
+   "decision": "answered"
+  },
+  {
+   "qid": "q0019",
+   "total_s": 9.65,
+   "retrieval_s": 0.01,
+   "ranking_s": 0.001,
+   "generation_s": 9.61,
+   "repair_attempts": 0,
+   "decision": "insufficient_evidence"
+  },
+  {
+   "qid": "q0020",
+   "total_s": 81.61,
+   "retrieval_s": 0.001,
+   "ranking_s": 0.001,
+   "generation_s": 81.61,
+   "repair_attempts": 0,
+   "decision": "answered"
+  },
+  {
+   "qid": "q0021",
+   "total_s": 74.81,
+   "retrieval_s": 0.001,
+   "ranking_s": 0.001,
+   "generation_s": 74.8,
+   "repair_attempts": 0,
+   "decision": "answered"
+  },
+  {
+   "qid": "q0022",
+   "total_s": 23.93,
+   "retrieval_s": 0.004,
+   "ranking_s": 0.0,
+   "generation_s": 23.91,
+   "repair_attempts": 0,
+   "decision": "answered"
+  }
+ ]
+}

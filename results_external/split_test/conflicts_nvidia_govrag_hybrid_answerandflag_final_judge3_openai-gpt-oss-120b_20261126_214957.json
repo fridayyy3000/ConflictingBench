@@ -1,0 +1,97 @@
+{
+  "source_details": "/mnt/data1/gnajpand/conflictbench_h200/results_external/conflicts_nvidia_govrag_hybrid_answerandflag_final_details_20261126_214957.csv",
+  "dataset": "conflicts",
+  "tag": "conflicts_nvidia_govrag_hybrid_answerandflag_final",
+  "stamp": "20261126_214957",
+  "judge_model": "openai/gpt-oss-120b",
+  "n": 358,
+  "n_labelled": 358,
+  "n_unlabelled": 0,
+  "FC": 65.64,
+  "PC": 7.54,
+  "Inc": 26.82,
+  "mean_judge_latency_s": 2.33,
+  "by_conflict_type": {
+    "Complementary information": {
+      "n": 94,
+      "n_labelled": 94,
+      "FC": 71.28,
+      "PC": 10.64,
+      "Inc": 18.09
+    },
+    "Conflict due to misinformation": {
+      "n": 3,
+      "n_labelled": 3,
+      "FC": 66.67,
+      "PC": 33.33,
+      "Inc": 0.0
+    },
+    "Conflict due to outdated information": {
+      "n": 44,
+      "n_labelled": 44,
+      "FC": 75.0,
+      "PC": 2.27,
+      "Inc": 22.73
+    },
+    "Conflicting opinions and research outcomes": {
+      "n": 86,
+      "n_labelled": 86,
+      "FC": 38.37,
+      "PC": 3.49,
+      "Inc": 58.14
+    },
+    "No conflict": {
+      "n": 131,
+      "n_labelled": 131,
+      "FC": 76.34,
+      "PC": 9.16,
+      "Inc": 14.5
+    }
+  },
+  "by_reference": {
+    "no_reference": {
+      "n": 172,
+      "n_labelled": 172,
+      "FC": 55.23,
+      "PC": 7.56,
+      "Inc": 37.21
+    },
+    "with_reference": {
+      "n": 186,
+      "n_labelled": 186,
+      "FC": 75.27,
+      "PC": 7.53,
+      "Inc": 17.2
+    }
+  },
+  "by_decision": {
+    "answered": {
+      "n": 290,
+      "n_labelled": 290,
+      "FC": 66.21,
+      "PC": 8.97,
+      "Inc": 24.83
+    },
+    "insufficient_evidence": {
+      "n": 15,
+      "n_labelled": 15,
+      "FC": 0.0,
+      "PC": 0.0,
+      "Inc": 100.0
+    },
+    "needs_information": {
+      "n": 9,
+      "n_labelled": 9,
+      "FC": 77.78,
+      "PC": 0.0,
+      "Inc": 22.22
+    },
+    "unresolved_conflict": {
+      "n": 44,
+      "n_labelled": 44,
+      "FC": 81.82,
+      "PC": 2.27,
+      "Inc": 15.91
+    }
+  }
+}

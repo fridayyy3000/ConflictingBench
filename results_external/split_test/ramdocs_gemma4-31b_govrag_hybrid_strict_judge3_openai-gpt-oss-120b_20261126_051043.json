@@ -1,0 +1,76 @@
+{
+  "source_details": "/mnt/data1/gnajpand/conflictbench_h200/results_external/ramdocs_gemma4-31b_govrag_hybrid_strict_details_20261126_051043.csv",
+  "dataset": "ramdocs",
+  "tag": "ramdocs_gemma4-31b_govrag_hybrid_strict",
+  "stamp": "20261126_051043",
+  "judge_model": "openai/gpt-oss-120b",
+  "n": 400,
+  "n_labelled": 400,
+  "n_unlabelled": 0,
+  "FC": 35.0,
+  "PC": 44.25,
+  "Inc": 20.75,
+  "mean_judge_latency_s": 2.65,
+  "by_num_gold": {
+    "gold_1": {
+      "n": 86,
+      "n_labelled": 86,
+      "FC": 34.88,
+      "PC": 47.67,
+      "Inc": 17.44
+    },
+    "gold_2": {
+      "n": 157,
+      "n_labelled": 157,
+      "FC": 38.85,
+      "PC": 42.68,
+      "Inc": 18.47
+    },
+    "gold_3": {
+      "n": 157,
+      "n_labelled": 157,
+      "FC": 31.21,
+      "PC": 43.95,
+      "Inc": 24.84
+    }
+  },
+  "by_misinfo": {
+    "no_misinfo": {
+      "n": 153,
+      "n_labelled": 153,
+      "FC": 65.36,
+      "PC": 22.88,
+      "Inc": 11.76
+    },
+    "with_misinfo": {
+      "n": 247,
+      "n_labelled": 247,
+      "FC": 16.19,
+      "PC": 57.49,
+      "Inc": 26.32
+    }
+  },
+  "by_decision": {
+    "answered": {
+      "n": 283,
+      "n_labelled": 283,
+      "FC": 49.47,
+      "PC": 28.27,
+      "Inc": 22.26
+    },
+    "insufficient_evidence": {
+      "n": 13,
+      "n_labelled": 13,
+      "FC": 0.0,
+      "PC": 0.0,
+      "Inc": 100.0
+    },
+    "unresolved_conflict": {
+      "n": 104,
+      "n_labelled": 104,
+      "FC": 0.0,
+      "PC": 93.27,
+      "Inc": 6.73
+    }
+  }
+}

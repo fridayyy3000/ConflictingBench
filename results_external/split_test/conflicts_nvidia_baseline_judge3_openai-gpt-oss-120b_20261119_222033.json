@@ -1,0 +1,97 @@
+{
+  "source_details": "/mnt/data1/gnajpand/conflictbench_h200/results_external/conflicts_nvidia_baseline_details_20261119_222033.csv",
+  "dataset": "conflicts",
+  "tag": "conflicts_nvidia_baseline",
+  "stamp": "20261119_222033",
+  "judge_model": "openai/gpt-oss-120b",
+  "n": 358,
+  "n_labelled": 358,
+  "n_unlabelled": 0,
+  "FC": 50.28,
+  "PC": 5.87,
+  "Inc": 43.85,
+  "mean_judge_latency_s": 2.27,
+  "by_conflict_type": {
+    "Complementary information": {
+      "n": 94,
+      "n_labelled": 94,
+      "FC": 52.13,
+      "PC": 14.89,
+      "Inc": 32.98
+    },
+    "Conflict due to misinformation": {
+      "n": 3,
+      "n_labelled": 3,
+      "FC": 66.67,
+      "PC": 0.0,
+      "Inc": 33.33
+    },
+    "Conflict due to outdated information": {
+      "n": 44,
+      "n_labelled": 44,
+      "FC": 65.91,
+      "PC": 0.0,
+      "Inc": 34.09
+    },
+    "Conflicting opinions and research outcomes": {
+      "n": 86,
+      "n_labelled": 86,
+      "FC": 13.95,
+      "PC": 3.49,
+      "Inc": 82.56
+    },
+    "No conflict": {
+      "n": 131,
+      "n_labelled": 131,
+      "FC": 67.18,
+      "PC": 3.05,
+      "Inc": 29.77
+    }
+  },
+  "by_reference": {
+    "no_reference": {
+      "n": 172,
+      "n_labelled": 172,
+      "FC": 31.98,
+      "PC": 9.88,
+      "Inc": 58.14
+    },
+    "with_reference": {
+      "n": 186,
+      "n_labelled": 186,
+      "FC": 67.2,
+      "PC": 2.15,
+      "Inc": 30.65
+    }
+  },
+  "by_decision": {
+    "answered": {
+      "n": 271,
+      "n_labelled": 271,
+      "FC": 61.62,
+      "PC": 7.75,
+      "Inc": 30.63
+    },
+    "insufficient_evidence": {
+      "n": 74,
+      "n_labelled": 74,
+      "FC": 0.0,
+      "PC": 0.0,
+      "Inc": 100.0
+    },
+    "needs_information": {
+      "n": 1,
+      "n_labelled": 1,
+      "FC": 100.0,
+      "PC": 0.0,
+      "Inc": 0.0
+    },
+    "unresolved_conflict": {
+      "n": 12,
+      "n_labelled": 12,
+      "FC": 100.0,
+      "PC": 0.0,
+      "Inc": 0.0
+    }
+  }
+}

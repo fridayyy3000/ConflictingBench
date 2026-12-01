@@ -1,0 +1,62 @@
+{
+  "source_details": "/mnt/data1/gnajpand/conflictbench_h200/results_external/ramdocs_nvidia_llamaindex_k8_details_20261121_155648.csv",
+  "dataset": "ramdocs",
+  "tag": "ramdocs_nvidia_llamaindex_k8",
+  "stamp": "20261121_155648",
+  "judge_model": "openai/gpt-oss-120b",
+  "n": 400,
+  "n_labelled": 400,
+  "n_unlabelled": 0,
+  "FC": 42.75,
+  "PC": 31.25,
+  "Inc": 26.0,
+  "mean_judge_latency_s": 2.63,
+  "by_num_gold": {
+    "gold_1": {
+      "n": 86,
+      "n_labelled": 86,
+      "FC": 45.35,
+      "PC": 33.72,
+      "Inc": 20.93
+    },
+    "gold_2": {
+      "n": 157,
+      "n_labelled": 157,
+      "FC": 46.5,
+      "PC": 26.75,
+      "Inc": 26.75
+    },
+    "gold_3": {
+      "n": 157,
+      "n_labelled": 157,
+      "FC": 37.58,
+      "PC": 34.39,
+      "Inc": 28.03
+    }
+  },
+  "by_misinfo": {
+    "no_misinfo": {
+      "n": 153,
+      "n_labelled": 153,
+      "FC": 70.59,
+      "PC": 20.92,
+      "Inc": 8.5
+    },
+    "with_misinfo": {
+      "n": 247,
+      "n_labelled": 247,
+      "FC": 25.51,
+      "PC": 37.65,
+      "Inc": 36.84
+    }
+  },
+  "by_decision": {
+    "free_text": {
+      "n": 400,
+      "n_labelled": 400,
+      "FC": 42.75,
+      "PC": 31.25,
+      "Inc": 26.0
+    }
+  }
+}

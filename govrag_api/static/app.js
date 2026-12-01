@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const STORAGE_KEY = "docuinsight_corpus";
+  const STORAGE_KEY = "docresolve_corpus";
   const ALLOWED_EXTENSIONS = [".pdf", ".docx", ".txt", ".md"];
 
   const el = {

@@ -2,7 +2,7 @@
 # Resume of run_govrag_variants_ramdocs.sh after the app relaunch killed it.
 # V1 (hybrid strict) is complete. V2 resumes from its checkpoint, then V3 runs.
 # Three workers, then a two-worker retry pass. No judging.
-cd "$(dirname "$0")/../corvic" || exit 1
+cd "$(dirname "$0")/../docresolve" || exit 1
 PY=/opt/anaconda3/bin/python3
 M=nvidia/nemotron-3.5-super-vl-120b-a12b
 R=../results_external

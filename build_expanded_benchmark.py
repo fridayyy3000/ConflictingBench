@@ -527,11 +527,11 @@ A single flat Easy benchmark containing the original 15 ConflictBench questions 
 - `results_template.csv`: manual evaluation sheet, including evidence-quality checks
 - `validation_report.json`: structural validation results
 
-## Uploading to DocuInsight
+## Uploading to DocResolve
 
 Upload only the 360 `Q*_source_*.md` files. Do not upload the CSV, JSON, or README files because they contain evaluation labels.
 
-The folder is deliberately flat so all documents can be selected in one upload. The total is below DocuInsight's 500-file limit.
+The folder is deliberately flat so all documents can be selected in one upload. The total is below DocResolve's 500-file limit.
 
 ## Coverage
 

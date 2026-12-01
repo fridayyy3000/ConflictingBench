@@ -1,5 +1,5 @@
---- a/corvic/pipeline/providers.py
-+++ b/corvic/pipeline/providers.py
+--- a/docresolve/pipeline/providers.py
++++ b/docresolve/pipeline/providers.py
 @@ -316,14 +316,17 @@
              system_prompt = core.SYSTEM_PROMPT_ANSWER_AND_FLAG_V2
          elif policy == "answer_and_flag_a":
@@ -20,8 +20,8 @@
          except Exception as exc:  # noqa: BLE001
              print(f"ERROR: generation failed: {exc}")
              return core.generation_failure("Generation failed; no answer was selected.")
---- a/corvic/evaluate_external.py
-+++ b/corvic/evaluate_external.py
+--- a/docresolve/evaluate_external.py
++++ b/docresolve/evaluate_external.py
 @@ -353,6 +353,10 @@
          "latency_s": round(result.get("_latency_s", 0.0), 2),
          "reason": result.get("reason"),

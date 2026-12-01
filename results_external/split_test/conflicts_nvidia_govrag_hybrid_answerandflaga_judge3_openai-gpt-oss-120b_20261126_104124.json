@@ -1,0 +1,97 @@
+{
+  "source_details": "/mnt/data1/gnajpand/conflictbench_h200/results_external/conflicts_nvidia_govrag_hybrid_answerandflaga_details_20261126_104124.csv",
+  "dataset": "conflicts",
+  "tag": "conflicts_nvidia_govrag_hybrid_answerandflaga",
+  "stamp": "20261126_104124",
+  "judge_model": "openai/gpt-oss-120b",
+  "n": 358,
+  "n_labelled": 358,
+  "n_unlabelled": 0,
+  "FC": 63.97,
+  "PC": 6.7,
+  "Inc": 29.33,
+  "mean_judge_latency_s": 2.3,
+  "by_conflict_type": {
+    "Complementary information": {
+      "n": 94,
+      "n_labelled": 94,
+      "FC": 69.15,
+      "PC": 7.45,
+      "Inc": 23.4
+    },
+    "Conflict due to misinformation": {
+      "n": 3,
+      "n_labelled": 3,
+      "FC": 100.0,
+      "PC": 0.0,
+      "Inc": 0.0
+    },
+    "Conflict due to outdated information": {
+      "n": 44,
+      "n_labelled": 44,
+      "FC": 65.91,
+      "PC": 2.27,
+      "Inc": 31.82
+    },
+    "Conflicting opinions and research outcomes": {
+      "n": 86,
+      "n_labelled": 86,
+      "FC": 48.84,
+      "PC": 1.16,
+      "Inc": 50.0
+    },
+    "No conflict": {
+      "n": 131,
+      "n_labelled": 131,
+      "FC": 68.7,
+      "PC": 11.45,
+      "Inc": 19.85
+    }
+  },
+  "by_reference": {
+    "no_reference": {
+      "n": 172,
+      "n_labelled": 172,
+      "FC": 58.72,
+      "PC": 4.07,
+      "Inc": 37.21
+    },
+    "with_reference": {
+      "n": 186,
+      "n_labelled": 186,
+      "FC": 68.82,
+      "PC": 9.14,
+      "Inc": 22.04
+    }
+  },
+  "by_decision": {
+    "answered": {
+      "n": 246,
+      "n_labelled": 246,
+      "FC": 67.48,
+      "PC": 9.76,
+      "Inc": 22.76
+    },
+    "insufficient_evidence": {
+      "n": 31,
+      "n_labelled": 31,
+      "FC": 0.0,
+      "PC": 0.0,
+      "Inc": 100.0
+    },
+    "needs_information": {
+      "n": 2,
+      "n_labelled": 2,
+      "FC": 50.0,
+      "PC": 0.0,
+      "Inc": 50.0
+    },
+    "unresolved_conflict": {
+      "n": 79,
+      "n_labelled": 79,
+      "FC": 78.48,
+      "PC": 0.0,
+      "Inc": 21.52
+    }
+  }
+}

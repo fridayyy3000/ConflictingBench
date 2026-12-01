@@ -6,7 +6,7 @@
 > 27 Nov: the final policy is the paper's GOV-RAG system row.** Variant 3
 > (`govrag_hybrid_answerandflag`) is the ablation "answer-and-flag without commitment"; A-only stays
 > an ablation row. `build_judge_table.py --paper` uses the final row. The pre-check 2 failure below
-> stands as recorded. On this branch the patches are applied to `corvic/` (`pipeline_final.patch`
+> stands as recorded. On this branch the patches are applied to `docresolve/` (`pipeline_final.patch`
 > as is; `runner_final_wiring.patch` ported by hand, without the H200-only `--provider local`,
 > `--run-label` and `--base-url` changes it did not contain either).
 
@@ -20,7 +20,7 @@ temperature was changed.
 
 | file | what |
 |---|---|
-| `pipeline_final.patch` | `diff -u` of `corvic/pipeline/gov_rag_gemini.py` (branch original, identical to the H200 copy before 26 Nov) against the H200 version. Applies cleanly to the Mac file. Besides the final policy it also contains the earlier H200 policies tried that day, each behind its own `--govrag-policy` value: `two_stage`, `answer_and_flag_v2` (A + C), `answer_and_flag_a` (A). |
+| `pipeline_final.patch` | `diff -u` of `docresolve/pipeline/gov_rag_gemini.py` (branch original, identical to the H200 copy before 26 Nov) against the H200 version. Applies cleanly to the Mac file. Besides the final policy it also contains the earlier H200 policies tried that day, each behind its own `--govrag-policy` value: `two_stage`, `answer_and_flag_v2` (A + C), `answer_and_flag_a` (A). |
 | `runner_final_wiring.patch` | the final-policy wiring only, in `pipeline/providers.py` and `evaluate_external.py`: policy routing, `enforce_committed`, the `_final` tag suffix, `--qids-file`, and the `conflict_free` / `answer_rebuilt` columns. Diffed against the H200 copies from just before the final-policy work, because those files carry H200-only local-vLLM changes. |
 | `answer_and_flag_final_prompt.txt` | the final system prompt, verbatim. |
 

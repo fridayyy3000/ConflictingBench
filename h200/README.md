@@ -8,12 +8,12 @@ What is inside after `make_bundle.sh` has run on the Mac:
 
 | Path | What | Why |
 |---|---|---|
-| `corvic/` | the harness code (`judge_three_way.py`, `build_judge_table.py`, `evaluate_external.py`, `pipeline/`) | judging imports the harness |
+| `docresolve/` | the harness code (`judge_three_way.py`, `build_judge_table.py`, `evaluate_external.py`, `pipeline/`) | judging imports the harness |
 | `data/external/` | RAMDocs and CONFLICTS raw files, the exact local copies the results came from | gold answers and conflict types |
 | `data/embeddings/` | bge-small embedding cache | only if answers are ever regenerated |
-| `results_external/` | the newest `*_details_*.csv` of every run tag (judge input), every `*_metrics_*.json`, and the GLM judge outputs as the consistency reference | what gets judged, and what to compare the new judge against |
+| `results_external/` | the newest `*_details_*.csv` of every run tag (judge input) and every `*_metrics_*.json` | what gets judged |
 | `research_notes/H200_HANDOFF.md` | the decisions and the full plan | context |
-| `setup.sh`, `start_judge.sh`, `judge_all.sh`, `compare_with_glm.py` | the run scripts | see below |
+| `setup.sh`, `start_judge.sh`, `judge_all.sh` | the run scripts | see below |
 
 ## On the Mac: build and copy the folder
 
@@ -45,8 +45,8 @@ cd /mnt/data1/gnajpand/conflictbench_h200
 3. `bash judge_all.sh --smoke` judges 20 rows of the system's RAMDocs run. Read a few
    verdicts in `results_external/*_judge3_*_checkpoint.jsonl` before going on.
 4. `bash judge_all.sh` judges the newest details CSV of every run tag, resumes from
-   checkpoints if interrupted, then builds `results_external/judge3_table_<slug>.md` and
-   prints the comparison against the GLM verdicts. `judge_all.sh --list` only prints what
+   checkpoints if interrupted, then builds `results_external/judge3_table_<slug>.md`.
+   `judge_all.sh --list` only prints what
    would be judged. `SKIP_TAGS="ramdocs_nvidia_openwebui" bash judge_all.sh` skips rows.
 5. Copy the verdicts back to the Mac and commit them from there:
 
@@ -54,10 +54,3 @@ cd /mnt/data1/gnajpand/conflictbench_h200
 rsync -av h200:/mnt/data1/gnajpand/conflictbench_h200/results_external/ ~/Documents/Conflicting_documents/results_external/ --include='*_judge3_*' --include='judge3_table_*' --exclude='*'
 ```
 
-## Judge sanity check
-
-`compare_with_glm.py` prints, for every row both judges graded, FC and Inc from GLM next to
-the new judge, and whether the two judges rank the methods the same way within each dataset.
-FC and Inc should move together across methods; one method moving a lot on its own means the
-new judge reads abstentions or hedges differently and the prompt needs a look before the
-table is used.

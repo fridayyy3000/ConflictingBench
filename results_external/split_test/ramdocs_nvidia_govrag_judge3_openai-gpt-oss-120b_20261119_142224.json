@@ -1,0 +1,76 @@
+{
+  "source_details": "/mnt/data1/gnajpand/conflictbench_h200/results_external/ramdocs_nvidia_govrag_details_20261119_142224.csv",
+  "dataset": "ramdocs",
+  "tag": "ramdocs_nvidia_govrag",
+  "stamp": "20261119_142224",
+  "judge_model": "openai/gpt-oss-120b",
+  "n": 400,
+  "n_labelled": 400,
+  "n_unlabelled": 0,
+  "FC": 45.0,
+  "PC": 36.5,
+  "Inc": 18.5,
+  "mean_judge_latency_s": 2.8,
+  "by_num_gold": {
+    "gold_1": {
+      "n": 86,
+      "n_labelled": 86,
+      "FC": 40.7,
+      "PC": 37.21,
+      "Inc": 22.09
+    },
+    "gold_2": {
+      "n": 157,
+      "n_labelled": 157,
+      "FC": 50.32,
+      "PC": 33.76,
+      "Inc": 15.92
+    },
+    "gold_3": {
+      "n": 157,
+      "n_labelled": 157,
+      "FC": 42.04,
+      "PC": 38.85,
+      "Inc": 19.11
+    }
+  },
+  "by_misinfo": {
+    "no_misinfo": {
+      "n": 153,
+      "n_labelled": 153,
+      "FC": 72.55,
+      "PC": 17.65,
+      "Inc": 9.8
+    },
+    "with_misinfo": {
+      "n": 247,
+      "n_labelled": 247,
+      "FC": 27.94,
+      "PC": 48.18,
+      "Inc": 23.89
+    }
+  },
+  "by_decision": {
+    "answered": {
+      "n": 316,
+      "n_labelled": 316,
+      "FC": 56.96,
+      "PC": 28.16,
+      "Inc": 14.87
+    },
+    "insufficient_evidence": {
+      "n": 13,
+      "n_labelled": 13,
+      "FC": 0.0,
+      "PC": 0.0,
+      "Inc": 100.0
+    },
+    "unresolved_conflict": {
+      "n": 71,
+      "n_labelled": 71,
+      "FC": 0.0,
+      "PC": 80.28,
+      "Inc": 19.72
+    }
+  }
+}

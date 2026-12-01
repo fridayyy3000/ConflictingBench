@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docresolve"
+version = "0.1.0"
+description = "Conflict-aware question answering over documents that disagree: commits to an answer, flags the dissent, cites verbatim."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Gaurav Najpande", email = "gnajpand@asu.edu" },
+  { name = "Vivek Gupta", email = "vgupt140@asu.edu" },
+]
+keywords = ["rag", "retrieval-augmented-generation", "knowledge-conflicts", "question-answering", "citations", "llm"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Text Processing :: Indexing",
+]
+dependencies = [
+  "numpy>=1.26,<2",
+  "sentence-transformers>=3.0",
+  "openai>=1.40",
+  "rank-bm25>=0.2.2",
+  "pypdf>=5.0",
+  "python-docx>=1.1",
+]
+
+[project.optional-dependencies]
+server = ["fastapi>=0.115", "uvicorn[standard]>=0.30", "python-multipart>=0.0.9", "pydantic>=2.9", "mammoth>=1.8"]
+dev = ["pytest>=8", "build>=1.2", "twine>=5"]
+
+[project.scripts]
+docresolve = "docresolve.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/fridayyy3000/ConflictingBench"
+Repository = "https://github.com/fridayyy3000/ConflictingBench"
+Issues = "https://github.com/fridayyy3000/ConflictingBench/issues"
+
+[tool.setuptools]
+package-dir = { "" = "paper_pipeline" }
+packages = ["docresolve"]

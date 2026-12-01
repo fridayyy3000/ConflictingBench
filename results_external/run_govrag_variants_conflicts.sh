@@ -5,7 +5,7 @@
 #   V3 hybrid retrieval, answer-and-flag -> tag conflicts_nvidia_govrag_hybrid_answerandflag
 #   V1 hybrid retrieval, strict policy   -> tag conflicts_nvidia_govrag_hybrid_strict
 #   V2 dense retrieval, answer-and-flag  -> tag conflicts_nvidia_govrag_dense_answerandflag
-cd "$(dirname "$0")/../corvic" || exit 1
+cd "$(dirname "$0")/../docresolve" || exit 1
 PY=/opt/anaconda3/bin/python3
 M=nvidia/nemotron-3.5-super-vl-120b-a12b
 R=../results_external

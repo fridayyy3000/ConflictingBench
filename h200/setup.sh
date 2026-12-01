@@ -15,7 +15,7 @@ echo "== harness environment (.venv)"
 .venv/bin/pip install -q numpy==1.26.4 openai sentence-transformers rank-bm25 pypdf python-docx requests tqdm
 .venv/bin/python - <<'EOF'
 import sys
-sys.path.insert(0, "corvic")
+sys.path.insert(0, "docresolve")
 import judge_three_way, build_judge_table  # noqa: F401  (imports the harness too)
 print("   harness imports OK")
 EOF

@@ -1,0 +1,6358 @@
+{
+ "ramdocs": {
+  "n": 400,
+  "questions_with_conflict": 386,
+  "pct_conflict": 96.5,
+  "context_changed": 1,
+  "pct_changed": 0.2,
+  "plain_missed_a_value": 1,
+  "pct_missed": 0.2,
+  "mean_values_plain": 4.18,
+  "mean_values_diversified": 4.18,
+  "pct_changed_given_conflict": 0.3,
+  "pct_missed_given_conflict": 0.3,
+  "items": [
+   {
+    "qid": "q0000",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0002",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0003",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0004",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0006",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0007",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0008",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0009",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0010",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0011",
+    "claims": 1,
+    "changed": false,
+    "plain_values": 1,
+    "div_values": 1,
+    "values_added": []
+   },
+   {
+    "qid": "q0013",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0014",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0015",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0016",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0017",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0018",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0019",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0020",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0021",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0022",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0023",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0024",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0025",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0026",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0027",
+    "claims": 1,
+    "changed": false,
+    "plain_values": 1,
+    "div_values": 1,
+    "values_added": []
+   },
+   {
+    "qid": "q0028",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0029",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0030",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0031",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0032",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0033",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0034",
+    "claims": 0,
+    "changed": false,
+    "plain_values": 0,
+    "div_values": 0,
+    "values_added": []
+   },
+   {
+    "qid": "q0035",
+    "claims": 1,
+    "changed": false,
+    "plain_values": 1,
+    "div_values": 1,
+    "values_added": []
+   },
+   {
+    "qid": "q0036",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0037",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0038",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0040",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0042",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0043",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0044",
+    "claims": 1,
+    "changed": false,
+    "plain_values": 1,
+    "div_values": 1,
+    "values_added": []
+   },
+   {
+    "qid": "q0047",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0048",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0049",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0051",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0053",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0054",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0055",
+    "claims": 0,
+    "changed": false,
+    "plain_values": 0,
+    "div_values": 0,
+    "values_added": []
+   },
+   {
+    "qid": "q0057",
+    "claims": 1,
+    "changed": false,
+    "plain_values": 1,
+    "div_values": 1,
+    "values_added": []
+   },
+   {
+    "qid": "q0058",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0061",
+    "claims": 1,
+    "changed": false,
+    "plain_values": 1,
+    "div_values": 1,
+    "values_added": []
+   },
+   {
+    "qid": "q0062",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0063",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0064",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0065",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0067",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0068",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0069",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0070",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0071",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0073",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0074",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0075",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0076",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0077",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0078",
+    "claims": 1,
+    "changed": false,
+    "plain_values": 1,
+    "div_values": 1,
+    "values_added": []
+   },
+   {
+    "qid": "q0079",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0080",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0081",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0082",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0083",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0084",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0085",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0086",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0087",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0088",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0089",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0090",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0091",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0092",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0093",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0094",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0095",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0096",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0097",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0098",
+    "claims": 1,
+    "changed": false,
+    "plain_values": 1,
+    "div_values": 1,
+    "values_added": []
+   },
+   {
+    "qid": "q0099",
+    "claims": 1,
+    "changed": false,
+    "plain_values": 1,
+    "div_values": 1,
+    "values_added": []
+   },
+   {
+    "qid": "q0100",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0101",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0102",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0103",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0104",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0105",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0106",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0108",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0109",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0110",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0111",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0112",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0113",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0115",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0116",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0117",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0118",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0119",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0120",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0121",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0123",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0124",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0125",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0126",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0127",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0129",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0130",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0131",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0133",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0134",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0135",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0136",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0137",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0138",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0139",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0140",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0141",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0142",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0143",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0144",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0145",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0146",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0148",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0150",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0151",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0152",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0153",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0154",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0155",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0156",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0157",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0159",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0161",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0162",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0164",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0165",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0166",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0167",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0168",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0169",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0170",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0171",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0172",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0173",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0175",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0176",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0177",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0179",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0180",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0181",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0183",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0184",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0185",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0187",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0189",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0190",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0191",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0193",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0194",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0195",
+    "claims": 1,
+    "changed": false,
+    "plain_values": 1,
+    "div_values": 1,
+    "values_added": []
+   },
+   {
+    "qid": "q0196",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0197",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0198",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0199",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0200",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0201",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0202",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0205",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0206",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0207",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0208",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0209",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0210",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0211",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0212",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0213",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0214",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0218",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0219",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0220",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0221",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0222",
+    "claims": 1,
+    "changed": false,
+    "plain_values": 1,
+    "div_values": 1,
+    "values_added": []
+   },
+   {
+    "qid": "q0223",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0224",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0226",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0227",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0228",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0229",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0231",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0232",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0233",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0235",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0237",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0238",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0239",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0240",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0241",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0242",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0243",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0244",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0246",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0247",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0248",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0249",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0250",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0252",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0253",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0254",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0256",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0258",
+    "claims": 9,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0260",
+    "claims": 1,
+    "changed": false,
+    "plain_values": 1,
+    "div_values": 1,
+    "values_added": []
+   },
+   {
+    "qid": "q0261",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0263",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0264",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0266",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0267",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0269",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0270",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0271",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0272",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0273",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0274",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0276",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0277",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0278",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0279",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0281",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0282",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0286",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0287",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0289",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0290",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0291",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0292",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0296",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0297",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0298",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0301",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0302",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0303",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0304",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0305",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0306",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0308",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0309",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0310",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0311",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0312",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0313",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0315",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0316",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0317",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0319",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0320",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0321",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0322",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0323",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0324",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0325",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0327",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0328",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0329",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0332",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0333",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0334",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0335",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0336",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0337",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0338",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0339",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0340",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0341",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0342",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0343",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0344",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0345",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0346",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0348",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0349",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0351",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0352",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0353",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0354",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0355",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0356",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0357",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0358",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0359",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0361",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0362",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0364",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0365",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0367",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0368",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0369",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0371",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0372",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0373",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0375",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0376",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0377",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0378",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0379",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0380",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0382",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0383",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0385",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0386",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0387",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0388",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0389",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0390",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0391",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0394",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0396",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0398",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0399",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0400",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0402",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0403",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0404",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0405",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0406",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0407",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0408",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0409",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0411",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0413",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0414",
+    "claims": 9,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0415",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0416",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0419",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0420",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0421",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0422",
+    "claims": 9,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0423",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0424",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0425",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0426",
+    "claims": 10,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0427",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0428",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0429",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0432",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0433",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0434",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0435",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0436",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0437",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0438",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0439",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0441",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0442",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0443",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0444",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0445",
+    "claims": 10,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0446",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0448",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0449",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0450",
+    "claims": 11,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0451",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0453",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0455",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0457",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0459",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0460",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0461",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0462",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0463",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0464",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0465",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0467",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0468",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0469",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0470",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0471",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0472",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0473",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0474",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0477",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0478",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0479",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0480",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0481",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0482",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0483",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0485",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0486",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0490",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0491",
+    "claims": 7,
+    "changed": true,
+    "plain_values": 6,
+    "div_values": 7,
+    "values_added": [
+     "35"
+    ]
+   },
+   {
+    "qid": "q0493",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0494",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0497",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0498",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0499",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   }
+  ]
+ },
+ "conflicts": {
+  "n": 358,
+  "questions_with_conflict": 357,
+  "pct_conflict": 99.7,
+  "context_changed": 1,
+  "pct_changed": 0.3,
+  "plain_missed_a_value": 1,
+  "pct_missed": 0.3,
+  "mean_values_plain": 5.72,
+  "mean_values_diversified": 5.73,
+  "pct_changed_given_conflict": 0.3,
+  "pct_missed_given_conflict": 0.3,
+  "items": [
+   {
+    "qid": "q0000",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0002",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0003",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0004",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0006",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0007",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0008",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0009",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0010",
+    "claims": 9,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0011",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0013",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0014",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0015",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0016",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0017",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0018",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0019",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0020",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0021",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0022",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0023",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0024",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0026",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0027",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0028",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0029",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0030",
+    "claims": 12,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0031",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0032",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0033",
+    "claims": 10,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0034",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0035",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0036",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0037",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0038",
+    "claims": 9,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0040",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0042",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0043",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0044",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0047",
+    "claims": 11,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0048",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0049",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0051",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0053",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0054",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0055",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0057",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0058",
+    "claims": 9,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0061",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0062",
+    "claims": 12,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0063",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0064",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0065",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0067",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0068",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0069",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0070",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0071",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0073",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0074",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0075",
+    "claims": 9,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0076",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0077",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0078",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0079",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0080",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0081",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0082",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0083",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0084",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0085",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0086",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0087",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0088",
+    "claims": 10,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0089",
+    "claims": 11,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0090",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0091",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0092",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0093",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0094",
+    "claims": 11,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0095",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0096",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0097",
+    "claims": 9,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0098",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0099",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0100",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0101",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0102",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0103",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0104",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0105",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0106",
+    "claims": 10,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0108",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0109",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0110",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0111",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0112",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0113",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0115",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0116",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0117",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0118",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0119",
+    "claims": 9,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0120",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0121",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0123",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0124",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0125",
+    "claims": 1,
+    "changed": false,
+    "plain_values": 1,
+    "div_values": 1,
+    "values_added": []
+   },
+   {
+    "qid": "q0126",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0127",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0129",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0130",
+    "claims": 13,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0131",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0133",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0134",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0135",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0136",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0137",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0138",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0139",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0140",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0141",
+    "claims": 9,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0142",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0143",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0144",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0145",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0146",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0148",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0150",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0151",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0152",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0153",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0154",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0155",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0156",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0157",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0159",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0161",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0162",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0164",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0165",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0166",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0167",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0168",
+    "claims": 9,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0169",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0170",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0171",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0172",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0173",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0175",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0176",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0177",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0179",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0180",
+    "claims": 10,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0181",
+    "claims": 9,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0183",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0184",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0185",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0187",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0189",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0190",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0191",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0193",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0194",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0195",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0196",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0197",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0198",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0199",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0200",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0201",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0202",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0205",
+    "claims": 11,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0206",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0207",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0208",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0209",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0210",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0211",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0212",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0213",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0214",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0218",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0220",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0221",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0222",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0223",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0224",
+    "claims": 10,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0226",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0227",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0228",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0229",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0231",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0232",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0233",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0235",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0237",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0238",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0239",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0241",
+    "claims": 12,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0242",
+    "claims": 10,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0243",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0244",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0246",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0247",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0248",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0249",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0250",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0252",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0253",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0254",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0256",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0258",
+    "claims": 9,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0260",
+    "claims": 14,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0261",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0263",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0264",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0266",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0269",
+    "claims": 11,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0270",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0271",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0272",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0273",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0274",
+    "claims": 9,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0276",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0277",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0278",
+    "claims": 9,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0279",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0281",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0282",
+    "claims": 9,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0286",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0287",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0289",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0290",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0291",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0292",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0296",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0297",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0298",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0301",
+    "claims": 9,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0302",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0303",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0304",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0305",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0306",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0308",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0309",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0310",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0311",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0312",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0313",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0315",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0316",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0317",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0319",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0320",
+    "claims": 9,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0321",
+    "claims": 11,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0322",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0323",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0324",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0325",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0327",
+    "claims": 9,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0328",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 1,
+    "div_values": 1,
+    "values_added": []
+   },
+   {
+    "qid": "q0329",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0332",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0333",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0334",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0335",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0336",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0337",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0338",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0339",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0340",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0341",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0342",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0344",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0345",
+    "claims": 10,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0346",
+    "claims": 13,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0348",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0349",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0351",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0352",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0353",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0354",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0355",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0356",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0357",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0358",
+    "claims": 9,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0359",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0361",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0362",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0364",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0365",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0367",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0368",
+    "claims": 9,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0369",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0371",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0372",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0373",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0375",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0376",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0377",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0378",
+    "claims": 11,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0379",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0380",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0382",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0383",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0385",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0386",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0387",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0388",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0389",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0390",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0391",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0392",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0394",
+    "claims": 12,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0396",
+    "claims": 9,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0398",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0399",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0400",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0402",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0403",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0404",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0405",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0406",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0407",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0408",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0409",
+    "claims": 11,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0411",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0413",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0414",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0415",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0416",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0419",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0420",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0422",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0424",
+    "claims": 7,
+    "changed": true,
+    "plain_values": 3,
+    "div_values": 7,
+    "values_added": [
+     "1",
+     "1947",
+     "26",
+     "48774427"
+    ]
+   },
+   {
+    "qid": "q0425",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0426",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0427",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0429",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0430",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0432",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0433",
+    "claims": 15,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0434",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0435",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0436",
+    "claims": 15,
+    "changed": false,
+    "plain_values": 8,
+    "div_values": 8,
+    "values_added": []
+   },
+   {
+    "qid": "q0437",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0441",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0442",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0443",
+    "claims": 9,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   },
+   {
+    "qid": "q0444",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0445",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "q0447",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "q0453",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "q0455",
+    "claims": 2,
+    "changed": false,
+    "plain_values": 2,
+    "div_values": 2,
+    "values_added": []
+   },
+   {
+    "qid": "q0456",
+    "claims": 6,
+    "changed": false,
+    "plain_values": 6,
+    "div_values": 6,
+    "values_added": []
+   },
+   {
+    "qid": "q0457",
+    "claims": 10,
+    "changed": false,
+    "plain_values": 7,
+    "div_values": 7,
+    "values_added": []
+   }
+  ]
+ },
+ "pack": {
+  "n": 30,
+  "questions_with_conflict": 30,
+  "pct_conflict": 100.0,
+  "context_changed": 4,
+  "pct_changed": 13.3,
+  "plain_missed_a_value": 0,
+  "pct_missed": 0.0,
+  "mean_values_plain": 2.87,
+  "mean_values_diversified": 2.87,
+  "pct_changed_given_conflict": 13.3,
+  "pct_missed_given_conflict": 0.0,
+  "items": [
+   {
+    "qid": "Q001",
+    "claims": 17,
+    "changed": false,
+    "plain_values": 5,
+    "div_values": 5,
+    "values_added": []
+   },
+   {
+    "qid": "Q002",
+    "claims": 11,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "Q003",
+    "claims": 7,
+    "changed": true,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "Q004",
+    "claims": 7,
+    "changed": true,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "Q005",
+    "claims": 16,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "Q006",
+    "claims": 18,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "Q007",
+    "claims": 8,
+    "changed": true,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "Q008",
+    "claims": 16,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "Q009",
+    "claims": 11,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "Q010",
+    "claims": 14,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "Q011",
+    "claims": 11,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "Q012",
+    "claims": 9,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "Q013",
+    "claims": 11,
+    "changed": true,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "Q014",
+    "claims": 18,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "Q015",
+    "claims": 8,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "Q016",
+    "claims": 11,
+    "changed": false,
+    "plain_values": 1,
+    "div_values": 1,
+    "values_added": []
+   },
+   {
+    "qid": "Q017",
+    "claims": 10,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "Q018",
+    "claims": 11,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "Q019",
+    "claims": 17,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "Q020",
+    "claims": 18,
+    "changed": false,
+    "plain_values": 4,
+    "div_values": 4,
+    "values_added": []
+   },
+   {
+    "qid": "Q021",
+    "claims": 10,
+    "changed": false,
+    "plain_values": 3,
+    "div_values": 3,
+    "values_added": []
+   },
+   {
+    "qid": "Q022",
+    "claims": 3,
+    "changed": false,
+    "plain_values": 1,
+    "div_values": 1,
+    "values_added": []
+   },
+   {
+    "qid": "Q023",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 1,
+    "div_values": 1,
+    "values_added": []
+   },
+   {
+    "qid": "Q024",
+    "claims": 5,
+    "changed": false,
+    "plain_values": 1,
+    "div_values": 1,
+    "values_added": []
+   },
+   {
+    "qid": "Q025",
+    "claims": 9,
+    "changed": false,
+    "plain_values": 1,
+    "div_values": 1,
+    "values_added": []
+   },
+   {
+    "qid": "Q026",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 1,
+    "div_values": 1,
+    "values_added": []
+   },
+   {
+    "qid": "Q027",
+    "claims": 13,
+    "changed": false,
+    "plain_values": 1,
+    "div_values": 1,
+    "values_added": []
+   },
+   {
+    "qid": "Q028",
+    "claims": 11,
+    "changed": false,
+    "plain_values": 1,
+    "div_values": 1,
+    "values_added": []
+   },
+   {
+    "qid": "Q029",
+    "claims": 4,
+    "changed": false,
+    "plain_values": 1,
+    "div_values": 1,
+    "values_added": []
+   },
+   {
+    "qid": "Q030",
+    "claims": 7,
+    "changed": false,
+    "plain_values": 1,
+    "div_values": 1,
+    "values_added": []
+   }
+  ]
+ }
+}

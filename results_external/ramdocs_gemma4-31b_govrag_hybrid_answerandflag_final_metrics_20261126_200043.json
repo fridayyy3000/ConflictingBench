@@ -1,0 +1,55 @@
+{
+  "total": 500,
+  "decisions": {
+    "answered": 465,
+    "insufficient_evidence": 15,
+    "unresolved_conflict": 20
+  },
+  "decision_match_rate": 93.0,
+  "validation_errors": 0,
+  "repairs_used": 52,
+  "items_with_dropped_citations": 6,
+  "mean_latency_s": 16.84,
+  "set_em": 47.6,
+  "set_em_ci95": [
+    43.4,
+    51.8
+  ],
+  "strict_set_em": 37.2,
+  "set_em_by_num_gold": {
+    "1": 58.0,
+    "2": 53.0,
+    "3": 37.0
+  },
+  "set_em_single_gold": 58.0,
+  "set_em_single_gold_n": 100,
+  "any_gold_in_answer": 90.8,
+  "misinfo_in_answer_rate": 27.6,
+  "gold_doc_in_context": 99.4,
+  "cited_doc_precision": 79.78,
+  "items_citing_misinfo": 177,
+  "selected_label": {
+    "correct": 416,
+    "misinfo": 30,
+    "noise": 18,
+    "none": 36
+  },
+  "dataset": "ramdocs",
+  "mode": "govrag",
+  "provider": "local",
+  "run_label": "gemma4-31b",
+  "base_url": "http://localhost:8001/v1",
+  "thinking": false,
+  "generation_model": "google/gemma-4-31B-it",
+  "judge_model": null,
+  "embed_model": "BAAI/bge-small-en-v1.5",
+  "sample": null,
+  "seed": 0,
+  "limit": null,
+  "qids_file": null,
+  "task_hint": "If the question is ambiguous because several distinct entities share the same name, give the correct answer for each entity and list each one in short_answers.",
+  "govrag_retrieval": "hybrid",
+  "govrag_policy": "answer_and_flag_final",
+  "details_csv": "/mnt/data1/gnajpand/conflictbench_h200/results_external/ramdocs_gemma4-31b_govrag_hybrid_answerandflag_final_details_20261126_200043.csv",
+  "run_log": "/mnt/data1/gnajpand/conflictbench_h200/results_external/ramdocs_gemma4-31b_govrag_hybrid_answerandflag_final_run_20261126_200043.log"
+}

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Judge every run with the self-hosted model, then build the table and compare with GLM.
+# Judge every run with the self-hosted model, then build the table.
 #   bash judge_all.sh --list    print the run tags and CSVs that would be judged
 #   bash judge_all.sh --smoke   judge 20 rows of the system's RAMDocs run
 #   bash judge_all.sh           judge everything (resumes from checkpoints)
@@ -37,7 +37,7 @@ if ! curl -fsS "http://localhost:$PORT/v1/models" >/dev/null 2>&1; then
   exit 1
 fi
 
-cd corvic
+cd docresolve
 if [ "${1:-}" = "--smoke" ]; then
   f=$(newest_for ramdocs_nvidia_govrag_hybrid_answerandflag)
   echo "== smoke: 20 rows of $(basename "$f")"
@@ -59,8 +59,6 @@ done
 
 echo "== table"
 "$PY" build_judge_table.py --judge-slug "$SLUG" || failed+=("build_judge_table")
-echo "== comparison with GLM"
-"$PY" ../compare_with_glm.py --results "$R" --slug "$SLUG" || true
 
 if [ ${#failed[@]} -gt 0 ]; then
   echo "FAILED: ${failed[*]}  (rerun judge_all.sh; it resumes from the checkpoints)" >&2

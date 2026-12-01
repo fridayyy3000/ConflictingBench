@@ -78,7 +78,7 @@ demo_rate_limiter = RateLimiter(max_requests=DEMO_RATE_LIMIT_PER_MINUTE, window_
 
 ALLOWED_ORIGINS = [
     origin.strip()
-    for origin in os.getenv("GOVRAG_ALLOWED_ORIGINS", "https://app.corvic.ai").split(",")
+    for origin in os.getenv("GOVRAG_ALLOWED_ORIGINS", "http://localhost:8000").split(",")
     if origin.strip()
 ]
 ALLOW_CREDENTIALS = "*" not in ALLOWED_ORIGINS
@@ -761,7 +761,7 @@ async def query_corpus(
 
 
 # ============================================================
-# PUBLIC DEMO CORPUS API (for the Corvic browser Web App)
+# PUBLIC DEMO CORPUS API (for the browser web app)
 #
 # No X-API-Key is required or accepted here. Safety instead relies on:
 #   - unguessable corpus_id (uuid4, acts as a bearer capability)

@@ -1,0 +1,105 @@
+{
+  "total": 458,
+  "decisions": {
+    "answered": 298,
+    "unresolved_conflict": 142,
+    "insufficient_evidence": 18
+  },
+  "decision_match_rate": 81.0,
+  "validation_errors": 1,
+  "repairs_used": 119,
+  "items_with_dropped_citations": 42,
+  "mean_latency_s": 32.1,
+  "decision_match_ci95": [
+    77.1,
+    84.7
+  ],
+  "answer_correct": 70.46,
+  "answer_correct_n": 237,
+  "judge_adherent": null,
+  "judge_adherent_ci95": null,
+  "judge_n": 0,
+  "by_conflict_type": {
+    "Complementary information": {
+      "n": 115,
+      "decision_match": 78.26,
+      "decisions": {
+        "answered": 90,
+        "unresolved_conflict": 24,
+        "insufficient_evidence": 1
+      },
+      "answer_correct": 42.86,
+      "answer_correct_n": 7,
+      "judge_adherent": null,
+      "judge_n": 0
+    },
+    "Conflict due to misinformation": {
+      "n": 5,
+      "decision_match": 40.0,
+      "decisions": {
+        "unresolved_conflict": 3,
+        "answered": 2
+      },
+      "answer_correct": 60.0,
+      "answer_correct_n": 5,
+      "judge_adherent": null,
+      "judge_n": 0
+    },
+    "Conflict due to outdated information": {
+      "n": 62,
+      "decision_match": 87.1,
+      "decisions": {
+        "answered": 54,
+        "insufficient_evidence": 5,
+        "unresolved_conflict": 3
+      },
+      "answer_correct": 59.68,
+      "answer_correct_n": 62,
+      "judge_adherent": null,
+      "judge_n": 0
+    },
+    "Conflicting opinions and research outcomes": {
+      "n": 115,
+      "decision_match": 81.74,
+      "decisions": {
+        "unresolved_conflict": 94,
+        "answered": 21
+      },
+      "answer_correct": 50.0,
+      "answer_correct_n": 2,
+      "judge_adherent": null,
+      "judge_n": 0
+    },
+    "No conflict": {
+      "n": 161,
+      "decision_match": 81.37,
+      "decisions": {
+        "insufficient_evidence": 12,
+        "answered": 131,
+        "unresolved_conflict": 18
+      },
+      "answer_correct": 76.4,
+      "answer_correct_n": 161,
+      "judge_adherent": null,
+      "judge_n": 0
+    }
+  },
+  "dataset": "conflicts",
+  "mode": "govrag",
+  "provider": "local",
+  "run_label": "gemma4-31b",
+  "base_url": "http://localhost:8001/v1",
+  "thinking": false,
+  "generation_model": "google/gemma-4-31B-it",
+  "judge_model": null,
+  "embed_model": "BAAI/bge-small-en-v1.5",
+  "sample": null,
+  "seed": 0,
+  "limit": null,
+  "qids_file": null,
+  "task_hint": "",
+  "govrag_retrieval": "hybrid",
+  "govrag_policy": "answer_and_flag_final",
+  "details_csv": "/mnt/data1/gnajpand/conflictbench_h200/results_external/conflicts_gemma4-31b_govrag_hybrid_answerandflag_final_details_20261126_201002.csv",
+  "run_log": "/mnt/data1/gnajpand/conflictbench_h200/results_external/conflicts_gemma4-31b_govrag_hybrid_answerandflag_final_run_20261126_201002.log"
+}

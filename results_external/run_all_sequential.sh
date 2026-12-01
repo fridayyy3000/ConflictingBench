@@ -1,6 +1,6 @@
 #!/bin/zsh
 # Runs the four external evaluations one after another, resuming from checkpoints.
-cd "$(dirname "$0")/../corvic" || exit 1
+cd "$(dirname "$0")/../docresolve" || exit 1
 PY=/opt/anaconda3/bin/python3
 M=nvidia/nemotron-3.5-super-vl-120b-a12b
 R=../results_external

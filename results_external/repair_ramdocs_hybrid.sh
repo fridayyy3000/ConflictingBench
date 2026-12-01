@@ -2,7 +2,7 @@
 # The 2026-11-20 RAMDocs hybrid run lost 41 items to NVIDIA 429s caused by a runaway
 # smoke-test process. Once that run has written its metrics, drop the fallback rows
 # from its checkpoint and resume the run so only those items are regenerated.
-cd "$(dirname "$0")/../corvic" || exit 1
+cd "$(dirname "$0")/../docresolve" || exit 1
 PY=/opt/anaconda3/bin/python3
 M=nvidia/nemotron-3.5-super-vl-120b-a12b
 R=../results_external

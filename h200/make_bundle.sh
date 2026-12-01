@@ -15,7 +15,7 @@ rsync -a --delete \
   --exclude corpora --exclude static --exclude easy \
   --exclude __pycache__ --exclude '*.pyc' --exclude .pytest_cache \
   --exclude '.env' --exclude '.env.*' \
-  "$REPO/corvic/" "$OUT/corvic/"
+  "$REPO/docresolve/" "$OUT/docresolve/"
 
 echo "== datasets (exact local copies)"
 rsync -a --delete "$REPO/data/external/" "$OUT/data/external/"
@@ -26,7 +26,7 @@ echo "== handoff note"
 mkdir -p "$OUT/research_notes"
 rsync -a "$REPO/research_notes/H200_HANDOFF.md" "$OUT/research_notes/"
 
-echo "== results: newest details CSV per run tag, metrics, GLM judge reference"
+echo "== results: newest details CSV per run tag, metrics"
 R="$REPO/results_external"
 RO="$OUT/results_external"
 mkdir -p "$RO"
@@ -37,8 +37,6 @@ for tag in $(ls "$R"/*_details_*.csv | sed -E 's|.*/||; s/_details_[0-9_]+\.csv$
   echo "   $tag  <- $(basename "$newest")"
 done
 cp "$R"/*_metrics_*.json "$RO/"
-cp "$R"/*_judge3_z-ai-glm-5-3-flash_*.json "$R"/*_judge3_z-ai-glm-5-3-flash_*.csv "$RO/" 2>/dev/null || true
-cp "$R"/judge3_table_z-ai-glm-5-3-flash.md "$RO/" 2>/dev/null || true
 
 mkdir -p "$OUT/logs" "$OUT/hf_cache"
 

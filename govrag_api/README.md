@@ -11,7 +11,7 @@ The service now supports two modes:
 
 Flow:
 
-Corvic or client
+Browser app or client
 -> GOV-RAG FastAPI
 -> corpus documents (GCS or local fallback)
 -> semantic retrieval
@@ -62,7 +62,7 @@ Local fallback (when `GOVRAG_BUCKET` is unset):
 - `GOVRAG_API_SECRET` (optional; if set, protected routes require `X-API-Key`)
 - `GOVRAG_BUCKET` (optional; enables persistent GCS corpus storage)
 - `GOVRAG_MAX_FILE_SIZE_MB` (optional; default `20`)
-- `GOVRAG_ALLOWED_ORIGINS` (optional; comma-separated CORS origins for the browser demo API, default `https://app.corvic.ai`)
+- `GOVRAG_ALLOWED_ORIGINS` (optional; comma-separated CORS origins for the browser demo API, default `http://localhost:8000`)
 - `DEMO_CORPUS_TTL_HOURS` (optional; default `24` — demo corpora auto-expire)
 - `GOVRAG_MAX_DEMO_FILES` (optional; default `10`)
 - `GOVRAG_MAX_DEMO_TOTAL_SIZE_MB` (optional; default `100`)
@@ -118,9 +118,9 @@ Supported upload file types:
 - `.pdf`
 - `.docx`
 
-## Public Browser Demo API (Corvic Web App)
+## Public Browser Demo API (browser web app)
 
-The Corvic browser app cannot securely hold `GOVRAG_API_SECRET`, so a separate
+The browser app cannot securely hold `GOVRAG_API_SECRET`, so a separate
 **unauthenticated** set of routes exists specifically for short-lived, browser-driven
 sessions. These reuse the exact same `corpus_store` and `GovRAGGemini` pipeline as the
 protected `/corpora` API — no logic is duplicated.
@@ -149,7 +149,7 @@ Security properties:
 - Per-IP in-memory rate limiting (`GOVRAG_DEMO_RATE_LIMIT_PER_MINUTE`) applies to all
   `/demo/corpora/*` routes. This is single-process and resets on redeploy — fine for a
   demo, not a substitute for a real gateway if you scale beyond one instance.
-- CORS is restricted to `GOVRAG_ALLOWED_ORIGINS` (default `https://app.corvic.ai`);
+- CORS is restricted to `GOVRAG_ALLOWED_ORIGINS` (default `http://localhost:8000`);
   `allow_credentials` is never combined with a wildcard origin.
 - No Gemini/GCP credentials or `GOVRAG_API_SECRET` are ever present in any response.
 
@@ -170,7 +170,7 @@ curl -sS -X POST "$URL/demo/corpora/$CORPUS_ID/query" \
   -d '{"question":"What defect rate currently applies to Q4-certified suppliers?"}'
 ```
 
-The response gives the Corvic Web App everything needed to render: `answer`,
+The response gives the browser app everything needed to render: `answer`,
 `selected_source`, `reason`, `conflict_detected`, `confidence`, `num_conflicts`, and
 `top_sources` (competing evidence).
 
@@ -275,7 +275,7 @@ gcloud run deploy govrag-api \
   --region us-central1 \
   --allow-unauthenticated \
   --memory 2Gi --cpu 2 --timeout 600 --concurrency 4 \
-  --set-env-vars="GOOGLE_CLOUD_PROJECT=project-79920195-9e86-44ea-8c9,VERTEX_AI_REGION=us-central1,GOVRAG_API_SECRET=${SECRET},GOVRAG_BUCKET=your-bucket-name,GOVRAG_ALLOWED_ORIGINS=https://app.corvic.ai,DEMO_CORPUS_TTL_HOURS=24"
+  --set-env-vars="GOOGLE_CLOUD_PROJECT=project-79920195-9e86-44ea-8c9,VERTEX_AI_REGION=us-central1,GOVRAG_API_SECRET=${SECRET},GOVRAG_BUCKET=your-bucket-name,GOVRAG_ALLOWED_ORIGINS=http://localhost:8000,DEMO_CORPUS_TTL_HOURS=24"
 ```
 
 If you want to keep one instance warm for latency:

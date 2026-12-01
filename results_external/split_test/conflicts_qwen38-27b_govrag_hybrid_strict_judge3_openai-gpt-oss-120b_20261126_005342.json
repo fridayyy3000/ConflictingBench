@@ -1,0 +1,97 @@
+{
+  "source_details": "/mnt/data1/gnajpand/conflictbench_h200/results_external/conflicts_qwen38-27b_govrag_hybrid_strict_details_20261126_005342.csv",
+  "dataset": "conflicts",
+  "tag": "conflicts_qwen38-27b_govrag_hybrid_strict",
+  "stamp": "20261126_005342",
+  "judge_model": "openai/gpt-oss-120b",
+  "n": 358,
+  "n_labelled": 358,
+  "n_unlabelled": 0,
+  "FC": 63.13,
+  "PC": 8.94,
+  "Inc": 27.93,
+  "mean_judge_latency_s": 2.23,
+  "by_conflict_type": {
+    "Complementary information": {
+      "n": 94,
+      "n_labelled": 94,
+      "FC": 74.47,
+      "PC": 10.64,
+      "Inc": 14.89
+    },
+    "Conflict due to misinformation": {
+      "n": 3,
+      "n_labelled": 3,
+      "FC": 100.0,
+      "PC": 0.0,
+      "Inc": 0.0
+    },
+    "Conflict due to outdated information": {
+      "n": 44,
+      "n_labelled": 44,
+      "FC": 68.18,
+      "PC": 4.55,
+      "Inc": 27.27
+    },
+    "Conflicting opinions and research outcomes": {
+      "n": 86,
+      "n_labelled": 86,
+      "FC": 37.21,
+      "PC": 5.81,
+      "Inc": 56.98
+    },
+    "No conflict": {
+      "n": 131,
+      "n_labelled": 131,
+      "FC": 69.47,
+      "PC": 11.45,
+      "Inc": 19.08
+    }
+  },
+  "by_reference": {
+    "no_reference": {
+      "n": 172,
+      "n_labelled": 172,
+      "FC": 55.81,
+      "PC": 8.14,
+      "Inc": 36.05
+    },
+    "with_reference": {
+      "n": 186,
+      "n_labelled": 186,
+      "FC": 69.89,
+      "PC": 9.68,
+      "Inc": 20.43
+    }
+  },
+  "by_decision": {
+    "answered": {
+      "n": 278,
+      "n_labelled": 278,
+      "FC": 63.67,
+      "PC": 10.79,
+      "Inc": 25.54
+    },
+    "insufficient_evidence": {
+      "n": 19,
+      "n_labelled": 19,
+      "FC": 0.0,
+      "PC": 0.0,
+      "Inc": 100.0
+    },
+    "needs_information": {
+      "n": 23,
+      "n_labelled": 23,
+      "FC": 65.22,
+      "PC": 4.35,
+      "Inc": 30.43
+    },
+    "unresolved_conflict": {
+      "n": 38,
+      "n_labelled": 38,
+      "FC": 89.47,
+      "PC": 2.63,
+      "Inc": 7.89
+    }
+  }
+}
