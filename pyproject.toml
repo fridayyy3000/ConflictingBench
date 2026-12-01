@@ -7,7 +7,8 @@ name = "docresolve"
 version = "0.1.0"
 description = "Conflict-aware question answering over documents that disagree: commits to an answer, flags the dissent, cites verbatim."
 readme = "README.md"
-license = { file = "LICENSE" }
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 authors = [
   { name = "Gaurav Najpande", email = "gnajpand@asu.edu" },
@@ -18,7 +19,6 @@ classifiers = [
   "Development Status :: 4 - Beta",
   "Intended Audience :: Science/Research",
   "Intended Audience :: Developers",
-  "License :: OSI Approved :: MIT License",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
