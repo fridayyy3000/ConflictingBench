@@ -126,7 +126,7 @@ GOVRAG_BUCKET = os.getenv("GOVRAG_BUCKET", "").strip() or None
 PERSISTED_INDEX_FORMAT_VERSION = 3
 
 # Server-controlled Vertex AI target for the public browser API; never client-supplied.
-DEMO_PROJECT_ID = os.getenv("GOOGLE_CLOUD_PROJECT", "project-79920195-9e86-44ea-8c9")
+DEMO_PROJECT_ID = os.getenv("GOOGLE_CLOUD_PROJECT", "your-gcp-project")
 DEMO_REGION = os.getenv("VERTEX_AI_REGION", "us-central1")
 
 # ---- Pipeline configuration (the paper's "Variant 3" is the default) --------
@@ -200,7 +200,7 @@ class CaseContext(BaseModel):
 
 class QueryRequest(BaseModel):
     question: str
-    project_id: str = "project-79920195-9e86-44ea-8c9"
+    project_id: str = "your-gcp-project"
     region: str = "us-central1"
     use_llm: bool = True
     top_k: int = 8
@@ -212,7 +212,7 @@ class CorpusCreateRequest(BaseModel):
 
 
 class CorpusIndexRequest(BaseModel):
-    project_id: str = "project-79920195-9e86-44ea-8c9"
+    project_id: str = "your-gcp-project"
     region: str = "us-central1"
     use_llm: bool = True
 
@@ -994,7 +994,7 @@ async def query(request: QueryRequest, x_api_key: Optional[str] = Header(default
 @app.post("/batch_query")
 async def batch_query(
     questions: List[str],
-    project_id: str = "project-79920195-9e86-44ea-8c9",
+    project_id: str = "your-gcp-project",
     region: str = "us-central1",
     x_api_key: Optional[str] = Header(default=None),
 ):

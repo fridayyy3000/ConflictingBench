@@ -46,6 +46,6 @@
   "task_hint": "If the question is ambiguous because several distinct entities share the same name, give the correct answer for each entity and list each one in short_answers.",
   "govrag_retrieval": "hybrid",
   "govrag_policy": "answer_and_flag",
-  "details_csv": "/Users/gauravnajpande/Documents/Conflicting_documents/results_external/ramdocs_nvidia_govrag_hybrid_answerandflag_details_20261123_172503.csv",
-  "run_log": "/Users/gauravnajpande/Documents/Conflicting_documents/results_external/ramdocs_nvidia_govrag_hybrid_answerandflag_run_20261123_172503.log"
+  "details_csv": "~/ConflictingBench/results_external/ramdocs_nvidia_govrag_hybrid_answerandflag_details_20261123_172503.csv",
+  "run_log": "~/ConflictingBench/results_external/ramdocs_nvidia_govrag_hybrid_answerandflag_run_20261123_172503.log"
 }

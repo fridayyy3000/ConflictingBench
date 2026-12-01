@@ -1,5 +1,5 @@
 {
-  "source_details": "/mnt/data1/gnajpand/conflictbench_h200/results_external/conflicts_qwen38-27b_govrag_dense_answerandflag_details_20261126_010531.csv",
+  "source_details": "/path/to/conflictbench_h200/results_external/conflicts_qwen38-27b_govrag_dense_answerandflag_details_20261126_010531.csv",
   "dataset": "conflicts",
   "tag": "conflicts_qwen38-27b_govrag_dense_answerandflag",
   "stamp": "20261126_010531",

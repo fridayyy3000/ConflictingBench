@@ -93,7 +93,7 @@ def test_batch_query():
         f"{API_URL}/batch_query",
         headers=auth_headers(),
         params={
-            "project_id": "project-79920195-9e86-44ea-8c9",
+            "project_id": "your-gcp-project",
             "region": "us-central1"
         },
         json=questions

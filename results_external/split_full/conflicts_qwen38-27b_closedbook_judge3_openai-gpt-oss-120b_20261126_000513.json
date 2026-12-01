@@ -1,5 +1,5 @@
 {
-  "source_details": "/mnt/data1/gnajpand/conflictbench_h200/results_external/conflicts_qwen38-27b_closedbook_details_20261126_000513.csv",
+  "source_details": "/path/to/conflictbench_h200/results_external/conflicts_qwen38-27b_closedbook_details_20261126_000513.csv",
   "dataset": "conflicts",
   "tag": "conflicts_qwen38-27b_closedbook",
   "stamp": "20261126_000513",

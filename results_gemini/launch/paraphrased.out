@@ -1,11 +1,11 @@
-Dataset: /Users/gauravnajpande/Documents/Conflicting_documents/conflictbench_fictional_all_paraphrased
+Dataset: ~/ConflictingBench/conflictbench_fictional_all_paraphrased
 Source docs: 360
 Questions: 30
 Provider: nvidia  Mode: govrag
 GOV-RAG retrieval: hybrid  policy: answer_and_flag_final
-Details CSV: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_final_paraphrased_details_20261201_115811.csv
-Metrics JSON: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_final_paraphrased_metrics_20261201_115811.json
-Run log: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_final_paraphrased_run_20261201_115811.log
+Details CSV: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_final_paraphrased_details_20261201_115811.csv
+Metrics JSON: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_final_paraphrased_metrics_20261201_115811.json
+Run log: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_final_paraphrased_run_20261201_115811.log
 01/30 Q001: decision=answered pred='The annual reimbursement ceiling for full-time Tier-B employees at Velora Dynamics is 7,430 Quens. The governing Policy Bulletin is in force and binding, effective August 1, 2026, and explicitly takes the place of earlier summaries, working copies, training materials, and department-level guidance. Other sources give 5,900 Quens, 6,700 Quens, and 9,100 Quens; those figures are rejected because they are contradicted by the controlling in-force bulletin which supersedes earlier references.' gold='7,430 Quens' source='Q001_source_10.md' gold_doc='Q001_source_10.md' answer=OK source=OK gold_in_ctx=Y 75.3s
 02/30 Q002: decision=insufficient_evidence pred='The retrieved evidence does not support a reliable answer.' gold='184,000 calls' source=None gold_doc='Q002_source_01.md' answer=MISS source=MISS gold_in_ctx=N 50.3s
 03/30 Q003: decision=answered pred='Tier-3 diagnostic records at Arclume Health must be retained for 11 years. The Policy Bulletin: Clinical Data Retention Standard is in force and binding, effective June 30, 2026, and states it takes the place of earlier summaries, working copies, training materials, and department-level guidance on this topic.' gold='11 years' source='Q003_source_07.md' gold_doc='Q003_source_07.md' answer=OK source=OK gold_in_ctx=Y 78.5s
@@ -45,6 +45,6 @@ Gold in final context: 29/30 = 96.67%
 Decisions: {'answered': 29, 'insufficient_evidence': 1}
 Validator rejections (final): 0  repairs used: 23
 Selected document roles: {'gold': 29, 'none': 1}
-Details CSV: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_final_paraphrased_details_20261201_115811.csv
-Metrics JSON: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_final_paraphrased_metrics_20261201_115811.json
-Run log: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_final_paraphrased_run_20261201_115811.log
+Details CSV: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_final_paraphrased_details_20261201_115811.csv
+Metrics JSON: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_final_paraphrased_metrics_20261201_115811.json
+Run log: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_final_paraphrased_run_20261201_115811.log

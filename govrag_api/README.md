@@ -75,7 +75,7 @@ Local fallback (when `GOVRAG_BUCKET` is unset):
 cd govrag_api
 pip install -r requirements.txt
 gcloud auth application-default login
-export GOOGLE_CLOUD_PROJECT="project-79920195-9e86-44ea-8c9"
+export GOOGLE_CLOUD_PROJECT="your-gcp-project"
 export VERTEX_AI_REGION="us-central1"
 export GOVRAG_API_SECRET="$(openssl rand -hex 32)"
 # Optional for GCS persistence
@@ -210,7 +210,7 @@ curl -sS -X POST "$URL/corpora/$CORPUS_ID/index" \
   -H "Content-Type: application/json" \
   -H "X-API-Key: $KEY" \
   -d '{
-    "project_id": "project-79920195-9e86-44ea-8c9",
+    "project_id": "your-gcp-project",
     "region": "us-central1",
     "use_llm": true
   }'
@@ -224,7 +224,7 @@ curl -sS -X POST "$URL/corpora/$CORPUS_ID/query" \
   -H "X-API-Key: $KEY" \
   -d '{
     "question": "What defect rate currently applies to Q4-certified suppliers?",
-    "project_id": "project-79920195-9e86-44ea-8c9",
+    "project_id": "your-gcp-project",
     "region": "us-central1",
     "use_llm": true,
     "top_k": 8
@@ -263,7 +263,7 @@ python test_corpus_workflow.py --skip-demo-query
 
 ```bash
 cd ~/Documents/Conflicting_documents/govrag_api
-gcloud config set project project-79920195-9e86-44ea-8c9
+gcloud config set project your-gcp-project
 
 gcloud services enable run.googleapis.com cloudbuild.googleapis.com \
   artifactregistry.googleapis.com aiplatform.googleapis.com
@@ -275,7 +275,7 @@ gcloud run deploy govrag-api \
   --region us-central1 \
   --allow-unauthenticated \
   --memory 2Gi --cpu 2 --timeout 600 --concurrency 4 \
-  --set-env-vars="GOOGLE_CLOUD_PROJECT=project-79920195-9e86-44ea-8c9,VERTEX_AI_REGION=us-central1,GOVRAG_API_SECRET=${SECRET},GOVRAG_BUCKET=your-bucket-name,GOVRAG_ALLOWED_ORIGINS=http://localhost:8000,DEMO_CORPUS_TTL_HOURS=24"
+  --set-env-vars="GOOGLE_CLOUD_PROJECT=your-gcp-project,VERTEX_AI_REGION=us-central1,GOVRAG_API_SECRET=${SECRET},GOVRAG_BUCKET=your-bucket-name,GOVRAG_ALLOWED_ORIGINS=http://localhost:8000,DEMO_CORPUS_TTL_HOURS=24"
 ```
 
 If you want to keep one instance warm for latency:

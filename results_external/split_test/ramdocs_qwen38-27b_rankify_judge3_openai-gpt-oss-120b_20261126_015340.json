@@ -1,5 +1,5 @@
 {
-  "source_details": "/mnt/data1/gnajpand/conflictbench_h200/results_external/ramdocs_qwen38-27b_rankify_details_20261126_015340.csv",
+  "source_details": "/path/to/conflictbench_h200/results_external/ramdocs_qwen38-27b_rankify_details_20261126_015340.csv",
   "dataset": "ramdocs",
   "tag": "ramdocs_qwen38-27b_rankify",
   "stamp": "20261126_015340",

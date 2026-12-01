@@ -1,5 +1,5 @@
 {
-  "source_details": "/mnt/data1/gnajpand/conflictbench_h200/results_external/ramdocs_nvidia_govrag_dense_answerandflag_details_20261123_154011.csv",
+  "source_details": "/path/to/conflictbench_h200/results_external/ramdocs_nvidia_govrag_dense_answerandflag_details_20261123_154011.csv",
   "dataset": "ramdocs",
   "tag": "ramdocs_nvidia_govrag_dense_answerandflag",
   "stamp": "20261123_154011",

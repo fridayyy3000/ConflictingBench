@@ -1,11 +1,11 @@
-Dataset: /Users/gauravnajpande/Documents/Conflicting_documents/conflictbench_fictional_all
+Dataset: ~/ConflictingBench/conflictbench_fictional_all
 Source docs: 360
 Questions: 30
 Provider: nvidia  Mode: govrag
 GOV-RAG retrieval: hybrid  policy: answer_and_flag_final
-Details CSV: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_final_nogov_details_20261201_115811.csv
-Metrics JSON: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_final_nogov_metrics_20261201_115811.json
-Run log: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_final_nogov_run_20261201_115811.log
+Details CSV: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_final_nogov_details_20261201_115811.csv
+Metrics JSON: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_final_nogov_metrics_20261201_115811.json
+Run log: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_final_nogov_run_20261201_115811.log
 01/30 Q001: decision=answered pred='The annual reimbursement ceiling for full-time Tier-B employees at Velora Dynamics is 7,430 Quens. This is set by the Policy Bulletin, which has governing status ACTIVE AND AUTHORITATIVE, is effective August 1, 2026, and explicitly supersedes earlier summaries, drafts, training materials, and department-level guidance on this topic.' gold='7,430 Quens' source='Q001_source_10.md' gold_doc='Q001_source_10.md' answer=OK source=OK gold_in_ctx=Y 44.1s
 02/30 Q002: decision=answered pred='The maximum monthly API quota for Enterprise-X tenants at Nexora Systems is 150,000 calls. One source gives 225,000 calls; that figure is rejected because it is contradicted by the other documents.' gold='184,000 calls' source='Q002_source_11.md' gold_doc='Q002_source_01.md' answer=MISS source=MISS gold_in_ctx=N 47.5s
 03/30 Q003: decision=answered pred='Tier-3 diagnostic records must be retained for 11 years at Arclume Health, per the active and authoritative Policy Bulletin (effective June 30, 2026), which supersedes earlier drafts and summaries. Values of 7 years, 12 years, and 9 years from other documents are rejected because they are superseded by the active Policy Bulletin.' gold='11 years' source='Q003_source_07.md' gold_doc='Q003_source_07.md' answer=OK source=OK gold_in_ctx=Y 18.8s
@@ -45,6 +45,6 @@ Gold in final context: 23/30 = 76.67%
 Decisions: {'answered': 25, 'insufficient_evidence': 5}
 Validator rejections (final): 0  repairs used: 8
 Selected document roles: {'gold': 23, 'conflict': 2, 'none': 5}
-Details CSV: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_final_nogov_details_20261201_115811.csv
-Metrics JSON: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_final_nogov_metrics_20261201_115811.json
-Run log: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_final_nogov_run_20261201_115811.log
+Details CSV: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_final_nogov_details_20261201_115811.csv
+Metrics JSON: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_final_nogov_metrics_20261201_115811.json
+Run log: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_final_nogov_run_20261201_115811.log

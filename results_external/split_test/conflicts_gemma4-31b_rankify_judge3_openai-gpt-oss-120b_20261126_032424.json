@@ -1,5 +1,5 @@
 {
-  "source_details": "/mnt/data1/gnajpand/conflictbench_h200/results_external/conflicts_gemma4-31b_rankify_details_20261126_032424.csv",
+  "source_details": "/path/to/conflictbench_h200/results_external/conflicts_gemma4-31b_rankify_details_20261126_032424.csv",
   "dataset": "conflicts",
   "tag": "conflicts_gemma4-31b_rankify",
   "stamp": "20261126_032424",

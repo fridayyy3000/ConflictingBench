@@ -1,5 +1,5 @@
 {
-  "source_details": "/mnt/data1/gnajpand/conflictbench_h200/results_external/ramdocs_qwen38-27b_llamaindex_k2_details_20261126_015016.csv",
+  "source_details": "/path/to/conflictbench_h200/results_external/ramdocs_qwen38-27b_llamaindex_k2_details_20261126_015016.csv",
   "dataset": "ramdocs",
   "tag": "ramdocs_qwen38-27b_llamaindex_k2",
   "stamp": "20261126_015016",

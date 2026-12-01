@@ -65,7 +65,7 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--api-url", default="http://localhost:8000")
     parser.add_argument("--api-key", default=os.getenv("GOVRAG_API_KEY"))
-    parser.add_argument("--project-id", default="project-79920195-9e86-44ea-8c9")
+    parser.add_argument("--project-id", default="your-gcp-project")
     parser.add_argument("--region", default="us-central1")
     parser.add_argument("--use-llm", action="store_true", default=False)
     parser.add_argument("--skip-demo-query", action="store_true", default=False)

@@ -153,7 +153,7 @@ Then:
 I pull with:
 
 ```
-rsync -av h200:/mnt/data1/gnajpand/conflictbench_h200/results_external/ ~/Documents/Conflicting_documents/results_external/ --include='*_answerandflag_final_*' --exclude='*'
+rsync -av h200:/path/to/conflictbench_h200/results_external/ ~/Documents/Conflicting_documents/results_external/ --include='*_answerandflag_final_*' --exclude='*'
 ```
 
 ## What done looks like

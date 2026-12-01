@@ -1,6 +1,6 @@
 # H200 folder: judging and the remaining runs
 
-This folder is copied as a whole to `/mnt/data1/gnajpand/conflictbench_h200/` on the H200.
+This folder is copied as a whole to `/path/to/conflictbench_h200/` on the H200.
 It is self-contained: no git clone, no NVIDIA key, no re-download of the datasets. The only
 secret-free thing the judge needs is `OPENAI_API_KEY=EMPTY`, which the scripts set.
 
@@ -22,7 +22,7 @@ bash h200/make_bundle.sh
 ```
 
 ```bash
-rsync -av --progress h200_bundle/ h200:/mnt/data1/gnajpand/conflictbench_h200/
+rsync -av --progress h200_bundle/ h200:/path/to/conflictbench_h200/
 ```
 
 Re-run both whenever new results land on the Mac (the CONFLICTS variant rows); rsync only
@@ -33,7 +33,7 @@ sends what changed.
 Run everything inside `tmux` so a dropped SSH session does not kill it.
 
 ```bash
-cd /mnt/data1/gnajpand/conflictbench_h200
+cd /path/to/conflictbench_h200
 ```
 
 1. `bash setup.sh` creates two virtual environments, `.venv` for the harness and
@@ -51,6 +51,6 @@ cd /mnt/data1/gnajpand/conflictbench_h200
 5. Copy the verdicts back to the Mac and commit them from there:
 
 ```bash
-rsync -av h200:/mnt/data1/gnajpand/conflictbench_h200/results_external/ ~/Documents/Conflicting_documents/results_external/ --include='*_judge3_*' --include='judge3_table_*' --exclude='*'
+rsync -av h200:/path/to/conflictbench_h200/results_external/ ~/Documents/Conflicting_documents/results_external/ --include='*_judge3_*' --include='judge3_table_*' --exclude='*'
 ```
 

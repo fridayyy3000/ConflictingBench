@@ -25,6 +25,6 @@
     "conflict": 2
   },
   "mean_latency_s": 17.05,
-  "details_csv": "/Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_hybrid_details_20261126_193108.csv",
-  "run_log": "/Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_hybrid_run_20261126_193108.log"
+  "details_csv": "~/ConflictingBench/results_gemini/conflictbench_all_nvidia_hybrid_details_20261126_193108.csv",
+  "run_log": "~/ConflictingBench/results_gemini/conflictbench_all_nvidia_hybrid_run_20261126_193108.log"
 }

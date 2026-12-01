@@ -1,7 +1,7 @@
 #!/bin/bash
 # Quick run script - assumes dependencies already installed
 
-export GOOGLE_CLOUD_PROJECT='project-79920195-9e86-44ea-8c9'
+export GOOGLE_CLOUD_PROJECT='your-gcp-project'
 
 echo "🚀 Starting GOV-RAG API..."
 echo "   Endpoint: http://localhost:8000"

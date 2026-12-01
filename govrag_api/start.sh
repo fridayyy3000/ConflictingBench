@@ -18,13 +18,13 @@ if ! gcloud auth application-default print-access-token &>/dev/null; then
     echo "⚠️  GCP authentication not found"
     echo "Please run:"
     echo "  gcloud auth application-default login"
-    echo "  gcloud auth application-default set-quota-project project-79920195-9e86-44ea-8c9"
+    echo "  gcloud auth application-default set-quota-project your-gcp-project"
     echo ""
     read -p "Press Enter after authentication is complete..."
 fi
 
 # Set environment variable
-export GOOGLE_CLOUD_PROJECT='project-79920195-9e86-44ea-8c9'
+export GOOGLE_CLOUD_PROJECT='your-gcp-project'
 
 echo ""
 echo "================================="

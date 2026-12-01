@@ -97,6 +97,6 @@
   "task_hint": "",
   "govrag_retrieval": "dense",
   "govrag_policy": "answer_and_flag",
-  "details_csv": "/Users/gauravnajpande/Documents/Conflicting_documents/results_external/conflicts_nvidia_govrag_dense_answerandflag_details_20261124_143012.csv",
-  "run_log": "/Users/gauravnajpande/Documents/Conflicting_documents/results_external/conflicts_nvidia_govrag_dense_answerandflag_run_20261124_143012.log"
+  "details_csv": "~/ConflictingBench/results_external/conflicts_nvidia_govrag_dense_answerandflag_details_20261124_143012.csv",
+  "run_log": "~/ConflictingBench/results_external/conflicts_nvidia_govrag_dense_answerandflag_run_20261124_143012.log"
 }

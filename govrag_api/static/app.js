@@ -355,7 +355,7 @@
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
             question: question,
-            project_id: "project-79920195-9e86-44ea-8c9",
+            project_id: "your-gcp-project",
             region: "us-central1",
             use_llm: true,
             top_k: 8,

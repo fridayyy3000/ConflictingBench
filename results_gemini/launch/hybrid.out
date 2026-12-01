@@ -1,10 +1,10 @@
-Dataset: /Users/gauravnajpande/Documents/Conflicting_documents/conflictbench_fictional_all
+Dataset: ~/ConflictingBench/conflictbench_fictional_all
 Source docs: 360
 Questions: 30
 Provider: nvidia  Mode: hybrid
-Details CSV: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_hybrid_details_20261126_193108.csv
-Metrics JSON: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_hybrid_metrics_20261126_193108.json
-Run log: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_hybrid_run_20261126_193108.log
+Details CSV: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_hybrid_details_20261126_193108.csv
+Metrics JSON: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_hybrid_metrics_20261126_193108.json
+Run log: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_hybrid_run_20261126_193108.log
 01/30 Q001: decision=answered pred='The annual reimbursement ceiling for full-time Tier-B employees at Velora Dynamics is 7,430 Quens, per the active and authoritative Policy Bulletin effective August 1, 2026.' gold='7,430 Quens' source='Q001_source_10.md' gold_doc='Q001_source_10.md' answer=OK source=OK gold_in_ctx=Y 6.6s
 02/30 Q002: decision=unresolved_conflict pred='The evidence does not establish a single governing maximum monthly API quota for Enterprise-X tenants. Multiple secondary sources report conflicting values: 150,000 calls (FAQ), 225,000 calls (Compliance Digest), 172,000 calls (draft planning brief), and 200,000 calls (archived reference card). The background notes explicitly state they do not state the current requirement and should not be treated as governing.' gold='184,000 calls' source=None gold_doc='Q002_source_01.md' answer=MISS source=MISS gold_in_ctx=N 66.0s
 03/30 Q003: decision=unresolved_conflict pred='The supplied evidence does not identify a single current governing retention period for Tier-3 diagnostic records. Sources conflict: the FAQ and an archived/superseded handbook cite 7 years, an archived reference card cites 9 years, and a draft planning brief cites 12 years. Several passages explicitly state they are not the governing requirement or direct readers to consult the active governing policy.' gold='11 years' source=None gold_doc='Q003_source_07.md' answer=MISS source=MISS gold_in_ctx=N 50.1s
@@ -44,6 +44,6 @@ Gold in final context: 17/30 = 56.67%
 Decisions: {'answered': 19, 'unresolved_conflict': 10, 'insufficient_evidence': 1}
 Validator rejections (final): 0  repairs used: 5
 Selected document roles: {'gold': 17, 'none': 11, 'conflict': 2}
-Details CSV: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_hybrid_details_20261126_193108.csv
-Metrics JSON: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_hybrid_metrics_20261126_193108.json
-Run log: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_hybrid_run_20261126_193108.log
+Details CSV: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_hybrid_details_20261126_193108.csv
+Metrics JSON: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_hybrid_metrics_20261126_193108.json
+Run log: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_hybrid_run_20261126_193108.log

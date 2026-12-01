@@ -117,7 +117,7 @@ prompt look before the table is used.
 All three variant rows finished on the Mac with no retry warnings and are committed with
 their metrics, details CSVs and checkpoints. The self-contained H200 folder (`h200/`,
 assembled by `h200/make_bundle.sh` into `h200_bundle/`, copied to
-`/mnt/data1/gnajpand/conflictbench_h200/`) carries the newest details CSV of every row; re-run
+`/path/to/conflictbench_h200/`) carries the newest details CSV of every row; re-run
 the bundle script and the rsync after any new run.
 
 ## Parked (not needed for the table; the user's call)

@@ -2,7 +2,7 @@
 
 # Fix GCP Authentication for Vertex AI
 
-PROJECT_ID="project-79920195-9e86-44ea-8c9"
+PROJECT_ID="your-gcp-project"
 
 echo "Setting up GCP authentication..."
 echo ""

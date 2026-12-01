@@ -101,6 +101,6 @@
   "task_hint": "",
   "govrag_retrieval": "hybrid",
   "govrag_policy": "answer_and_flag_final",
-  "details_csv": "/mnt/data1/gnajpand/conflictbench_h200/results_external/conflicts_nvidia_govrag_hybrid_answerandflag_final_details_20261126_214957.csv",
-  "run_log": "/mnt/data1/gnajpand/conflictbench_h200/results_external/conflicts_nvidia_govrag_hybrid_answerandflag_final_run_20261126_214957.log"
+  "details_csv": "/path/to/conflictbench_h200/results_external/conflicts_nvidia_govrag_hybrid_answerandflag_final_details_20261126_214957.csv",
+  "run_log": "/path/to/conflictbench_h200/results_external/conflicts_nvidia_govrag_hybrid_answerandflag_final_run_20261126_214957.log"
 }

@@ -99,6 +99,6 @@
   "seed": 0,
   "limit": null,
   "task_hint": "",
-  "details_csv": "/Users/gauravnajpande/Documents/Conflicting_documents/results_external/conflicts_nvidia_baseline_details_20261119_222033.csv",
-  "run_log": "/Users/gauravnajpande/Documents/Conflicting_documents/results_external/conflicts_nvidia_baseline_run_20261119_222033.log"
+  "details_csv": "~/ConflictingBench/results_external/conflicts_nvidia_baseline_details_20261119_222033.csv",
+  "run_log": "~/ConflictingBench/results_external/conflicts_nvidia_baseline_run_20261119_222033.log"
 }

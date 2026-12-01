@@ -179,7 +179,7 @@ def main() -> None:
     parser.add_argument("--embed-model", default="BAAI/bge-small-en-v1.5", help="Local embedding model (nvidia provider)")
     parser.add_argument(
         "--project-id",
-        default=os.getenv("GOOGLE_CLOUD_PROJECT", "project-79920195-9e86-44ea-8c9"),
+        default=os.getenv("GOOGLE_CLOUD_PROJECT", "your-gcp-project"),
     )
     parser.add_argument("--region", default=os.getenv("VERTEX_AI_REGION", "us-central1"))
     parser.add_argument("--output-dir", default="../results_gemini")

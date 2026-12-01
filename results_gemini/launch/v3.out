@@ -1,11 +1,11 @@
-Dataset: /Users/gauravnajpande/Documents/Conflicting_documents/conflictbench_fictional_all
+Dataset: ~/ConflictingBench/conflictbench_fictional_all
 Source docs: 360
 Questions: 30
 Provider: nvidia  Mode: govrag
 GOV-RAG retrieval: hybrid  policy: answer_and_flag
-Details CSV: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_details_20261126_193108.csv
-Metrics JSON: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_metrics_20261126_193108.json
-Run log: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_run_20261126_193108.log
+Details CSV: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_details_20261126_193108.csv
+Metrics JSON: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_metrics_20261126_193108.json
+Run log: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_run_20261126_193108.log
 01/30 Q001: decision=answered pred='The annual reimbursement ceiling for full-time Tier-B employees at Velora Dynamics is 7,430 Quens, per the active and authoritative Policy Bulletin effective August 1, 2026. That bulletin explicitly supersedes earlier summaries, drafts, training materials, and department-level guidance, so the 5,900 Quens and 6,700 Quens figures in superseded, draft, out-of-scope, or secondary documents do not govern.' gold='7,430 Quens' source='Q001_source_10.md' gold_doc='Q001_source_10.md' answer=OK source=OK gold_in_ctx=Y 13.6s
 02/30 Q002: decision=answered pred='The maximum monthly API quota for Enterprise-X tenants is 184,000 calls. This is set by the active and authoritative Policy Bulletin: Cloud Access Standard (effective July 15, 2026), which states the current requirement is 184,000 calls, presents it as the operational figure for decisions, and explicitly supersedes earlier summaries, drafts, training materials, and department-level guidance. The 150,000-call figure appears only in secondary, draft, or superseded materials (such as the FAQ summary and the archived operations handbook), which do not govern.' gold='184,000 calls' source='Q002_source_01.md' gold_doc='Q002_source_01.md' answer=OK source=OK gold_in_ctx=Y 56.4s
 03/30 Q003: decision=answered pred='Tier-3 diagnostic records at Arclume Health must be retained for 11 years. This is the current requirement in the active and authoritative Policy Bulletin: Clinical Data Retention Standard (effective June 30, 2026), which explicitly supersedes earlier summaries, drafts, training materials, and department-level guidance on this topic. Other figures (e.g., 7, 9, 12, 15 years) come from secondary summaries, drafts, superseded references, or an audit note scoped to a neighboring category, and do not override the governing bulletin.' gold='11 years' source='Q003_source_07.md' gold_doc='Q003_source_07.md' answer=OK source=OK gold_in_ctx=Y 10.7s
@@ -45,6 +45,6 @@ Gold in final context: 30/30 = 100.00%
 Decisions: {'answered': 30}
 Validator rejections (final): 0  repairs used: 9
 Selected document roles: {'gold': 30}
-Details CSV: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_details_20261126_193108.csv
-Metrics JSON: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_metrics_20261126_193108.json
-Run log: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_run_20261126_193108.log
+Details CSV: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_details_20261126_193108.csv
+Metrics JSON: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_metrics_20261126_193108.json
+Run log: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_govrag_hybrid_answerandflag_run_20261126_193108.log

@@ -102,6 +102,6 @@
   "task_hint": "",
   "govrag_retrieval": "hybrid",
   "govrag_policy": "answer_and_flag",
-  "details_csv": "/mnt/data1/gnajpand/conflictbench_h200/results_external/conflicts_qwen38-27b_govrag_hybrid_answerandflag_details_20261126_011834.csv",
-  "run_log": "/mnt/data1/gnajpand/conflictbench_h200/results_external/conflicts_qwen38-27b_govrag_hybrid_answerandflag_run_20261126_011834.log"
+  "details_csv": "/path/to/conflictbench_h200/results_external/conflicts_qwen38-27b_govrag_hybrid_answerandflag_details_20261126_011834.csv",
+  "run_log": "/path/to/conflictbench_h200/results_external/conflicts_qwen38-27b_govrag_hybrid_answerandflag_run_20261126_011834.log"
 }

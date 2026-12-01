@@ -8,7 +8,7 @@ pip install -r requirements.txt
 
 # 2. Authenticate with GCP (one time)
 gcloud auth application-default login
-gcloud auth application-default set-quota-project project-79920195-9e86-44ea-8c9
+gcloud auth application-default set-quota-project your-gcp-project
 
 # 3. Start the API
 ./run.sh
@@ -54,7 +54,7 @@ curl http://localhost:8000/health
 | Issue | Solution |
 |-------|----------|
 | Import errors | `pip install -r requirements.txt` |
-| GCP auth errors | `gcloud auth application-default set-quota-project project-79920195-9e86-44ea-8c9` |
+| GCP auth errors | `gcloud auth application-default set-quota-project your-gcp-project` |
 | Port in use | Change port in `main.py` or use `--port 8001` |
 | Module not found | Make sure you're in the `govrag_api/` directory |
 

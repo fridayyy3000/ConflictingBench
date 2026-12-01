@@ -89,6 +89,6 @@
   "task_hint": "",
   "govrag_retrieval": null,
   "govrag_policy": null,
-  "details_csv": "/mnt/data1/gnajpand/conflictbench_h200/results_external/conflicts_gemma4-31b_llamaindex_k8_details_20261126_031959.csv",
-  "run_log": "/mnt/data1/gnajpand/conflictbench_h200/results_external/conflicts_gemma4-31b_llamaindex_k8_run_20261126_031959.log"
+  "details_csv": "/path/to/conflictbench_h200/results_external/conflicts_gemma4-31b_llamaindex_k8_details_20261126_031959.csv",
+  "run_log": "/path/to/conflictbench_h200/results_external/conflicts_gemma4-31b_llamaindex_k8_run_20261126_031959.log"
 }

@@ -100,6 +100,6 @@
   "task_hint": "",
   "govrag_retrieval": "hybrid",
   "govrag_policy": "strict",
-  "details_csv": "/Users/gauravnajpande/Documents/Conflicting_documents/results_external/conflicts_nvidia_govrag_hybrid_strict_details_20261124_101933.csv",
-  "run_log": "/Users/gauravnajpande/Documents/Conflicting_documents/results_external/conflicts_nvidia_govrag_hybrid_strict_run_20261124_101933.log"
+  "details_csv": "~/ConflictingBench/results_external/conflicts_nvidia_govrag_hybrid_strict_details_20261124_101933.csv",
+  "run_log": "~/ConflictingBench/results_external/conflicts_nvidia_govrag_hybrid_strict_run_20261124_101933.log"
 }

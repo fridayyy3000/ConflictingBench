@@ -84,6 +84,6 @@
   "seed": 0,
   "limit": null,
   "task_hint": "",
-  "details_csv": "/Users/gauravnajpande/Documents/Conflicting_documents/results_external/conflicts_nvidia_llamaindex_k2_details_20261121_160845.csv",
-  "run_log": "/Users/gauravnajpande/Documents/Conflicting_documents/results_external/conflicts_nvidia_llamaindex_k2_run_20261121_160845.log"
+  "details_csv": "~/ConflictingBench/results_external/conflicts_nvidia_llamaindex_k2_details_20261121_160845.csv",
+  "run_log": "~/ConflictingBench/results_external/conflicts_nvidia_llamaindex_k2_run_20261121_160845.log"
 }

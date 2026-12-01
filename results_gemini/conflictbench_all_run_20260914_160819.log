@@ -1,7 +1,7 @@
 
 Initializing GOV-RAG with Gemini embeddings...
 ✓ Using Vertex AI
-  Project: project-79920195-9e86-44ea-8c9
+  Project: your-gcp-project
   Region: us-central1
   Model: text-embedding-004
   Auth: gcloud credentials

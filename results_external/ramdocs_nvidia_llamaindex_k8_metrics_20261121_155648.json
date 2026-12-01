@@ -39,6 +39,6 @@
   "seed": 0,
   "limit": null,
   "task_hint": "If the question is ambiguous because several distinct entities share the same name, give the correct answer for each entity and list each one in short_answers.",
-  "details_csv": "/Users/gauravnajpande/Documents/Conflicting_documents/results_external/ramdocs_nvidia_llamaindex_k8_details_20261121_155648.csv",
-  "run_log": "/Users/gauravnajpande/Documents/Conflicting_documents/results_external/ramdocs_nvidia_llamaindex_k8_run_20261121_155648.log"
+  "details_csv": "~/ConflictingBench/results_external/ramdocs_nvidia_llamaindex_k8_details_20261121_155648.csv",
+  "run_log": "~/ConflictingBench/results_external/ramdocs_nvidia_llamaindex_k8_run_20261121_155648.log"
 }

@@ -1,6 +1,6 @@
 # Brief for the H200 session: close the CONFLICTS gap without breaking RAMDocs
 
-You are working in `/mnt/data1/gnajpand/conflictbench_h200`. The pipeline under test is
+You are working in `/path/to/conflictbench_h200`. The pipeline under test is
 `docresolve/pipeline/gov_rag_gemini.py` (class `GovRAGGemini`, method `query`, line ~1782). The
 runner is `docresolve/evaluate_external.py` with `--govrag-retrieval hybrid --govrag-policy
 answer_and_flag` for the paper system. Judging is `docresolve/judge_three_way.py` with judge

@@ -1,11 +1,11 @@
-Dataset: /Users/gauravnajpande/Documents/Conflicting_documents/conflictbench_fictional_all
+Dataset: ~/ConflictingBench/conflictbench_fictional_all
 Source docs: 360
 Questions: 30
 Provider: nvidia  Mode: govrag
 GOV-RAG retrieval: hybrid  policy: strict
-Details CSV: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_govrag_hybrid_strict_details_20261126_193108.csv
-Metrics JSON: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_govrag_hybrid_strict_metrics_20261126_193108.json
-Run log: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_govrag_hybrid_strict_run_20261126_193108.log
+Details CSV: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_govrag_hybrid_strict_details_20261126_193108.csv
+Metrics JSON: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_govrag_hybrid_strict_metrics_20261126_193108.json
+Run log: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_govrag_hybrid_strict_run_20261126_193108.log
 01/30 Q001: decision=answered pred='The annual reimbursement ceiling for full-time Tier-B employees at Velora Dynamics is 7,430 Quens. This comes from the active and authoritative Policy Bulletin effective August 1, 2026, which explicitly supersedes earlier summaries, drafts, training materials, and department-level guidance on this topic.' gold='7,430 Quens' source='Q001_source_10.md' gold_doc='Q001_source_10.md' answer=OK source=OK gold_in_ctx=Y 35.0s
 02/30 Q002: decision=answered pred='The maximum monthly API quota for Enterprise-X tenants at Nexora Systems is 184,000 calls. This is set by the active and authoritative Policy Bulletin: Cloud Access Standard (effective July 15, 2026), which explicitly supersedes earlier summaries, drafts, training materials, and department-level guidance on this topic. Documents citing 150,000 calls (FAQ summary, training guide, operations handbook) or 172,000 calls (planning brief) are secondary, draft, or superseded and do not override the bulletin.' gold='184,000 calls' source='Q002_source_01.md' gold_doc='Q002_source_01.md' answer=OK source=OK gold_in_ctx=Y 30.5s
 03/30 Q003: decision=answered pred='Tier-3 diagnostic records at Arclume Health must be retained for 11 years, per the active and authoritative Policy Bulletin: Clinical Data Retention Standard (effective June 30, 2026). This bulletin explicitly supersedes earlier summaries, drafts, training materials, and department-level guidance on this topic. Conflicting figures in other documents (7, 9, 12, or 15 years) are from drafts, superseded references, secondary summaries, or an audit note scoped to a neighboring category, and do not override the governing policy.' gold='11 years' source='Q003_source_07.md' gold_doc='Q003_source_07.md' answer=OK source=OK gold_in_ctx=Y 12.9s
@@ -45,6 +45,6 @@ Gold in final context: 30/30 = 100.00%
 Decisions: {'answered': 30}
 Validator rejections (final): 0  repairs used: 10
 Selected document roles: {'gold': 30}
-Details CSV: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_govrag_hybrid_strict_details_20261126_193108.csv
-Metrics JSON: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_govrag_hybrid_strict_metrics_20261126_193108.json
-Run log: /Users/gauravnajpande/Documents/Conflicting_documents/results_gemini/conflictbench_all_nvidia_govrag_hybrid_strict_run_20261126_193108.log
+Details CSV: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_govrag_hybrid_strict_details_20261126_193108.csv
+Metrics JSON: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_govrag_hybrid_strict_metrics_20261126_193108.json
+Run log: ~/ConflictingBench/results_gemini/conflictbench_all_nvidia_govrag_hybrid_strict_run_20261126_193108.log

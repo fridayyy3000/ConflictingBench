@@ -72,7 +72,7 @@ Return JSON only in this format:
 
 ```bash
 # Set your project ID
-export GOOGLE_CLOUD_PROJECT='project-79920195-9e86-44ea-8c9'
+export GOOGLE_CLOUD_PROJECT='your-gcp-project'
 
 # Authenticate
 gcloud auth application-default login
@@ -86,7 +86,7 @@ By default, **`use_llm=True`** is enabled, so Gemini will be used for final answ
 ### Option 2: Interactive Mode (with LLM)
 
 ```bash
-export GOOGLE_CLOUD_PROJECT='project-79920195-9e86-44ea-8c9'
+export GOOGLE_CLOUD_PROJECT='your-gcp-project'
 
 python code/gov_rag_gemini.py conflictbench_fictional_full/packs/easy
 ```
@@ -239,7 +239,7 @@ To verify the LLM integration is working:
 python test_vertex_setup.py
 
 # Run a quick test
-export GOOGLE_CLOUD_PROJECT='project-79920195-9e86-44ea-8c9'
+export GOOGLE_CLOUD_PROJECT='your-gcp-project'
 python code/gov_rag_gemini.py conflictbench_fictional_full/packs/easy
 
 # Type a question and look for:
@@ -315,7 +315,7 @@ And the result will have `"method": "rule-based"` instead of `"method": "llm"`.
 
 3. **Run evaluation with LLM**:
    ```bash
-   export GOOGLE_CLOUD_PROJECT='project-79920195-9e86-44ea-8c9'
+   export GOOGLE_CLOUD_PROJECT='your-gcp-project'
    python code/evaluate_gov_rag_gemini.py --pack easy
    ```
 

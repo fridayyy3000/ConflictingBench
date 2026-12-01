@@ -1,5 +1,5 @@
 {
-  "source_details": "/mnt/data1/gnajpand/conflictbench_h200/results_external/conflicts_nvidia_hybrid_details_20261121_051419.csv",
+  "source_details": "/path/to/conflictbench_h200/results_external/conflicts_nvidia_hybrid_details_20261121_051419.csv",
   "dataset": "conflicts",
   "tag": "conflicts_nvidia_hybrid",
   "stamp": "20261121_051419",

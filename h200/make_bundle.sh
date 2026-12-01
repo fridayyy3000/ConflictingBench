@@ -48,4 +48,4 @@ fi
 echo
 echo "Bundle ready: $OUT  ($(du -sh "$OUT" | cut -f1))"
 echo "Copy it with:"
-echo "  rsync -av --progress \"$OUT/\" h200:/mnt/data1/gnajpand/conflictbench_h200/"
+echo "  rsync -av --progress \"$OUT/\" h200:/path/to/conflictbench_h200/"

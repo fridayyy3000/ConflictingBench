@@ -1,5 +1,5 @@
 {
-  "source_details": "/mnt/data1/gnajpand/conflictbench_h200/results_external/conflicts_nvidia_closedbook_details_20261120_224055.csv",
+  "source_details": "/path/to/conflictbench_h200/results_external/conflicts_nvidia_closedbook_details_20261120_224055.csv",
   "dataset": "conflicts",
   "tag": "conflicts_nvidia_closedbook",
   "stamp": "20261120_224055",
