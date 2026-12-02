@@ -162,8 +162,13 @@ def _load_conflicts(path: str) -> List[BenchItem]:
     return items
 
 
-def _load_policy_pack(pack_dir: str) -> List[BenchItem]:
-    """One item per question; every item carries the whole pack as its documents."""
+def _load_policy_pack(pack_dir: str, read_text: bool = True) -> List[BenchItem]:
+    """One item per question; every item carries the whole pack as its documents.
+
+    With ``read_text=False`` the documents carry names and roles only (``text`` is
+    None); the registry fills the texts from a background warm-up, because a cold
+    read of the 360 files can take minutes on some filesystems.
+    """
     questions_csv = os.path.join(pack_dir, "questions.csv")
     manifest_csv = os.path.join(pack_dir, "ground_truth_manifest.csv")
     if not os.path.isfile(questions_csv):
@@ -176,8 +181,10 @@ def _load_policy_pack(pack_dir: str) -> List[BenchItem]:
     files = sorted(f for f in os.listdir(pack_dir) if f.endswith(".md") and f[:1] == "Q")
     docs: List[BenchDoc] = []
     for name in files:
-        with open(os.path.join(pack_dir, name), encoding="utf-8") as fh:
-            text = fh.read()
+        text = None
+        if read_text:
+            with open(os.path.join(pack_dir, name), encoding="utf-8") as fh:
+                text = fh.read()
         row = roles.get(name, {})
         docs.append(BenchDoc(
             relative_path=f"policy-pack/{name}", text=text,
@@ -209,6 +216,32 @@ class BenchmarkRegistry:
         self.pack_dir = pack_dir
         self._cache: Dict[str, List[BenchItem]] = {}
         self._lock = threading.Lock()
+        self._pack_texts: Dict[str, str] = {}
+        self._pack_thread: Optional[threading.Thread] = None
+        if os.path.isdir(pack_dir):
+            self._pack_thread = threading.Thread(target=self._warm_pack, name="pack-warmup", daemon=True)
+            self._pack_thread.start()
+
+    def _warm_pack(self) -> None:
+        texts: Dict[str, str] = {}
+        for name in sorted(os.listdir(self.pack_dir)):
+            if name.startswith("Q") and name.endswith(".md"):
+                try:
+                    with open(os.path.join(self.pack_dir, name), encoding="utf-8") as fh:
+                        texts[name] = fh.read()
+                except OSError:
+                    continue
+        self._pack_texts = texts
+
+    def pack_ready(self) -> bool:
+        return bool(self._pack_texts) or (self._pack_thread is None)
+
+    def _fill_pack_texts(self, item: "BenchItem") -> None:
+        if self._pack_thread is not None and self._pack_thread.is_alive():
+            self._pack_thread.join()           # first pack load waits for the warm-up to finish
+        for d in item.documents:
+            if d.text is None:
+                d.text = self._pack_texts.get(os.path.basename(d.relative_path), "")
 
     def path_for(self, bench: str) -> Optional[str]:
         spec = BENCHMARKS.get(bench)
@@ -238,7 +271,7 @@ class BenchmarkRegistry:
             elif bench == "conflicts":
                 loaded = _load_conflicts(path)
             else:
-                loaded = _load_policy_pack(path)
+                loaded = _load_policy_pack(path, read_text=False)
             self._cache[bench] = loaded
             return loaded
 
@@ -255,6 +288,8 @@ class BenchmarkRegistry:
                 try:
                     items = self.items(bench)
                     entry["count"] = len(items)
+                    if bench == "policy_pack":
+                        entry["warming"] = not self.pack_ready()
                     types = sorted({it.conflict_type for it in items if it.conflict_type})
                     entry["types"] = types if bench != "policy_pack" else []
                 except Exception as exc:  # unreadable file: report, do not crash the demo
@@ -283,5 +318,7 @@ class BenchmarkRegistry:
     def get(self, bench: str, qid: str) -> Optional[BenchItem]:
         for it in self.items(bench):
             if it.qid == qid:
+                if bench == "policy_pack":
+                    self._fill_pack_texts(it)
                 return it
         return None

@@ -121,6 +121,7 @@ DEMO_DOCUMENTS_DIR = os.getenv("GOVRAG_DEMO_DOCUMENTS_DIR") or (_PACK_DIR if os.
 BENCHMARK_DIR = os.getenv("DOCRESOLVE_BENCHMARK_DIR") or os.path.join(os.path.dirname(BASE_DIR), "data", "external")
 from demo_benchmarks import BENCHMARKS, BenchmarkRegistry  # noqa: E402
 benchmark_registry = BenchmarkRegistry(BENCHMARK_DIR, _PACK_DIR)
+threading.Thread(target=lambda: [benchmark_registry.items(b) for b in ("ramdocs", "conflicts") if benchmark_registry.available(b)], name="benchmark-warmup", daemon=True).start()
 STATIC_DIR = os.path.join(BASE_DIR, "static")
 GOVRAG_BUCKET = os.getenv("GOVRAG_BUCKET", "").strip() or None
 PERSISTED_INDEX_FORMAT_VERSION = 3
@@ -1647,12 +1648,12 @@ def _benchmark_or_404(bench: str):
 
 
 @app.get("/demo/benchmarks")
-async def list_benchmarks():
+def list_benchmarks():
     return {"benchmarks": benchmark_registry.describe()}
 
 
 @app.get("/demo/benchmarks/{bench}/items")
-async def list_benchmark_items(
+def list_benchmark_items(
     bench: str,
     q: str = "",
     conflict_type: str = "",
@@ -1669,7 +1670,7 @@ async def list_benchmark_items(
 
 
 @app.get("/demo/benchmarks/{bench}/items/{qid}/key")
-async def benchmark_answer_key(bench: str, qid: str):
+def benchmark_answer_key(bench: str, qid: str):
     """The benchmark's own labels for a question. Served separately; never given to the pipeline."""
     _benchmark_or_404(bench)
     item = benchmark_registry.get(bench, qid)
@@ -1679,7 +1680,7 @@ async def benchmark_answer_key(bench: str, qid: str):
 
 
 @app.post("/demo/corpora/{corpus_id}/load_benchmark")
-async def load_benchmark_item(corpus_id: str, payload: LoadBenchmarkRequest, http_request: Request):
+def load_benchmark_item(corpus_id: str, payload: LoadBenchmarkRequest, http_request: Request):
     """Add one benchmark question's documents to the corpus and return the question text."""
     enforce_demo_rate_limit(http_request)
     get_demo_corpus_or_404(corpus_id)
