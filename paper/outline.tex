@@ -144,12 +144,12 @@ organisational knowledge base, and the public conflict benchmarks show the
 same structure in open-domain text
 \citep{wang2025ramdocs,cattan2025conflicts}.
 
-Retrieval-augmented generation (RAG) handles disagreement in one of two
-ways, and both fail the person asking. The common one is the \emph{silent
+Retrieval-augmented generation \citep[RAG;][]{lewis2020rag} handles
+disagreement in one of two ways, and both fail the person asking. The common one is the \emph{silent
 majority}: the generator follows the most repeated value, which is how
 superseded and copied values beat the one authoritative source. The
 conflict-aware alternative is \emph{refusal}: systems that detect
-disagreement abstain, on precisely the questions that made someone open the
+disagreement abstain, on the very questions that made someone open the
 knowledge base; our own refuse-on-conflict variant gives up nine points of
 RAMDocs accuracy this way under \genA{} (Section~\ref{sec:eval}).
 
@@ -187,11 +187,14 @@ plus a governed corpus of fictional enterprise policies.
 \section{Related Work}
 \paragraph{Knowledge conflicts in RAG.}
 \citet{xu2024survey} separate conflicts between a model's memory and its
-context from conflicts \emph{within} the context; we address the latter,
-as benchmarked by WikiContradict \citep{hou2024wikicontradict},
-ConflictBank \citep{su2024conflictbank}, RAMDocs \citep{wang2025ramdocs}
-and CONFLICTS \citep{cattan2025conflicts}. Proposed methods optimise the
-answer by debate, consolidation, detection or decoding
+context \citep{longpre2021entity,chen2022rich,xie2024chameleon,jin2024tugofwar}
+from conflicts \emph{within} the context; we address the latter, as
+benchmarked by WikiContradict \citep{hou2024wikicontradict}, ConflictBank
+\citep{su2024conflictbank}, RAMDocs \citep{wang2025ramdocs}, CONFLICTS
+\citep{cattan2025conflicts} and Ragability \citep{ragability2026}. Models
+weigh evidence by relevance more than credibility \citep{wan2024evidence};
+proposed methods optimise the answer by debate, consolidation, detection
+or decoding
 \citep{wang2025ramdocs,wang2024astute,care2025,conflictrag2026,xiang2024robustrag,shi2024cad}.
 To our knowledge none ships an
 interface in which a person can see why one value won and overrule it;
@@ -284,12 +287,11 @@ ranking over bge-small embeddings \citep{xiao2023bge} by reciprocal rank
 
 \subsection{Governance scoring}
 \label{sec:scoring}
-For each document the system infers a \emph{status} (active and
-authoritative, active, draft, superseded, archived or unknown), a
-\emph{document type} and a scalar \emph{authority} from phrases in the
-header window (a supersession notice, a draft marker, an effective date),
-and a \emph{scope} score from how closely the document's opening matches
-the question. They are heuristics, shown to the generator as inferred; a
+For each document the system infers a \emph{status} (from active and
+authoritative to superseded or unknown), a \emph{document type} and a
+scalar \emph{authority} from phrases in the header window (a supersession
+notice, a draft marker, an effective date), and a \emph{scope} score from
+how closely the document's opening matches the question. They are heuristics, shown to the generator as inferred; a
 reviewer can override them. A chunk's score
 adds 0.3 of its semantic similarity to authority and scope weighted 0.5
 and 0.2, the latter two gated by relevance so that an authoritative
@@ -320,8 +322,8 @@ disagreements (a number, date, name or attribute) are always
 resolved by rules 2 and 3, at low confidence when the counts are equal, and
 the committed value must appear in a supplied passage, never come from the
 generator's own knowledge. \emph{Unresolved conflict} is reserved for
-evaluative disagreement (opinion, recommendation, research outcome) that
-no governance signal separates; there the answer presents both positions.
+evaluative disagreement (opinions, research outcomes) that no governance
+signal separates; there the answer presents both positions.
 When the generator commits under rule 2 or 3 the decision is still
 \emph{answered} but the dissent is marked: the rejected passage is cited as
 \emph{conflicting}, the explanation names the rejected value and why it
@@ -350,7 +352,7 @@ PDFs; the interface marks only these ranges, coloured by role.
 % ==================================================================
 \section{System Demonstration}
 \sysname{} ships as a Python package with a command-line interface, a
-FastAPI server and a browser interface, aimed at compliance, policy and
+FastAPI server and a browser interface, for compliance, policy and
 operations reviewers who must answer from a governed document set and
 defend the answer (Figure~\ref{fig:reader}).
 
@@ -368,8 +370,8 @@ tab places the same highlight on the real PDF page or Word file.
 
 \paragraph{Governance in the loop.}
 The tree shows each file's inferred status and type with a control to
-override them; an override re-indexes the document, is recorded, and is
-shown to the generator as a reviewer decision on the next question.
+override them; an override is recorded and shown to the generator as a
+reviewer decision on the next question.
 
 \paragraph{Record.}
 \emph{Download record} exports question, decision, citations with spans
@@ -450,8 +452,8 @@ $k{=}2$ and $k{=}8$, Rankify); ablations in Appendix~\ref{app:results}.
 reasoning mode on for every row; \genB{} and \genC{} self-hosted with vLLM,
 thinking off for every row; temperature 0 throughout, prompts, retrieval
 and decoding identical within a column group.
-\textbf{Judge.} gpt-oss-120b, an open-weight judge outside all three
-generators' model families, grades every answer fully correct, partially
+\textbf{Judge.} gpt-oss-120b, an open-weight judge \citep{zheng2023judge}
+outside all three generators' model families, grades every answer fully correct, partially
 correct or incorrect; it agrees with RAMDocs' strict set match on 88.5\%
 of test-split answers ($\kappa=0.75$) and with CONFLICTS' answer
 containment on 78.6\% ($\kappa=0.50$; Appendix~\ref{app:judge}).
@@ -502,7 +504,8 @@ in every cell but CONFLICTS under \genC{}, where Rankify's 72.3 against
 70.4 is not significant (exact McNemar, $p>0.05$); its mean FC is 59.2
 against 53.9 for Hybrid RAG and 53.8 for the best framework, and its mean
 Inc of 23.8 is the lowest in the table. Pooled over the six cells (paired
-bootstrap CI, permutation test, Holm-corrected), the FC gain is significant
+bootstrap CI, permutation test, Holm-corrected; \citealp{dror2018significance}),
+the FC gain is significant
 against every row, from $+5.3$ over Hybrid RAG (CI $[3.6, 7.0]$) to
 $+21.0$ over LlamaIndex $k{=}2$, all $p<0.001$; Inc is lower than every row
 ($p\le0.044$) except Hybrid RAG ($-1.1$, $p=0.18$). Per cell
@@ -516,9 +519,8 @@ disagreement with a clean answer field lifts RAMDocs under \genC{} from
 37.8 to 51.5\,FC and CONFLICTS under \genB{} to 66.2, at a cost of 3.0
 points of RAMDocs Inc under \genA{}; pooled, the final prompt gains 4.6 FC
 over the first ($p<0.001$) with no significant change in Inc.
-Refuse-on-conflict has a lower mean Inc (22.4)
-at the price of refusing 96 of 500 RAMDocs and 122 of 458 CONFLICTS
-questions under \genA{}.
+Refuse-on-conflict has a lower mean Inc (22.4) at the price of refusing
+96 of 500 RAMDocs and 122 of 458 CONFLICTS questions.
 
 \paragraph{RQ3: Where does the gain come from?}
 From the questions whose evidence disagrees, and from the policy rather
@@ -533,8 +535,7 @@ incorrect about 80\% of the time, FC rises from 18.6 to 38.4 (\genA) and
 prescribes, so the type favours it by construction. On the four other
 types pooled the system leads Hybrid RAG under \genB{} (72.1 against
 67.3), is level under \genC{} and trails under \genA{} (74.3 against
-78.3), the cost falling on ``no conflict'' questions, where a flagged
-disagreement that is not there is graded down.
+78.3), the cost falling on ``no conflict'' questions.
 
 \paragraph{RQ4: How does the gain move across generators?}
 With how far plain RAG is swayed by the majority: Vanilla RAG commits to a
@@ -619,7 +620,6 @@ content. \todo{confirm the wording of
 this disclosure, which the call requires.}
 
 \bibliography{custom}
-\bibliographystyle{acl_natbib}
 \clearpage
 
 % ==================================================================
